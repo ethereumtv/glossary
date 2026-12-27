@@ -1,0 +1,59 @@
+term: Light client
+category: infrastructure
+checked: '2026-12-27'
+also:
+- light node
+definition: A light client is software that checks Ethereum using a small amount of data, in place of downloading
+  and running everything.
+sections:
+- heading: How it works
+  text:
+  - It downloads only the short summaries of blocks, called headers. A group of 512 validators, the sync committee,
+    signs each new header. The group changes about every 27 hours. If enough of its members signed, the light client
+    accepts the header, then uses it to check any balance or transaction it is given. [1][2]
+- heading: Why it matters
+  text:
+  - Most wallets ask a company's server what is on the chain and believe the answer. A light client can check the
+    answer, and it is small enough to run on a phone or in a browser. [1]
+- heading: What it does not do
+  text:
+  - It does not run the transactions itself, so it trusts that most of the sync committee is honest. That is weaker
+    than running a full node, but far better than checking nothing. [1]
+clip:
+  talk: cross-chain-bridging-next-generation-safer-bridges-how-lumi
+  title: Cross-Chain Bridging - Next Generation of Safer Bridges & How Bridges Still Suck
+  speakers:
+  - Daniel Lumi
+  event: ETHDenver 2023
+  date: '2023-02-24'
+  video: K388ImxWsqM
+  at: 215
+  until: 247
+  quote: Essentially, light clients help users interact with a blockchain in a decentralized and secure way without
+    having to sync the entire blockchain state.
+more:
+- kind: deeper
+  why: What a light client has to do, and how little data it should need.
+  talk: eth-2-0-light-clients-how-light-light-nava
+  title: 'Eth 2.0 Light Clients: How Light is Light?'
+  speakers:
+  - Cayman Nava
+  event: Devcon 5
+  date: '2019-10-08'
+  video: IWecr0FFH0c
+  at: 183
+related:
+- merkle-tree
+- validator
+- bridge
+- verkle-tree
+links:
+- label: 'Topic guide: L1 scaling'
+  page: /topics/protocol/l1-scaling
+sources:
+- title: Light clients
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/nodes-and-clients/light-clients/
+- title: Light client sync protocol
+  publisher: Ethereum consensus specifications
+  url: https://github.com/ethereum/consensus-specs/blob/master/specs/altair/light-client/sync-protocol.md

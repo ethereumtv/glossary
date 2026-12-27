@@ -1,0 +1,69 @@
+term: Attestation
+category: consensus
+checked: '2026-12-27'
+also:
+- vote
+definition: An attestation is a validator's signed vote. It says which block the validator sees as the head of the
+  chain and which checkpoints it supports.
+sections:
+- heading: What it contains
+  text:
+  - An attestation carries two votes. One is for the newest block the validator sees, called the head of the chain.
+    The other is for a pair of checkpoints, which is how blocks become final. [1]
+- heading: How it works
+  text:
+  - Every active validator attests once per epoch, or every 6.4 minutes. Its turn falls in one slot of that epoch,
+    which it shares with a random group of validators called a committee. [1]
+  - Validators in a committee that cast the same vote have their signatures combined into one. This saves space
+    in blocks and makes hundreds of thousands of votes cheap to share. [1]
+- heading: Why it matters
+  text:
+  - Attestations decide which chain the network follows and when a block becomes final. Validators earn rewards
+    for voting accurately and on time, and pay a small penalty when they miss a vote. [2]
+clip:
+  talk: peepaneip-34-altair-accounting-reform-alex-stokes
+  title: 'PEEPanEIP #34: Altair - Accounting reform with Alex Stokes'
+  speakers:
+  - Alex Stokes
+  - Ben Edgington
+  - Pooja Ranjan
+  event: PEEPanEIP
+  date: '2021-05-31'
+  video: KdhHJa2SEwY
+  at: 1002
+  until: 1045
+more:
+- kind: deeper
+  why: What a vote means for the network, and why signing two that conflict is dangerous.
+  talk: eip-3076-validator-client-interchange-format
+  title: 'EIP-3076: Validator client interchange format'
+  speakers:
+  - Pooja Ranjan
+  - Michael Sproul
+  - Sacha Saint-Leger
+  - Danny Ryan
+  event: PEEPanEIP
+  date: '2021-02-05'
+  video: -z6OQNTAF7Y
+  at: 1410
+related:
+- validator
+- epoch
+- checkpoint
+- fork-choice
+- finality
+- slashing
+links:
+- label: 'Topic: Consensus'
+  page: /topics/protocol/consensus
+- label: 'Topic guide: Staking & Validators'
+  page: /topics/protocol/staking
+- label: 'EIP-7549: smaller votes'
+  page: /eips/eip-7549
+sources:
+- title: Attestations
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/attestations/
+- title: Proof-of-stake rewards and penalties
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/

@@ -1,0 +1,37 @@
+term: Liquidación
+of: '57a2d5f32884'
+native: null
+also:
+  - liquidation
+definition: >-
+  Una liquidación es la venta forzosa del colateral de un prestatario cuando ya no cubre el préstamo con un
+  margen seguro.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        En la mayoría de las apps de préstamos depositas un colateral que vale más que lo que pides prestado.
+        La app fija hasta dónde puede llegar la deuda en relación con el colateral. Si el colateral baja de
+        precio o la deuda crece, puedes superar ese límite. [1][2]
+      - >-
+        En la mayoría de las apps, cualquiera puede entonces pagar una parte o la totalidad de tu deuda y
+        llevarse a cambio colateral, con una bonificación. Esa bonificación la paga el prestatario. [2]
+  - heading: Por qué existe
+    text:
+      - >-
+        Los prestamistas no saben quiénes son los prestatarios y no pueden reclamarles el dinero. [1] Las
+        liquidaciones rápidas ayudan a que los préstamos se devuelvan. Hay bots que compiten por hacerlas en
+        cuestión de segundos. [2] Si los precios caen demasiado rápido, pueden llegar tarde, y los
+        prestamistas pierden dinero.
+  - heading: Cómo evitarla
+    text:
+      - >-
+        Pide prestado muy por debajo del límite, vigila el precio de tu colateral y añade más o devuelve parte
+        del préstamo antes de llegar al límite.
+quotes:
+  lending-borrowing-defi-explained-jakub: >-
+    El usuario que quiere pedir fondos prestados tiene que aportar tokens como colateral, y ese colateral
+    tiene que valer más que el préstamo que quiere obtener.
+links:
+  /topics/defi/lending: 'Guía temática: Préstamos'
+  /topics/protocol/mev: 'Guía temática: MEV'

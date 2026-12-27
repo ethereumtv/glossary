@@ -1,0 +1,34 @@
+term: Rollup optimiste
+of: '73a35127e14a'
+native: null
+also:
+- optimistic rollup
+definition: Un rollup optimiste est un rollup dont les résultats sont présumés corrects, sauf si quelqu’un
+  prouve le contraire dans un délai fixé.
+sections:
+- heading: Comment ça marche
+  text:
+  - Le rollup exécute les transactions en dehors d’Ethereum, puis y publie les données et le résultat.
+    Il n’envoie pas de preuve. Il y a une période, en général d’environ une semaine, pour vérifier le
+    travail et le contester avec une preuve de fraude. Dans beaucoup de modèles, tout le monde peut le
+    faire, mais certains rollups réservent ce droit à des participants agréés. [1]
+- heading: Ce que cela change pour vous
+  text:
+  - Sur le rollup lui-même, les transactions prennent quelques secondes. Sur beaucoup de rollups, ramener
+    de l’argent sur Ethereum par le pont officiel prend environ une semaine, car le résultat doit d’abord
+    passer la période de contestation. [1] Certains ont raccourci ce délai en ajoutant d’autres sortes
+    de preuves. En juin 2026, par exemple, Base a annoncé un passage de sept jours à cinq. [3] Certains
+    services vous paient plus tôt en échange de frais, et attendent à votre place.
+- heading: Par rapport à un ZK-rollup
+  text:
+  - 'Un ZK-rollup prouve chaque résultat : il n’y a donc pas de période de contestation. Un rollup optimiste
+    n’a pas à calculer ces preuves, mais dépend d’au moins une personne honnête qui vérifie. [1][2]'
+quotes:
+  rollups-ultimate-ethereum-scaling-strategy-arbitrum-jakub: Les rollups optimistes publient leurs données
+    sur le L1 et supposent qu’elles sont correctes, d’où le nom « optimiste ».
+more:
+  speedrun-rollups-beginners-guide-l2s-zk-wtf-people-lin: Comment fonctionne la période de contestation,
+    dans un guide des L2 pour débutants.
+links:
+  /topics/layer-2/zk-rollups: 'Guide : ZK-rollups'
+  /eips/eip-4844: 'EIP-4844 : les blobs'

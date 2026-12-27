@@ -1,0 +1,43 @@
+term: Pool blindado
+of: '3f0e9dafb5d4'
+native: null
+word:
+  en: ethereum.org has "fondo blindado". We follow the Spanish coverage we found, which says "pool blindado".
+  own: >-
+    ethereum.org dice «fondo blindado». Seguimos los textos en español que encontramos, que dicen «pool
+    blindado».
+also:
+  - shielded pool
+  - fondo blindado
+  - pool de privacidad
+  - mezclador
+definition: Un pool blindado es un fondo común que oculta de qué depósito procede cada retiro.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Muchas personas ponen dinero en el mismo contrato. Para sacar el tuyo, presentas una prueba de
+        conocimiento cero. Demuestra que uno de los depósitos es tuyo sin decir cuál. Un código de un solo
+        uso, llamado anulador (nullifier), impide que alguien retire dos veces el mismo depósito. [1][2]
+  - heading: Qué lo hace privado
+    text:
+      - >-
+        La multitud. Si el pool contiene diez depósitos parecidos y nada más te delata, quien observe tiene
+        una posibilidad entre diez de acertar. Con diez mil, adivinar a ciegas no sirve casi de nada. [1]
+  - heading: Qué puede delatarte
+    text:
+      - >-
+        Retirar una cantidad poco común, retirar justo después de depositar o enviar el dinero de vuelta a una
+        billetera con tu historial puede revelar el vínculo.
+  - heading: Mantener fuera el dinero robado
+    text:
+      - >-
+        Algunos diseños te piden además demostrar que tu dinero procede de un conjunto aprobado de depósitos.
+        A menudo se los llama pools de privacidad (privacy pools). [2]
+current: >-
+  En diciembre de 2026, la Ethereum Foundation dijo que BN254, una curva en la que se basan las pruebas de
+  muchos de estos pools, debería considerarse insegura. Aconsejó a quienes tuvieran dinero en Tornado Cash que
+  lo retiraran con calma. Si usas otro pool, consulta lo que dice su equipo. [3]
+links:
+  /topics/privacy/private-transactions: 'Guía temática: Transacciones privadas'
+  /topics/privacy/zk-proofs: 'Guía temática: Pruebas ZK'

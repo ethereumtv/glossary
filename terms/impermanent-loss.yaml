@@ -1,0 +1,61 @@
+term: Impermanent loss
+category: defi
+checked: '2026-12-27'
+also:
+- divergence loss
+definition: Impermanent loss is the gap between putting two tokens in a trading pool and simply holding them, when
+  their prices move apart.
+sections:
+- heading: How it works
+  text:
+  - A pool lets traders swap one token for the other. When one rises in price, traders take it out of the pool and
+    leave the cheaper one. You end up with more of the token that fell behind and less of the one that rose. [1][2]
+- heading: An example
+  text:
+  - You put in tokens worth 100 dollars, half in ETH and half in a stablecoin tied to the dollar. ETH then doubles.
+    If you had held, you would have 150 dollars. In a standard pool you have about 141, before fees. The gap is
+    about 5.7%. [3]
+- heading: Why "impermanent"
+  text:
+  - If prices return to where they started, the gap closes. If you withdraw before that, the loss is real. Trading
+    fees can make up for it, but nothing guarantees that they will. [3]
+clip:
+  talk: what-bancor-v2-chainlink-integration-dynamic-amm-jakub
+  title: What Is Bancor V2? Chainlink Integration and Dynamic AMM Explained
+  speakers:
+  - Jakub (Finematics)
+  event: Finematics Educational Videos
+  date: '2020-08-10'
+  video: bWBfLArJsFk
+  at: 165
+  until: 232
+more:
+- kind: deeper
+  why: How researchers measure it, and what the usual definition leaves out.
+  talk: liquidity-provision-automated-market-making-ciamac-a16z
+  title: Liquidity Provision and Automated Market Making with Ciamac Moallemi | a16z crypto research talks
+  speakers:
+  - Ciamac Moallemi
+  event: a16z crypto
+  date: '2022-10-28'
+  video: Y_3IzdJdUWA
+  at: 3567
+related:
+- liquidity-pool
+- slippage
+- oracle
+links:
+- label: 'Topic guide: Exchanges'
+  page: /topics/defi/exchanges
+- label: 'Topic guide: Yield'
+  page: /topics/defi/yield
+sources:
+- title: How Uniswap works
+  publisher: Uniswap documentation
+  url: https://github.com/Uniswap/docs/blob/main/content/get-started/concepts/how-uniswap-works.mdx
+- title: Glossary
+  publisher: Uniswap documentation
+  url: https://github.com/Uniswap/docs/blob/main/content/get-started/concepts/glossary.mdx
+- title: Understanding returns
+  publisher: Uniswap documentation
+  url: https://github.com/Uniswap/docs/blob/main/archive/docs/contracts/v2/concepts/03-advanced-topics/03-understanding-returns.md

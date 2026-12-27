@@ -1,0 +1,38 @@
+term: Separación entre proponente y constructor (PBS)
+of: '47cd3a170550'
+native: null
+also:
+  - proposer-builder separation
+  - separación proponente-constructor
+  - PBS
+definition: >-
+  La separación entre proponente y constructor, o PBS por sus siglas en inglés, divide en dos tareas distintas
+  construir un bloque y proponerlo.
+sections:
+  - heading: Por qué dividir la tarea
+    text:
+      - >-
+        Elegir el orden de las transacciones puede valer mucho dinero, lo que se conoce como MEV, pero
+        requiere conocimientos y máquinas rápidas. Si todos los validadores tuvieran que hacerlo, los grandes
+        operadores ganarían más que quienes hacen staking en casa. Con PBS, los bloques los construyen
+        especialistas, y cualquier validador puede vender su turno al mejor postor. [1]
+  - heading: Cómo funciona hoy
+    text:
+      - >-
+        La división no forma parte de las reglas de Ethereum. La mayoría de los validadores usa un programa
+        llamado MEV-Boost, que recibe ofertas a través de retransmisores (relays), intermediarios en los que
+        ambas partes tienen que confiar. [1][2][4]
+  - heading: El costo
+    text:
+      - >-
+        Unos pocos constructores hacen la mayoría de los bloques, y eso les da poder sobre lo que entra en
+        ellos. PBS no impide la censura por sí sola. [1][3]
+current: >-
+  EIP-7732 llevaría la división a las propias reglas de Ethereum, de modo que los retransmisores dejarían de
+  ser necesarios. Forma parte de la actualización Glamsterdam, prevista para el 26 de enero de 2027. [4][5]
+more:
+  updates-proposer-builder-separation-monnot: PBS como forma de pensar el protocolo, en una charla de alguien que la investiga.
+links:
+  /eips/eip-7732: 'EIP-7732: PBS dentro del protocolo'
+  /topics/protocol/mev: 'Guía temática: MEV'
+  /upgrades/glamsterdam: 'Actualización: Glamsterdam'

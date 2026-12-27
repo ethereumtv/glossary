@@ -1,0 +1,36 @@
+term: Pont
+of: '48521842b5d8'
+native: null
+word:
+  en: The word ethereum.org uses. French speakers also say "bridge", as this site does in the name of
+    the topic.
+  own: C’est le mot d’ethereum.org. On dit aussi « bridge », comme dans le nom du thème sur ce site.
+also:
+- bridge
+- pont inter-chaînes
+definition: Un pont est un système qui fait passer des jetons ou des messages d’une blockchain à une autre.
+sections:
+- heading: Comment ça marche
+  text:
+  - 'Les blockchains ne peuvent pas se lire directement entre elles : le pont transporte donc l’information
+    de l’une à l’autre. Dans un modèle courant, vous verrouillez un jeton dans un contrat sur la première
+    chaîne, et le pont crée un jeton équivalent sur la seconde. Au retour, ce jeton est détruit et l’original
+    est libéré. D’autres ponts détruisent le jeton sur une chaîne et le créent sur l’autre, ou l’échangent
+    en puisant dans un pool. [1]'
+- heading: À qui vous faites confiance
+  text:
+  - Certains ponts s’en remettent à une entreprise ou à un groupe de signataires pour dire ce qui s’est
+    passé sur l’autre chaîne. D’autres s’appuient sur les chaînes elles-mêmes. Les premiers peuvent être
+    plus rapides et plus simples, mais vous dépendez de l’honnêteté et de la rigueur de ces personnes.
+    [1][2]
+- heading: Le principal risque
+  text:
+  - Un jeton enveloppé (wrapped token), c’est-à-dire créé quand l’original est verrouillé, ne vaut que
+    ce que vaut le pont qui le garantit. Si les jetons verrouillés sont volés, leurs équivalents peuvent
+    perdre toute valeur. Beaucoup de ponts concentrent de grosses sommes au même endroit, et les ponts
+    ont été parmi les plus grandes cibles des pirates. [1]
+more:
+  walker-mayerchak-native-usdc-as-liquidity-layer-cross-chain: Ce qu’est un jeton enveloppé, et ce qu’il
+    devient quand un pont est piraté.
+links:
+  /topics/layer-2/interop: 'Guide : Bridges et interopérabilité'

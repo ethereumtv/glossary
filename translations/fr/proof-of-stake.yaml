@@ -1,0 +1,35 @@
+term: Preuve d’enjeu
+of: '83365acfc799'
+native: null
+word:
+  en: 'The phrase ethereum.org uses. The initials stay English: PoS.'
+  own: 'C’est l’expression d’ethereum.org. Le sigle reste anglais : PoS, pour « proof of stake ».'
+also:
+- proof of stake
+- PoS
+definition: La preuve d’enjeu est le système dans lequel des validateurs immobilisent des ETH pour sécuriser
+  Ethereum, et peuvent les perdre s’ils trichent.
+sections:
+- heading: Comment ça marche
+  text:
+  - Pour faire tourner votre propre validateur, vous déposez au moins 32 ETH. Ceux qui en ont moins peuvent
+    rejoindre un pool de staking. Toutes les 12 secondes, un validateur est tiré au sort pour proposer
+    un bloc, et d’autres votent sur ce bloc. Un travail honnête rapporte des ETH. Certaines formes de
+    triche détruisent une partie du dépôt. [1]
+- heading: Pourquoi c’est sûr
+  text:
+  - Un attaquant devrait contrôler une énorme quantité d’ETH stakés. En temps normal, il faut, pour annuler
+    un bloc définitif, des votes contradictoires d’au moins un tiers de ces ETH, et les règles sont conçues
+    pour détruire cette mise. [1]
+- heading: Et avant
+  text:
+  - Jusqu’au 15 septembre 2022, Ethereum utilisait la preuve de travail, où des ordinateurs se faisaient
+    concurrence en consommant de l’électricité. Le passage à la preuve d’enjeu, appelé The Merge, a réduit
+    la consommation d’énergie du réseau d’environ 99,95 %. [1][2]
+current: À partir du 7 janvier 2027, la pénalité automatique pour votes contradictoires, appelée slashing,
+  doit être suspendue un certain temps, selon l’EIP-8560. [3]
+more:
+  ethereum-30-minutes-buterin-2022: Comment devenir validateur, et à quoi servent les pools de staking.
+links:
+  /topics/protocol/staking: 'Guide : Staking et validateurs'
+  /upgrades/the-merge: 'Mise à niveau : The Merge'

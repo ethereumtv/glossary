@@ -1,0 +1,39 @@
+term: Restaking
+of: '4fd6fecf54f2'
+native: null
+word:
+  en: Written in Latin letters like "staking" everywhere on this site. ETHGlossary writes रीस्टेकिंग.
+  own: इस साइट पर “staking” की तरह यह भी रोमन अक्षरों में है। ETHGlossary में “रीस्टेकिंग” है।
+also:
+  - रीस्टेकिंग
+definition: >-
+  Restaking का मतलब है पहले से stake किए गए ETH से दूसरी सर्विस को भी सुरक्षित करना। इसमें अतिरिक्त रिवॉर्ड है
+  और अतिरिक्त जोखिम भी।
+sections:
+  - heading: यह कैसे काम करती है
+    text:
+      - >-
+        Stake किए गए ETH से Ethereum इसलिए सुरक्षित रहता है कि धोखाधड़ी करने वालों से वह ETH छीना जा सकता है।
+        Restaking में वही ETH दूसरी सर्विस के लिए भी ज़मानत बन जाता है, जैसे किसी ब्रिज या ओरेकल के लिए। हर
+        सर्विस अपने नियम खुद तय करती है और उसे सुरक्षित रखने वालों को पैसा देती है। इस विचार को मशहूर EigenLayer
+        ने किया। [1]
+  - heading: सर्विस इसे क्यों अपनाती हैं
+    text:
+      - >-
+        वरना नई सर्विस को ऐसे लोगों का अपना समूह ढूँढना पड़ता जो पैसा दाँव पर लगाने को तैयार हों। Restaking से
+        वह उन लोगों से सुरक्षा उधार ले सकती है जो पहले से ETH stake कर रहे हैं। [1]
+  - heading: जोखिम
+    text:
+      - >-
+        अब उसी ETH के डूबने की वजहें बढ़ जाती हैं। एक ही stake कई सर्विस के पीछे हो और किसी एक की वजह से डूब
+        जाए, तो बाकी सर्विस भी कमज़ोर पड़ जाती हैं। [1] Ethereum के सह-संस्थापक Vitalik Buterin ने ऐसे डिज़ाइन
+        से भी आगाह किया है जिनसे किसी बाहरी सर्विस के नाकाम होने पर खुद Ethereum पर दखल देने का दबाव बन सकता
+        है। [2]
+quotes:
+  eigenlayer-will-change-ethereum-forever-bankless: >-
+    Restaking का विचार यह है कि जो stake Ethereum के प्रूफ़-ऑफ़-स्टेक नेटवर्क को सुरक्षित रखने में लगा है, वही
+    अब कई दूसरे नेटवर्क को सुरक्षित करने में भी लग सकता है।
+more:
+  zk7-hyperscale-data-availability-zk-systems-sreeram-kanan: यह विचार, EigenLayer के संस्थापक की ज़ुबानी।
+links:
+  /topics/protocol/staking: 'विषय गाइड: Staking और वैलिडेटर'

@@ -1,0 +1,36 @@
+term: Constructor de bloques
+of: '2c0dcfd4c891'
+native: null
+also:
+  - block builder
+  - constructor
+  - builder
+definition: >-
+  Un constructor de bloques es un especialista que reúne transacciones en un bloque y puja para que lo
+  proponga el validador al que le toca el turno.
+sections:
+  - heading: Por qué existen los constructores
+    text:
+      - >-
+        El orden de las transacciones de un bloque puede valer dinero, lo que se conoce como MEV. Encontrar el
+        orden más valioso exige software rápido y buenas conexiones. De ese trabajo se encarga el constructor,
+        para que no tenga que hacerlo el validador. [1][2]
+  - heading: Cómo funciona
+    text:
+      - >-
+        Los constructores recogen transacciones de la mempool pública y de canales privados, y arman el bloque
+        más rentable que pueden. Después, cada uno ofrece un pago al proponente a cambio de que use su bloque.
+        El proponente elige uno, normalmente el de la puja más alta. [1][2]
+  - heading: El riesgo
+    text:
+      - >-
+        Unos pocos constructores grandes pueden acabar haciendo la mayoría de los bloques, y eso les da
+        influencia sobre lo que entra en ellos. Una de las respuestas propuestas son las listas de inclusión:
+        los validadores señalarían transacciones en espera, y el bloque tendría que incluir las que fueran
+        válidas y cupieran. Hoy Ethereum no tiene nada así. [3]
+more:
+  one-block-one-batch-examining-potential-frequent-george: Cómo pujan los constructores entre sí por el mismo bloque.
+links:
+  /topics/protocol/mev: 'Guía temática: MEV'
+  /eips/eip-7732: 'EIP-7732: constructores dentro del protocolo'
+  /eips/eip-7805: 'EIP-7805: listas de inclusión'

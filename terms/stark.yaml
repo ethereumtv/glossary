@@ -1,0 +1,67 @@
+term: STARK
+category: cryptography
+checked: '2026-12-27'
+also:
+- zk-STARK
+definition: A STARK is a type of proof that needs no trusted setup and is believed to resist quantum computers.
+  In return, it is larger than most SNARKs.
+sections:
+- heading: What the letters mean
+  text:
+  - Scalable Transparent Argument of Knowledge. Scalable means that proving and checking stay manageable as the
+    computation grows. Transparent means that the starting values are public random numbers, so there is no secret
+    that could leak. [1]
+- heading: How Ethereum uses it
+  text:
+  - Some ZK rollups prove their results with STARKs. [2] A larger proof costs more to check on Ethereum, so some
+    systems wrap a STARK inside a small SNARK before they post it. Ethereum then checks the SNARK, and its weak
+    points come back. [3][4]
+- heading: Why it matters now
+  text:
+  - STARKs rest mainly on hash functions. Those are expected to hold up against quantum computers much better than
+    the elliptic curves behind many SNARKs. [1]
+clip:
+  talk: zk-whiteboard-sessions-module-four-snarks-vs-starks-bobbin
+  title: 'ZK Whiteboard Sessions - Module Four: SNARKs vs STARKs with Bobbin Threadbare'
+  speakers:
+  - Bobbin Threadbare
+  - Brendan Farmer
+  event: Zero Knowledge
+  date: '2022-08-04'
+  video: qUrA97TG2YU
+  at: 53
+more:
+- kind: start
+  why: A one-sentence introduction, before a long talk with one of the inventors.
+  talk: hasu-gets-stark-pilled-eli-ben-sasson-uncommon-core
+  title: Hasu gets STARK-pilled - with Eli Ben-Sasson (StarkWare)
+  speakers:
+  - Hasu
+  - Eli Ben-Sasson
+  event: Uncommon Core 2.0
+  date: '2021-12-16'
+  video: -6BtBUbiUIU
+  at: 47
+related:
+- snark
+- trusted-setup
+- merkle-tree
+- rollup
+links:
+- label: 'Topic guide: ZK proofs'
+  page: /topics/privacy/zk-proofs
+- label: 'Topic guide: Post-quantum security'
+  page: /topics/security/post-quantum
+sources:
+- title: Zero-knowledge proofs
+  publisher: ethereum.org
+  url: https://ethereum.org/zero-knowledge-proofs/
+- title: Zero-knowledge rollups
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/scaling/zk-rollups/
+- title: Recursive proving
+  publisher: RISC Zero documentation
+  url: https://github.com/risc0/risc0/blob/main/website/api/recursion.md
+- title: Privacy apps on Ethereum
+  publisher: ethereum.org
+  url: https://ethereum.org/latest/privacy-apps-on-ethereum/

@@ -1,0 +1,64 @@
+- en: Account abstraction
+  of: 'c8665bc4f3c2'
+  term: "Abstração de contas"
+  definition: "Permitir que as contas sigam regras programáveis, por exemplo, para assinaturas, recuperação e quem paga o gas."
+- en: Blob
+  of: '14003cab1c06'
+  term: "Blob"
+  definition: "Um grande pacote temporário de dados que os rollups anexam aos blocos do Ethereum a baixo custo."
+- en: Bundler
+  of: 'd934fc779f21'
+  term: "Empacotador (bundler)"
+  definition: "O operador que reúne pedidos de carteiras de smart contract e os envia ao Ethereum em uma só transação."
+- en: Collateral
+  of: '2b72c38ba09d'
+  term: "Colateral"
+  definition: "Algo de valor que quem toma um empréstimo deixa bloqueado como garantia. Pode ser tomado se o empréstimo não for pago ou se o seu valor cair demais."
+- en: Data availability
+  of: 'e431315ba4c7'
+  term: "Disponibilidade de dados"
+  definition: "A garantia de que os dados por trás de um bloco foram mesmo publicados, para que qualquer pessoa possa verificá-lo."
+- en: Frame transaction
+  of: 'e629b92a00f6'
+  term: "Transação em quadros (frames)"
+  definition: "Um tipo de transação proposto, formado por várias etapas, para que uma carteira possa escolher suas próprias regras de assinatura e de gas."
+- en: Inclusion list
+  of: 'b69049b4d881'
+  term: "Lista de inclusão"
+  definition: "Uma lista proposta de transações em espera que o próximo bloco teria de incluir se fossem válidas e coubessem. O Ethereum não a adotou."
+- en: MEV
+  of: '3568340ddd27'
+  term: "MEV"
+  definition: "O lucro extra ao alcance de quem decide quais transações entram em um bloco e em que ordem."
+- en: Nullifier
+  of: 'f5b643a9d201'
+  term: "Anulador (nullifier)"
+  definition: "Um código de uso único que marca um depósito privado como gasto, sem mostrar de qual depósito se trata."
+- en: Searcher
+  of: 'eba48c16cb6c'
+  term: "Buscador (searcher)"
+  definition: "Quem opera bots que procuram negociações lucrativas e paga para que elas sejam incluídas em um bloco."
+- en: Sparse blobpool
+  of: '9cf1940ae69b'
+  term: "Blobpool esparsa"
+  definition: "Uma nova forma de os nós compartilharem a área de espera dos blobs, incluída na lista da atualização Glamsterdam. Para a maioria dos blobs, cada nó baixa só uma parte dos dados."
+- en: Stablecoin
+  of: 'b5b4807b80bb'
+  term: "Stablecoin"
+  definition: "Um token criado para manter um valor estável, geralmente um dólar americano."
+- en: Token
+  of: '99c900548660'
+  term: "Token"
+  definition: "Uma unidade registrada por um smart contract, que pode representar dinheiro, um voto, uma obra de arte ou qualquer outra coisa."
+- en: Validity proof
+  of: 'e1c3b5cdc90a'
+  term: "Prova de validade"
+  definition: "Uma prova de que um lote de transações foi processado corretamente, verificada antes de o resultado ser aceito."
+- en: Zero-knowledge proof
+  of: '2da8066e82e1'
+  term: "Prova de conhecimento zero"
+  definition: "Uma forma de provar que algo é verdade sem revelar por quê."
+- en: ZK rollup
+  of: 'fa55fec99a66'
+  term: "Rollup ZK"
+  definition: "Um rollup que prova que cada lote de resultados está correto com uma prova de validade."

@@ -1,0 +1,35 @@
+term: Deslizamiento (slippage)
+of: 'f376a9c795ea'
+native: null
+word:
+  en: >-
+    The word ethereum.org uses. We add the English in brackets because readers may also meet it in trading
+    apps.
+  own: >-
+    Es la palabra de ethereum.org. Añadimos el inglés entre paréntesis porque también puedes encontrarlo en
+    apps de trading.
+also:
+  - slippage
+  - deslizamiento de precio
+definition: El deslizamiento es la diferencia entre el precio que esperas en una operación y el que obtienes.
+sections:
+  - heading: Por qué ocurre
+    text:
+      - >-
+        Entre el momento en que pulsas el botón y el momento en que se ejecuta tu operación pasa un tiempo.
+        Mientras tanto, otras operaciones pueden mover el precio. La tuya también lo mueve: cuanto más grande
+        es en relación con el pool, peor es el precio. Este segundo efecto se llama impacto en el precio, y
+        hay quien lo cuenta aparte del deslizamiento. [1][2]
+  - heading: El ajuste en tu billetera
+    text:
+      - >-
+        Los exchanges te dejan elegir el deslizamiento máximo que aceptas, por ejemplo, un 0,5 %. Si el precio
+        va a ser peor, la operación falla y conservas tus tokens, aunque a menudo pagas igualmente la comisión
+        de la red. [4]
+  - heading: Cómo elegir un límite
+    text:
+      - >-
+        Si es demasiado bajo, tu operación puede fallar una y otra vez. Si es demasiado alto, los bots pueden
+        quedarse con la diferencia mediante un ataque sándwich. [3][4]
+links:
+  /topics/defi/exchanges: 'Guía temática: Exchanges y AMM'

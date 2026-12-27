@@ -1,0 +1,23 @@
+term: "Pré-confirmação"
+of: '746615d91e25'
+native: null
+also: ["preconfirmation", "preconf"]
+definition: "Uma pré-confirmação é a promessa, feita antes de um bloco existir, de que sua transação será incluída nele."
+sections:
+- heading: "Por que as pessoas querem isso"
+  text:
+  - "O Ethereum faz um bloco a cada 12 segundos. É uma longa espera quando você está pagando em uma loja ou negociando. Uma pré-confirmação pode chegar em uma fração de segundo. [1]"
+- heading: "Como funciona"
+  text:
+  - "Em um dos modelos, para rollups cuja ordem é definida pelos validadores do Ethereum, um validador que em breve vai propor um bloco assina a promessa e deposita uma quantia que pode perder. Se ele quebrar a promessa, essa quantia pode ser tomada. Isso não faz parte das regras do próprio Ethereum. [1]"
+  - "Hoje, na maioria dos rollups, a promessa vem do sequenciador, e você precisa confiar nela."
+- heading: "Dois níveis de garantia"
+  text:
+  - "Uma pré-confirmação de inclusão promete apenas que a transação estará no bloco. Uma pré-confirmação de execução promete também o resultado, como o preço de uma negociação. [1]"
+- heading: "O que ajudou"
+  text:
+  - "Desde dezembro de 2025, a lista dos próximos proponentes fica definida com uma época de antecedência e pode ser verificada por contratos. Assim fica mais fácil saber quem pode fazer uma promessa. [2]"
+more:
+  proposers-perspective-preconfirmations-new-game-town-moser: "A diferença entre prometer a inclusão e prometer um resultado."
+links:
+  /eips/eip-7917: "EIP-7917: uma escala fixa de proponentes"

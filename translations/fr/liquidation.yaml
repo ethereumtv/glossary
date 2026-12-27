@@ -1,0 +1,30 @@
+term: Liquidation
+of: '57a2d5f32884'
+native: null
+definition: Une liquidation est la vente forcée du collatéral d’un emprunteur quand il ne couvre plus
+  le prêt avec assez de marge.
+sections:
+- heading: Comment ça marche
+  text:
+  - Dans la plupart des applications de prêt, vous déposez un collatéral qui vaut plus que ce que vous
+    empruntez. L’application fixe une limite à la taille de la dette par rapport au collatéral. Si le
+    collatéral perd de la valeur, ou si la dette augmente, vous pouvez franchir cette limite. [1][2]
+  - Dans la plupart des applications, n’importe qui peut alors rembourser une partie ou la totalité de
+    votre dette et recevoir du collatéral en échange, avec un bonus. C’est l’emprunteur qui paie ce bonus.
+    [2]
+- heading: Pourquoi elle existe
+  text:
+  - Les prêteurs ne savent pas qui sont les emprunteurs et ne peuvent pas les poursuivre. [1] Des liquidations
+    rapides contribuent à assurer le remboursement des prêts. Des robots se disputent leur exécution en
+    quelques secondes. [2] Si les prix chutent trop vite, elles peuvent arriver trop tard, et les prêteurs
+    perdent de l’argent.
+- heading: Comment l’éviter
+  text:
+  - Empruntez bien en dessous de la limite, surveillez le prix de votre collatéral, et ajoutez-en ou remboursez
+    une partie du prêt avant d’atteindre la limite.
+quotes:
+  lending-borrowing-defi-explained-jakub: L’utilisateur qui veut emprunter des fonds doit fournir des
+    jetons en collatéral, d’une valeur supérieure à celle du prêt qu’il veut contracter.
+links:
+  /topics/defi/lending: 'Guide : Prêt et emprunt'
+  /topics/protocol/mev: 'Guide : MEV'

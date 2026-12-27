@@ -1,0 +1,48 @@
+term: Multisig
+category: wallets
+checked: '2026-12-27'
+also:
+- multi-signature wallet
+definition: A multisig is a wallet that needs several keys to approve a transaction.
+sections:
+- heading: How it works
+  text:
+  - You choose the owners and how many of them must agree, for example three of five. One owner proposes a transaction
+    and the others approve it. Once there are enough approvals, it can go through. On Ethereum, a multisig is a
+    smart contract that enforces the rule. [1][2]
+- heading: Why use one
+  text:
+  - With a setup such as three of five, one lost or stolen key is not enough to lose the money. Companies, teams
+    and DAOs use multisigs so that no single person can move the funds. [1]
+- heading: What it does not solve
+  text:
+  - All the owners can be shown the same false information. If enough of them approve a transaction without checking
+    what it does, the multisig will carry it out. Keeping all the keys in one place also defeats the purpose.
+clip:
+  talk: ethereum-next-decade-buterin
+  title: Ethereum in the Next Decade
+  speakers:
+  - Vitalik Buterin
+  event: EDCON 2023
+  date: '2023-05-19'
+  video: NS0P1eiW7NE
+  at: 1499
+  until: 1533
+  quote: Multisig basically says you have seven keys, or you have some number of keys, and you need like, for example,
+    four of them to do anything.
+related:
+- social-recovery
+- seed-phrase
+- smart-contract
+- passkey
+- bridge
+links:
+- label: 'Topic: Wallets'
+  page: /topics/wallets
+sources:
+- title: Introduction to smart contracts
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/smart-contracts/
+- title: Smart contract security
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/smart-contracts/security/

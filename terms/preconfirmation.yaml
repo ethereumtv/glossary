@@ -1,0 +1,65 @@
+term: Preconfirmation
+category: scaling
+checked: '2026-12-27'
+also:
+- preconf
+definition: A preconfirmation is a promise, given before a block exists, that your transaction will be included
+  in it.
+sections:
+- heading: Why people want it
+  text:
+  - Ethereum makes a block every 12 seconds. That is a long wait when you are paying in a shop or trading. A preconfirmation
+    can arrive in a fraction of a second. [1]
+- heading: How it works
+  text:
+  - In one design, for rollups whose order is set by Ethereum's validators, a validator who will soon propose a
+    block signs the promise and puts up money that it can lose. If it breaks the promise, the money can be taken.
+    This is not part of Ethereum's own rules. [1]
+  - On most rollups today, the promise comes from the sequencer, and you have to trust it.
+- heading: Two strengths
+  text:
+  - An inclusion preconfirmation promises only that the transaction will be in the block. An execution preconfirmation
+    also promises the result, such as the price of a trade. [1]
+- heading: What helped
+  text:
+  - Since December 2025, the list of coming proposers is fixed an epoch ahead and can be checked by contracts. That
+    makes it easier to know who can give a promise. [2]
+clip:
+  talk: eip-7917-deterministic-proposer-lookahead
+  title: 'EIP-7917: Deterministic Proposer Lookahead'
+  speakers:
+  - Justin Drake
+  - Lin Oshitani
+  - Pooja Ranjan
+  event: PEEPanEIP
+  date: '2025-04-21'
+  video: oFSUU91BMOg
+  at: 273
+  until: 311
+more:
+- kind: deeper
+  why: The difference between promising inclusion and promising a result.
+  talk: proposers-perspective-preconfirmations-new-game-town-moser
+  title: 'A proposer''s perspective on preconfirmations: a new game in town?'
+  speakers:
+  - Michael Moser
+  event: Devcon 7
+  date: '2024-11-12'
+  video: Wa5O4TMEdwE
+  at: 130
+related:
+- based-rollup
+- slot
+- validator
+- sequencer
+- finality
+links:
+- label: 'EIP-7917: a fixed proposer schedule'
+  page: /eips/eip-7917
+sources:
+- title: Based preconfirmations
+  publisher: Ethereum Research forum
+  url: https://ethresear.ch/t/based-preconfirmations/17353
+- title: 'EIP-7917: Deterministic proposer lookahead'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-7917

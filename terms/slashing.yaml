@@ -1,0 +1,69 @@
+term: Slashing
+category: consensus
+checked: '2026-12-27'
+definition: Slashing is the penalty that destroys part of a validator's stake and removes the validator from the
+  network, for breaking certain rules.
+sections:
+- heading: What gets punished
+  text:
+  - 'Two kinds of contradiction: proposing two different blocks for the same slot, and signing two votes that conflict.
+    Being offline is not one of them. That usually costs only small penalties. [1]'
+- heading: How much is lost
+  text:
+  - 'A small part is taken at once: for a validator with 32 ETH, about 0.008 ETH. A second penalty comes about 18
+    days later and depends on how many others were slashed around the same time. One mistake costs little. If a
+    third of all stake is slashed together, everything can go. [1][2]'
+- heading: How it happens in practice
+  text:
+  - Most cases are mistakes, not attacks. The usual one is running the same validator on two machines as a backup,
+    so that both sign. [4]
+current:
+  text: From 7 January 2027, slashing for conflicting votes is due to be switched off for a time, under EIP-8560.
+    The aim is to stop an attacker who breaks today's signatures from slashing honest validators. Slashing for double
+    proposals stays on. [3]
+  review_by: '2027-01-07'
+clip:
+  talk: phase-0-announced-eth-staking-here-preston-van-loon-bankless
+  title: Phase 0 ANNOUNCED - ETH STAKING IS HERE | Preston Van Loon of Prysmatic Labs ALPHA LEAK
+  speakers:
+  - Preston Van Loon
+  event: Bankless
+  date: '2020-11-04'
+  video: SkUiw1y3BHU
+  at: 2812
+  until: 2882
+  quote: Slashing is a mechanism in Eth2 to discourage a certain type of behavior which could confuse or delay finality.
+more:
+- kind: start
+  why: Why slashing works as a deterrent, told as one of proof of stake's superpowers.
+  talk: how-eigenlayer-unlocks-infrastructure-innovation-empire
+  title: How EigenLayer Unlocks Infrastructure Innovation | Sreeram Kannan, Calvin Liu
+  speakers:
+  - Sreeram Kannan
+  - Calvin Liu
+  event: Empire
+  date: '2023-01-23'
+  video: p5YZP7YXVIA
+  at: 702
+related:
+- validator
+- proof-of-stake
+- attestation
+- solo-staking
+- restaking
+links:
+- label: 'Topic guide: Staking & Validators'
+  page: /topics/protocol/staking
+sources:
+- title: Proof-of-stake rewards and penalties
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/
+- title: 'Electra: The Beacon Chain'
+  publisher: Ethereum consensus specifications
+  url: https://github.com/ethereum/consensus-specs/blob/master/specs/electra/beacon-chain.md
+- title: 'EIP-8560: Temporarily Disable Attester Slashings'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-8560
+- title: Home stake your ETH
+  publisher: ethereum.org
+  url: https://ethereum.org/staking/solo/

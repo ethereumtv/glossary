@@ -1,0 +1,26 @@
+term: Financement quadratique
+of: '923e5a5b81ec'
+native: null
+also:
+- quadratic funding
+- QF
+definition: Le financement quadratique est une façon de répartir un fonds d’abondement en donnant plus
+  de poids au nombre de donateurs qu’à la taille de leurs dons.
+sections:
+- heading: Comment ça marche
+  text:
+  - Chacun donne aux projets qui lui plaisent. Un fonds distinct, alimenté par des sponsors, ajoute ensuite
+    de l’argent. Pour calculer les parts, on prend la racine carrée de chaque don fait à un projet, on
+    additionne ces racines, puis on élève le total au carré. On soustrait ensuite les dons eux-mêmes.
+    Plus le reste est grand, plus la part du fonds qui revient au projet est grande. [1]
+- heading: Un exemple
+  text:
+  - Un projet reçoit 100 dollars d’une seule personne. Un autre reçoit 1 dollar de chacune des 100 personnes
+    qui le soutiennent. Les deux ont récolté 100 dollars. La formule donne au premier un score de 100
+    et au second un score de 10 000. Une fois soustraits les 100 dollars récoltés par chacun, il reste
+    0 et 9 900. Tout l’abondement va au second.
+- heading: Le point faible
+  text:
+  - On a intérêt à se faire passer pour plusieurs personnes. Il faut donc un moyen de distinguer les vrais
+    donateurs des faux comptes. C’est pourquoi on parle souvent du financement quadratique en même temps
+    que des attaques Sybil. Les systèmes de vote fondés sur la même idée ont la même faiblesse. [2]

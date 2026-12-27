@@ -1,0 +1,19 @@
+term: "Oráculo"
+of: '2d1f318b14e0'
+native: null
+also: ["oracle", "oráculo de blockchain"]
+definition: "Um oráculo é um serviço que leva informações de fora, como um preço, aos smart contracts."
+sections:
+- heading: "Por que é necessário"
+  text:
+  - "Um smart contract só enxerga o que está na sua própria blockchain. Um app de empréstimos precisa saber quanto vale o ETH, e um app de seguros pode precisar saber que tempo fez. Um contrato não consegue buscar esses fatos no mundo exterior. Alguém tem de colocá-los na blockchain, ou o app tem de se basear nos preços de mercados que já estão lá. [1][2]"
+- heading: "Como funciona"
+  text:
+  - "Muitos oráculos pedem a mesma informação a vários operadores independentes e depois combinam as respostas, por exemplo, ficando com o valor do meio. Assim, um único operador errado ou desonesto muda pouca coisa. [1]"
+- heading: "O problema do oráculo"
+  text:
+  - "Um app é tão confiável quanto o seu oráculo. Se a informação estiver errada, o contrato age com base nela mesmo assim, exatamente como foi escrito. [1] Atacantes já ganharam dinheiro empurrando um preço para cima ou para baixo em um mercado pequeno que um app usava como única fonte. [2]"
+more:
+  why-web3-needs-more-oracles-chandler-de-kock: "Para que servem os oráculos e onde os modelos atuais desperdiçam esforço."
+links:
+  /topics/defi/lending: "Guia do tema: Empréstimos"

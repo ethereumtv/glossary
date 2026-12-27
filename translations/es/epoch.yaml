@@ -1,0 +1,32 @@
+term: Época
+of: '6045f094f494'
+native: null
+also:
+  - epoch
+definition: Una época es un período de 32 slots, es decir, 6,4 minutos, en el que cada validador activo vota una vez.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        El tiempo en Ethereum se divide en slots de 12 segundos. Treinta y dos slots forman una época. En cada
+        época, los validadores se reparten al azar en 32 grupos, y cada grupo vota en un slot. [1][2]
+  - heading: Qué pasa al final
+    text:
+      - >-
+        Cuando termina una época, la red cuenta los votos, calcula recompensas y penalizaciones, y puede hacer
+        definitivos bloques anteriores. Los validadores también entran y salen en el paso de una época a otra.
+        [2][3]
+  - heading: Por qué te importa
+    text:
+      - >-
+        La finalidad se mide en épocas. Lo normal es que una transacción sea definitiva al cabo de dos o tres.
+        [3]
+quotes:
+  danny-ryan-ethereum-foundation-eth2-progress-epicenter: >-
+    Una época es un conjunto de 32 slots. Como decía, hay un slot cada 12 segundos, así que hay una época cada
+    6,4 minutos.
+more:
+  inside-ethereums-lookahead-logic-eip-7917: Slots y épocas, explicados de una vez.
+links:
+  /topics/protocol/consensus: 'Tema: Consenso'
+  /eips/eip-7917: 'EIP-7917: un calendario fijo de proponentes'

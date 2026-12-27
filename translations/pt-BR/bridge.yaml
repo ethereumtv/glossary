@@ -1,0 +1,19 @@
+term: "Ponte"
+of: '48521842b5d8'
+native: null
+also: ["bridge", "ponte entre blockchains", "ponte cross-chain"]
+definition: "Uma ponte é um sistema que leva tokens ou mensagens de uma blockchain para outra."
+sections:
+- heading: "Como funciona"
+  text:
+  - "As blockchains não conseguem ler umas às outras diretamente, então uma ponte leva a informação entre elas. Em um modelo comum, você bloqueia um token em um contrato na primeira blockchain, e a ponte cria um token correspondente na segunda. Para voltar, o token correspondente é destruído e o original é liberado. Outras pontes queimam o token em uma blockchain e o emitem na outra, ou fazem a troca usando um pool. [1]"
+- heading: "Em quem você confia"
+  text:
+  - "Algumas pontes dependem de uma empresa ou de um grupo de signatários para dizer o que aconteceu na outra blockchain. Outras dependem das próprias blockchains. O primeiro tipo pode ser mais rápido e mais simples, mas você depende de que essas pessoas sejam honestas e cuidadosas. [1][2]"
+- heading: "O principal risco"
+  text:
+  - "Um token empacotado (wrapped), o tipo criado quando o original é bloqueado, só é tão confiável quanto a ponte por trás dele. Se os tokens bloqueados forem roubados, os correspondentes podem perder todo o valor. Muitas pontes guardam grandes quantias em um só lugar, e as pontes têm estado entre os maiores alvos dos hackers. [1]"
+more:
+  walker-mayerchak-native-usdc-as-liquidity-layer-cross-chain: "O que é um token empacotado e o que acontece com ele quando uma ponte é hackeada."
+links:
+  /topics/layer-2/interop: "Guia do tema: Pontes e interoperabilidade"

@@ -1,0 +1,55 @@
+term: Liquidity pool
+category: defi
+checked: '2026-12-27'
+definition: A liquidity pool is a stock of tokens held in a smart contract, which people can trade against.
+sections:
+- heading: How it works
+  text:
+  - A traditional exchange matches a buyer with a seller. With a pool, you trade with the contract. A simple pool
+    holds two tokens, and a formula sets the price from how much of each it has. When you buy one token, there is
+    less of it left, so its price goes up. [1]
+- heading: Who fills it
+  text:
+  - Anyone can add tokens and become a liquidity provider. Traders pay a fee on each swap. Providers share it, though
+    in some pools the protocol keeps a part. [1]
+- heading: The risks
+  text:
+  - When the two prices move apart, a provider can end up with less than if they had held the tokens. This is impermanent
+    loss. [2] A bug in the contract, or a token that turns out to be worthless, can also cost you everything you
+    put in.
+clip:
+  talk: how-do-liquidity-pools-work-jakub
+  title: How Do Liquidity Pools Work?
+  speakers:
+  - Jakub (Finematics)
+  event: Finematics Educational Videos
+  date: '2020-07-20'
+  video: cizLhxSKrAc
+  at: 35
+more:
+- kind: start
+  why: The idea in a minute, and why anyone can take part.
+  talk: what-are-liquidity-pools
+  title: What Are Liquidity Pools?
+  speakers:
+  - Mark Richardson
+  event: Crypto Valley Conference 2021
+  date: '2021-10-28'
+  video: zI_NFEH1xsQ
+  at: 105
+related:
+- impermanent-loss
+- slippage
+- oracle
+- sandwich-attack
+- smart-contract
+links:
+- label: 'Topic guide: Exchanges'
+  page: /topics/defi/exchanges
+sources:
+- title: How Uniswap works
+  publisher: Uniswap documentation
+  url: https://github.com/Uniswap/docs/blob/main/content/get-started/concepts/how-uniswap-works.mdx
+- title: Glossary
+  publisher: Uniswap documentation
+  url: https://github.com/Uniswap/docs/blob/main/content/get-started/concepts/glossary.mdx

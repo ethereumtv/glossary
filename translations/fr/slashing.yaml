@@ -1,0 +1,37 @@
+term: Slashing
+of: '07ab58edde09'
+native: null
+word:
+  en: The English word is kept because ordinary French words for a penalty also cover the small ones for
+    being offline. ETHGlossary suggests "réduction", which is too vague.
+  own: On garde le mot anglais, car « pénalité » ou « sanction » désignent aussi les petites pertes d’un
+    validateur hors ligne. ETHGlossary propose « réduction », trop vague.
+definition: Le slashing est la pénalité qui détruit une partie de la mise d’un validateur et l’exclut
+  du réseau, pour avoir enfreint certaines règles.
+sections:
+- heading: Ce qui est puni
+  text:
+  - 'Deux sortes de contradiction : proposer deux blocs différents pour le même créneau (slot), et signer
+    deux votes qui se contredisent. Être hors ligne n’en fait pas partie. Cela ne coûte en général que
+    de petites pénalités. [1]'
+- heading: Combien on perd
+  text:
+  - 'Une petite part est prise tout de suite : pour un validateur avec 32 ETH, environ 0,008 ETH. Une
+    seconde pénalité tombe environ 18 jours plus tard et dépend du nombre d’autres validateurs ayant subi
+    un slashing à peu près au même moment. Une erreur isolée coûte peu. Si un tiers de toutes les mises
+    subit un slashing en même temps, tout peut être perdu. [1][2]'
+- heading: Comment cela arrive en pratique
+  text:
+  - La plupart des cas sont des erreurs, pas des attaques. La plus courante consiste à faire tourner le
+    même validateur sur deux machines, par sécurité, si bien que les deux signent. [4]
+current: À partir du 7 janvier 2027, le slashing pour votes contradictoires doit être suspendu un certain
+  temps, selon l’EIP-8560. Le but est d’empêcher un attaquant qui casserait les signatures actuelles d’infliger
+  un slashing à des validateurs honnêtes. Le slashing pour double proposition reste en vigueur. [3]
+quotes:
+  phase-0-announced-eth-staking-here-preston-van-loon-bankless: Le slashing est un mécanisme d’Eth2 destiné
+    à décourager un certain type de comportement qui pourrait perturber ou retarder la finalité.
+more:
+  how-eigenlayer-unlocks-infrastructure-innovation-empire: Pourquoi le slashing est dissuasif, présenté
+    comme l’un des superpouvoirs de la preuve d’enjeu.
+links:
+  /topics/protocol/staking: 'Guide : Staking et validateurs'

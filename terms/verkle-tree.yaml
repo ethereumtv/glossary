@@ -1,0 +1,55 @@
+term: Verkle tree
+category: cryptography
+checked: '2026-12-27'
+definition: A Verkle tree is a tree-shaped data structure, like a Merkle tree, whose proofs are much smaller.
+sections:
+- heading: How it works
+  text:
+  - In a Merkle tree, a proof has to include the neighbours of the item at every level. A Verkle tree replaces the
+    hashes with a kind of commitment that makes the neighbours unnecessary. One short proof can cover many items
+    at once. [1]
+- heading: Why Ethereum looked at it
+  text:
+  - A node stores the balance of every account and the data of every contract, and that keeps growing. With small
+    enough proofs, each block could carry the pieces needed to check it, and most nodes would not have to store
+    everything. This is called statelessness. [1][2]
+- heading: What came of it
+  text:
+  - For years, Verkle trees were the plan for Ethereum. They rely on elliptic curves, which a large quantum computer
+    could break. The proposal has been set aside in favor of a binary tree built on hashes. That plan is still a
+    draft, with no upgrade date. [1][2]
+clip:
+  talk: statelessness-verkle-trees-ballet
+  title: Statelessness & Verkle Trees
+  speakers:
+  - Guillaume Ballet
+  event: ETHOnline 2021
+  date: '2021-09-17'
+  video: f7bEtX3Z57o
+  at: 149
+  until: 169
+more:
+- kind: deeper
+  why: Why proofs in today's tree are so large, from an engineer who worked on the replacement.
+  talk: stateless-ethereum-how-verkle-trees-make-ethereum-ballet
+  title: 'Stateless Ethereum: How Verkle Trees Make Ethereum Lean and Mean'
+  speakers:
+  - Guillaume Ballet
+  event: Devcon 6
+  date: '2022-10-11'
+  video: Q7rStTKwuYs
+  at: 358
+related:
+- merkle-tree
+- light-client
+- stark
+links:
+- label: 'Topic guide: L1 scaling'
+  page: /topics/protocol/l1-scaling
+sources:
+- title: Verkle trees
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/verkle-trees/
+- title: Statelessness, state expiry and history expiry
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/statelessness/

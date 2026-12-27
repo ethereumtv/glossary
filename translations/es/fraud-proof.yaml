@@ -1,0 +1,36 @@
+term: Prueba de fraude
+of: '9d86496e35a1'
+native: null
+also:
+  - fraud proof
+  - prueba de fallo
+  - fault proof
+definition: Una prueba de fraude demuestra que un resultado publicado por un rollup optimista es incorrecto.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Un rollup optimista publica sus resultados en Ethereum sin demostrar que son correctos. Durante un
+        plazo fijo, otros pueden ejecutar las mismas transacciones y comprobarlos. Si los resultados no
+        coinciden, pueden iniciar una impugnación. En muchos diseños puede hacerlo cualquiera, aunque algunos
+        rollups lo limitan a participantes autorizados. [1]
+      - >-
+        En un diseño habitual, las dos partes van acotando la disputa hasta llegar a un solo paso del cálculo.
+        Ethereum ejecuta únicamente ese paso y ve quién tiene razón. El resultado erróneo se descarta, y la
+        parte que se equivocó puede perder un depósito. [1]
+  - heading: Qué necesita
+    text:
+      - >-
+        Las pruebas de fraude solo funcionan si los datos de las transacciones son públicos; de lo contrario,
+        nadie podría comprobar los resultados. También necesitan que haya al menos una persona honesta
+        vigilando. [1]
+  - heading: Comparada con una prueba de validez
+    text:
+      - >-
+        Una prueba de fraude muestra que algo está mal cuando ya ha ocurrido. Una prueba de validez muestra
+        que un resultado es correcto antes de que se acepte. Los rollups ZK usan la segunda. [1][2]
+more:
+  data-availability-problem-vitalik-buterin-silicon-valley: Qué hay dentro de una prueba de fraude y por qué depende de que los datos sean públicos.
+links:
+  /topics/layer-2/zk-rollups: 'Guía temática: Rollups ZK'
+  /topics/layer-2/data-availability: 'Guía temática: Disponibilidad de datos'

@@ -1,0 +1,62 @@
+term: Epoch
+category: consensus
+checked: '2026-12-27'
+definition: An epoch is a period of 32 slots, or 6.4 minutes, in which every active validator votes once.
+sections:
+- heading: How it works
+  text:
+  - Ethereum's time is cut into slots of 12 seconds. Thirty-two slots make an epoch. At each epoch, validators are
+    shuffled into 32 groups, and each group votes in one slot. [1][2]
+- heading: What happens at the end
+  text:
+  - When an epoch ends, the network counts the votes, works out rewards and penalties, and can make earlier blocks
+    final. Validators also join and leave at epoch boundaries. [2][3]
+- heading: Why it matters to you
+  text:
+  - Finality is measured in epochs. A transaction normally becomes final after two to three of them. [3]
+clip:
+  talk: danny-ryan-ethereum-foundation-eth2-progress-epicenter
+  title: 'Danny Ryan: Ethereum Foundation – An Eth2 Progress Update #393'
+  speakers:
+  - Danny Ryan
+  event: Epicenter
+  date: '2021-05-27'
+  video: rugj8KixN4Q
+  at: 1901
+  until: 1932
+  quote: An epoch is a collection of 32 slots. Like I said, slots are every 12 seconds, so an epoch is every 6.4
+    minutes.
+more:
+- kind: start
+  why: Slots and epochs in one breath.
+  talk: inside-ethereums-lookahead-logic-eip-7917
+  title: Inside Ethereum's Lookahead Logic EIP-7917
+  speakers:
+  - Justin Drake
+  - Paul Brody
+  - Pooja Ranjan
+  event: The Fusaka Files
+  date: '2025-11-15'
+  video: GR3Txx2z8nU
+  at: 427
+related:
+- slot
+- checkpoint
+- finality
+- attestation
+- validator
+links:
+- label: 'Topic: Consensus'
+  page: /topics/protocol/consensus
+- label: 'EIP-7917: a fixed proposer schedule'
+  page: /eips/eip-7917
+sources:
+- title: Proof-of-stake (PoS)
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/
+- title: The Beacon Chain
+  publisher: Ethereum consensus specifications
+  url: https://github.com/ethereum/consensus-specs/blob/master/specs/phase0/beacon-chain.md
+- title: Gasper
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/gasper/

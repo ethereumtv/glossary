@@ -1,0 +1,20 @@
+name: Report a mistake
+description: Something is wrong, unclear or out of date
+title: 'Mistake: '
+labels: [mistake]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Term, or address of the page
+    validations: { required: true }
+  - type: textarea
+    id: wrong
+    attributes:
+      label: What is wrong?
+    validations: { required: true }
+  - type: textarea
+    id: source
+    attributes:
+      label: Where can we check it?
+      description: A link to a source helps. You can leave this empty.

@@ -1,0 +1,27 @@
+term: "Rollup"
+of: 'e613dd834fbc'
+native: null
+word:
+  en: "We keep the English word, as ethereum.org does in Portuguese. It comes from “to roll up”: many transactions are rolled into one batch."
+  own: "Mantemos a palavra inglesa, como faz o ethereum.org em português. Ela vem de “to roll up”, enrolar: muitas transações são reunidas em um só lote."
+also: ["rollup de layer 2", "rollup de camada 2"]
+definition: "Um rollup é uma blockchain separada que executa transações fora do Ethereum e publica nele os dados delas, para herdar a segurança do Ethereum."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Um rollup reúne muitas transações, executa todas e as publica juntas no Ethereum, de forma comprimida. Todos os que estão no lote dividem o custo, então cada transação sai muito mais barata. [1]"
+- heading: "Por que os dados importam"
+  text:
+  - "Como os dados são publicados no Ethereum, qualquer pessoa pode copiá-los e reconstruir os registros do rollup, mesmo que o operador desapareça depois. Em um rollup criado para oferecer privacidade, partes desses registros ficam ocultas para os outros. O próprio Ethereum guarda a maior parte desses dados por apenas cerca de 18 dias, então alguém precisa salvá-los. [2][3] Uma blockchain que guarda seus dados em outro lugar não é um rollup nesse sentido."
+- heading: "Dois tipos"
+  text:
+  - "Um rollup otimista presume que seus resultados estão certos e dá um prazo para contestá-los. Um rollup ZK envia uma prova com cada resultado. [1]"
+- heading: "O que conferir"
+  text:
+  - "Muitos rollups ainda têm um operador que pode pará-los, ou um pequeno grupo que pode mudar seu código. O quanto um rollup herda do Ethereum depende desses detalhes."
+more:
+  zk-whiteboard-sessions-module-nine-introduction-zkrollups: "O que significa herdar segurança, explicado em um quadro branco."
+links:
+  /topics/layer-2/zk-rollups: "Guia do tema: Rollups ZK"
+  /topics/layer-2/data-availability: "Guia do tema: Disponibilidade de dados"
+  /eips/eip-4844: "EIP-4844: blobs"

@@ -1,0 +1,30 @@
+term: Punto de control
+of: 'd9e12c34f669'
+native: null
+also:
+  - checkpoint
+  - bloque límite de época
+definition: >-
+  Un punto de control es el bloque que marca el inicio de una época, normalmente el de su primer slot. Los
+  validadores votan los puntos de control para que la cadena sea definitiva.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        El voto de cada validador señala el bloque más reciente que ve, pero esa parte no hace definitivo
+        nada. Para llegar a la finalidad, los validadores votan puntos de control, uno por época. Si el primer
+        slot de la época está vacío, hace de punto de control el último bloque anterior. [1]
+  - heading: Primero justificado, después finalizado
+    text:
+      - >-
+        Cuando un punto de control recibe el voto de validadores que suman dos tercios de todo el ETH en
+        staking, queda justificado. Cuando el siguiente punto de control se justifica sobre él, el primero
+        queda finalizado. Todos los bloques anteriores también son definitivos. [2]
+  - heading: Otro significado
+    text:
+      - >-
+        Un nodo nuevo también puede arrancar desde un punto de control reciente y finalizado que obtiene de
+        una fuente en la que confía, en lugar de volver a ejecutar toda la cadena desde el principio. Esto se
+        llama sincronización desde un punto de control (checkpoint sync). [3]
+links:
+  /topics/protocol/consensus: 'Tema: Consenso'

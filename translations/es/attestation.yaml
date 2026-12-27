@@ -1,0 +1,42 @@
+term: Atestación
+of: '7d1caa024dc9'
+native: null
+word:
+  en: >-
+    The word ethereum.org uses. The text explains it as a signed vote.
+  own: >-
+    Es la palabra de ethereum.org. Aquí la explicamos como un voto firmado.
+also:
+  - attestation
+  - voto
+definition: >-
+  Una atestación es el voto firmado de un validador. Indica qué bloque ve ese validador como cabeza de la
+  cadena y qué puntos de control respalda.
+sections:
+  - heading: Qué contiene
+    text:
+      - >-
+        Una atestación lleva dos votos. Uno es para el bloque más reciente que ve el validador, llamado cabeza
+        de la cadena. El otro es para un par de puntos de control, y es el que permite que los bloques lleguen
+        a ser definitivos. [1]
+  - heading: Cómo funciona
+    text:
+      - >-
+        Cada validador activo emite una atestación por época, es decir, cada 6,4 minutos. Le toca hacerlo en
+        un slot concreto de esa época, que comparte con un grupo de validadores elegido al azar, llamado
+        comité. [1]
+      - >-
+        Cuando varios validadores de un comité emiten el mismo voto, sus firmas se combinan en una sola. Así
+        se ahorra espacio en los bloques y resulta barato difundir cientos de miles de votos. [1]
+  - heading: Por qué importa
+    text:
+      - >-
+        Las atestaciones deciden qué cadena sigue la red y cuándo un bloque pasa a ser definitivo. Los
+        validadores ganan recompensas por votar bien y a tiempo, y pagan una pequeña penalización cuando se
+        saltan un voto. [2]
+more:
+  eip-3076-validator-client-interchange-format: Qué significa un voto para la red y por qué es peligroso firmar dos que se contradicen.
+links:
+  /topics/protocol/consensus: 'Tema: Consenso'
+  /topics/protocol/staking: 'Guía temática: Staking y validadores'
+  /eips/eip-7549: 'EIP-7549: votos más pequeños'

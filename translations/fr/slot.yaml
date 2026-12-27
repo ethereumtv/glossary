@@ -1,0 +1,29 @@
+term: Créneau (slot)
+of: 'ec1ff6bc2f56'
+native: null
+word:
+  en: '"Créneau" is the word in ethereum.org''s French glossary. The English stays in brackets because
+    technical documents use it.'
+  own: « Créneau » est le mot du glossaire français d’ethereum.org. L’anglais reste entre parenthèses,
+    car c’est celui des documents techniques.
+also:
+- slot
+definition: Un créneau (slot) est une fenêtre de 12 secondes pendant laquelle un seul validateur peut
+  proposer un bloc.
+sections:
+- heading: Comment ça marche
+  text:
+  - Pour chaque créneau, Ethereum tire au sort un validateur qui proposera un bloc. Un groupe d’autres
+    validateurs vote sur ce qu’il voit. Trente-deux créneaux forment une époque. [1]
+- heading: Les créneaux vides
+  text:
+  - Un créneau peut rester vide si le validateur choisi est hors ligne ou trop en retard. Le suivant se
+    déroule alors normalement. Les créneaux et les blocs sont donc comptés séparément, et leurs numéros
+    diffèrent. [1][2]
+- heading: Ce que cela change pour vous
+  text:
+  - 'Une transaction attend au moins le créneau suivant : elle prend donc quelques secondes dans le meilleur
+    des cas. C’est plus long si les blocs sont pleins ou si vos frais sont bas. [2]'
+links:
+  /topics/protocol/consensus: 'Thème : Consensus'
+  /eips/eip-7732: 'EIP-7732 : un créneau divisé en deux'

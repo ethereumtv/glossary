@@ -1,0 +1,34 @@
+term: Récupération sociale
+of: '66f2627a3f5a'
+native: null
+also:
+- social recovery
+definition: La récupération sociale est une façon de retrouver l’accès à un portefeuille avec l’aide de
+  personnes ou d’appareils choisis à l’avance.
+sections:
+- heading: Comment ça marche
+  text:
+  - Vous utilisez le portefeuille avec une seule clé, comme d’habitude. Vous désignez aussi des gardiens,
+    par exemple des amis, un second téléphone ou une entreprise. Si vous perdez la clé, un nombre suffisant
+    d’entre eux peuvent en définir ensemble une nouvelle, par exemple trois sur cinq. [1]
+- heading: Ce que peuvent faire les gardiens
+  text:
+  - Si la règle exige plus d’un gardien, aucun ne peut agir seul. Mais s’ils sont assez nombreux à agir
+    ensemble, ils peuvent remplacer votre clé par la leur et s’emparer du portefeuille. C’est pour cela
+    que le choix compte. [1]
+- heading: Ce qu’il vous faut
+  text:
+  - Sur Ethereum, la récupération sociale repose en général sur un smart contract, qui fait respecter
+    la règle. Un compte ordinaire peut ajouter ce type de code, mais son ancienne clé garde le contrôle
+    total. [2][3]
+- heading: Choisir ses gardiens
+  text:
+  - Prenez des personnes issues de différentes parties de votre vie et qui ne se connaissent pas, pour
+    qu’elles ne puissent pas facilement s’entendre contre vous. Vous pouvez changer de gardiens plus tard,
+    en général après un délai. [1]
+more:
+  social-recovery-ibragimov: Une conférence plus récente sur la récupération des comptes intelligents,
+    avec une proposition de standard.
+links:
+  /topics/protocol/account-abstraction: 'Guide : Abstraction de compte'
+  /topics/wallets: 'Thème : Portefeuilles'

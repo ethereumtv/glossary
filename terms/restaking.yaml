@@ -1,0 +1,58 @@
+term: Restaking
+category: consensus
+checked: '2026-12-27'
+definition: Restaking means using ETH that is already staked to secure other services too, for extra reward and
+  extra risk.
+sections:
+- heading: How it works
+  text:
+  - Staked ETH secures Ethereum because it can be taken away from those who cheat. Restaking makes the same ETH
+    answer for other services as well, such as a bridge or an oracle. Each service sets its own rules, and pays
+    those who secure it. EigenLayer made the idea widely known. [1]
+- heading: Why services use it
+  text:
+  - A new service would otherwise have to find its own group of people willing to put money at risk. With restaking,
+    it can borrow security from people who already stake ETH. [1]
+- heading: The risks
+  text:
+  - The same ETH can now be lost for more reasons. If the same stake backs several services, losing it over one
+    leaves the others weaker too. [1] Ethereum's co-founder Vitalik Buterin has also warned against designs that
+    could push Ethereum itself to step in when an outside service fails. [2]
+clip:
+  talk: eigenlayer-will-change-ethereum-forever-bankless
+  title: EigenLayer Will Change Ethereum Forever
+  speakers:
+  - Sreeram Kannan
+  event: Bankless
+  date: '2023-06-05'
+  video: HcEGXoC57Rw
+  at: 1312
+  until: 1372
+  quote: Restaking is the idea that the same stake that is used for securing the Ethereum proof-of-stake network
+    can now be used to secure many other networks.
+more:
+- kind: deeper
+  why: The idea explained by the founder of EigenLayer.
+  talk: zk7-hyperscale-data-availability-zk-systems-sreeram-kanan
+  title: 'ZK7: Hyperscale Data Availability for ZK Systems - Sreeram Kannan - UoW / Layr Labs'
+  speakers:
+  - Sreeram Kannan
+  event: Zero Knowledge
+  date: '2022-05-01'
+  video: OtUOXTqrSyg
+  at: 876
+related:
+- proof-of-stake
+- slashing
+- validator
+- solo-staking
+links:
+- label: 'Topic guide: Staking & Validators'
+  page: /topics/protocol/staking
+sources:
+- title: What is restaking?
+  publisher: ethereum.org
+  url: https://ethereum.org/restaking/
+- title: Don't overload Ethereum's consensus
+  publisher: Vitalik Buterin
+  url: https://vitalik.eth.limo/general/2023/05/21/dont_overload.html

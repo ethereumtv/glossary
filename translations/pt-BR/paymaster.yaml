@@ -1,0 +1,23 @@
+term: "Pagador de gas (paymaster)"
+of: 'a57c2a5ab6ae'
+native: null
+word:
+  en: "The Portuguese is our own wording. Alchemy's pages in Brazilian Portuguese keep “paymaster”."
+  own: "A expressão em português é nossa. As páginas da Alchemy em português do Brasil mantêm “paymaster”."
+also: ["paymaster"]
+definition: "Um pagador de gas é um smart contract que paga o gas da transação de outra pessoa."
+sections:
+- heading: "Por que existe"
+  text:
+  - "Toda transação no Ethereum custa gas, e o gas é pago em ETH. Quem só tem dólares em uma stablecoin, ou ainda não tem nada, precisaria primeiro comprar ETH. Um pagador de gas elimina essa etapa. [1][2]"
+- heading: "Como funciona"
+  text:
+  - "Os pagadores de gas fazem parte da ERC-4337, um padrão para carteiras de smart contract. O pagador mantém um depósito em ETH. Quando chega o pedido de um usuário, ele consulta suas próprias regras e, se elas forem cumpridas, paga o gas com esse depósito. [1]"
+- heading: "Quem paga no fim das contas"
+  text:
+  - "Um app pode bancar o gas de seus usuários como um custo do negócio. Ou o pagador cobra do usuário um token, como uma stablecoin, para cobrir o gas. [1][2]"
+more:
+  how-coinbase-might-bring-1-billion-people-onchain-unchained: "O que um pagador de gas muda para quem usa um app pela primeira vez."
+links:
+  /eips/eip-4337: "ERC-4337: contas inteligentes"
+  /topics/protocol/account-abstraction: "Guia do tema: Abstração de contas"

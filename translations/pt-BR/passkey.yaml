@@ -1,0 +1,21 @@
+term: "Chave de acesso (passkey)"
+of: '22a113a40f04'
+native: null
+word:
+  en: "“Chave de acesso” is what Google calls it in Brazil. The Brazilian tech press often says “passkey”."
+  own: "“Chave de acesso” é o nome que o Google usa no Brasil. A imprensa brasileira de tecnologia muitas vezes diz “passkey”."
+also: ["passkey"]
+definition: "Uma chave de acesso é uma chave de login guardada no celular, no computador ou no gerenciador de senhas e desbloqueada com o rosto, a impressão digital ou um PIN. Algumas carteiras a usam no lugar de uma frase de recuperação."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Seu aparelho cria um par de chaves para um site ou app. A pública vai para o site. A privada faz o seu login e nunca é digitada nem mostrada, então um site falso não consegue enganar você para que a entregue. [1]"
+- heading: "Em uma carteira"
+  text:
+  - "Uma chave de acesso usa um tipo de assinatura diferente do de uma conta comum do Ethereum. Uma carteira de smart contract pode verificá-la e aprovar sua transação. Desde dezembro de 2025, uma função embutida no Ethereum tornou essa verificação muito mais barata. [2]"
+- heading: "No que prestar atenção"
+  text:
+  - "Muitas chaves de acesso são copiadas para seus outros aparelhos pela sua conta da Apple, do Google ou do gerenciador de senhas. Proteja bem essa conta. Outras ficam em um só aparelho. Se você perder o acesso à sua e não tiver outra forma de recuperação, pode perder a carteira. [1][3]"
+links:
+  /eips/eip-7951: "EIP-7951: assinaturas com chaves de acesso"
+  /topics/protocol/account-abstraction: "Guia do tema: Abstração de contas"

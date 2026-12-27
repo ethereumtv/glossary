@@ -1,0 +1,37 @@
+term: Cliente ligero
+of: '9ea293abea6a'
+native: null
+also:
+  - light client
+  - nodo ligero
+definition: >-
+  Un cliente ligero es un programa que comprueba Ethereum con pocos datos, en lugar de descargarlo y
+  ejecutarlo todo.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Descarga solo los resúmenes breves de los bloques, llamados cabeceras. Un grupo de 512 validadores, el
+        comité de sincronización, firma cada cabecera nueva. El grupo cambia cada 27 horas, más o menos. Si ha
+        firmado un número suficiente de sus miembros, el cliente ligero acepta la cabecera y la usa para
+        comprobar cualquier saldo o transacción que reciba. [1][2]
+  - heading: Por qué importa
+    text:
+      - >-
+        La mayoría de las billeteras pregunta al servidor de una empresa qué hay en la cadena y se cree la
+        respuesta. Un cliente ligero puede comprobarla, y es lo bastante pequeño para funcionar en un teléfono
+        o en un navegador. [1]
+  - heading: Qué no hace
+    text:
+      - >-
+        No ejecuta las transacciones por sí mismo, así que confía en que la mayoría del comité de
+        sincronización sea honesta. Es una garantía más débil que la de operar un nodo completo, pero mucho
+        mejor que no comprobar nada. [1]
+quotes:
+  cross-chain-bridging-next-generation-safer-bridges-how-lumi: >-
+    En esencia, los clientes ligeros ayudan a los usuarios a interactuar con una blockchain de forma
+    descentralizada y segura sin tener que sincronizar todo el estado de la blockchain.
+more:
+  eth-2-0-light-clients-how-light-light-nava: Qué tiene que hacer un cliente ligero y los pocos datos que debería necesitar.
+links:
+  /topics/protocol/l1-scaling: 'Guía temática: Escalabilidad de L1'

@@ -1,0 +1,35 @@
+term: Validador
+of: '15510121bbe7'
+native: null
+also:
+  - validator
+definition: Un validador es un participante que ha puesto ETH en staking para proponer bloques y votarlos.
+sections:
+  - heading: Qué hace
+    text:
+      - >-
+        Cada seis minutos, más o menos, un validador vota sobre el estado de la cadena. De vez en cuando sale
+        elegido al azar para proponer un bloque. Gana ETH por ambas cosas. [1][2]
+  - heading: Qué hace falta
+    text:
+      - >-
+        Un depósito de al menos 32 ETH y una computadora que ejecute el software de Ethereum todo el tiempo.
+        Desde mayo de 2025, un validador puede tener hasta 2.048 ETH, así que los grandes operadores necesitan
+        menos validadores. [1][3]
+  - heading: Qué puede perder
+    text:
+      - >-
+        Estar desconectado suele costar pequeñas penalizaciones. Aumentan si hay tantos validadores
+        desconectados que la cadena deja de finalizar bloques. Firmar mensajes contradictorios puede llevar al
+        slashing, que expulsa al validador y destruye parte de su ETH en staking, o todo si muchos lo sufren a
+        la vez. [2]
+  - heading: ¿Validador o nodo?
+    text:
+      - >-
+        Un nodo completo es un programa que sigue la cadena y comprueba cada bloque. Un validador necesita
+        uno, pero cualquiera puede operar un nodo sin hacer staking. [1][4]
+quotes:
+  cyfrin-updraft-rocket-pool-reth-integration-full-course: El propósito del staking de ETH es operar validadores, dar seguridad a la red y ganar recompensas en ETH.
+links:
+  /topics/protocol/staking: 'Guía temática: Staking y validadores'
+  /eips/eip-7251: 'EIP-7251: validadores más grandes'

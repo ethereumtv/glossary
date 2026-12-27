@@ -1,0 +1,26 @@
+term: "Rollup sequenciado pelo Ethereum (based rollup)"
+of: 'd9ca3ff80e32'
+native: null
+word:
+  en: "Our own wording: we found no settled Portuguese term, and the literal “rollup baseado” would leave readers asking “based on what?”."
+  own: "A expressão é nossa: não encontramos um termo consagrado em português, e “rollup baseado”, ao pé da letra, deixaria a pergunta “baseado em quê?”."
+also: ["based rollup", "rollup baseado"]
+definition: "Em um rollup sequenciado pelo Ethereum, quem decide a ordem das transações são os validadores que propõem os blocos do Ethereum, junto com seus construtores. O rollup não tem um sequenciador próprio."
+sections:
+- heading: "Como funciona"
+  text:
+  - "A maioria dos rollups depende de um sequenciador, um operador que põe as transações em ordem. Um rollup sequenciado pelo Ethereum deixa essa tarefa com o Ethereum. Quem propõe o próximo bloco do Ethereum pode incluir nele o próximo bloco do rollup, sem pedir permissão. [1]"
+- heading: "O que ele ganha"
+  text:
+  - "No modelo básico, a ordenação continua funcionando enquanto o Ethereum funcionar e herda a descentralização dele e boa parte de sua resistência à censura. Não há um sequenciador único que possa sair do ar ou barrar você. Um rollup que adota operadores aprovados abre mão de parte disso. Outras partes do rollup, como suas provas, ainda podem falhar. [1]"
+- heading: "Do que ele abre mão"
+  text:
+  - "O rollup abre mão da receita que viria da ordenação das transações, porque esse valor vai para o Ethereum. [1]"
+  - "As confirmações também seguem o ritmo do Ethereum, com blocos a cada 12 segundos, a menos que o rollup adote pré-confirmações, que são promessas feitas antes de o bloco existir. O Taiko, um rollup desse tipo, passou a usá-las em 2025 com uma lista curta de operadores aprovados. Com isso, voltou a ser preciso confiar um pouco em alguém. [2][3]"
+quotes:
+  ethereums-goldilocks-zone-blob-discussion-more-daily-gwei: "Nos termos mais simples: um based rollup é um rollup que usa a rede de validadores da L1 do Ethereum para o seu sequenciamento."
+more:
+  taiko-based-boosted-rollups-explainer-rollup: "Como uma equipe construiu o seu e o que “sem sequenciador” quer dizer na prática."
+links:
+  /topics/layer-2/interop: "Guia do tema: Pontes e interoperabilidade"
+  /eips/eip-7917: "EIP-7917: uma escala fixa de proponentes"

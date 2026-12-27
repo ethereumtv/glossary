@@ -1,0 +1,35 @@
+term: Phrase de récupération
+of: '57d2dad5e38e'
+native: null
+word:
+  en: Says what the phrase is for. ethereum.org lists it next to "phrase secrète". "Phrase mnémonique"
+    also exists but is harder to understand.
+  own: L’expression dit à quoi sert la phrase. ethereum.org l’emploie à côté de « phrase secrète ». « Phrase
+    mnémonique » existe aussi, mais se comprend moins bien.
+also:
+- seed phrase
+- phrase secrète
+- phrase mnémonique
+definition: Une phrase de récupération est une liste de mots, en général 12 ou 24, qui permet de restaurer
+  un portefeuille. Quiconque la détient contrôle tous les comptes créés à partir d’elle.
+sections:
+- heading: Comment ça marche
+  text:
+  - 'À leur création, beaucoup de portefeuilles tirent un nombre au hasard et le transforment en mots
+    choisis dans une liste fixe de 2 048. Certains portefeuilles, comme ceux qui utilisent une clé d’accès
+    (passkey), n’ont pas de phrase de récupération. [2] Les comptes du portefeuille sont calculés à partir
+    de ces mots : la même phrase les fait donc réapparaître dans un portefeuille compatible. [1]'
+  - Un compte que vous avez importé avec sa propre clé privée n’est pas compris. Sauvegardez aussi cette
+    clé.
+- heading: Comment la conserver
+  text:
+  - Écrivez-la sur du papier ou du métal et rangez-la en lieu sûr. Ne la photographiez pas, ne l’envoyez
+    pas par e-mail et ne la mettez pas dans un stockage en ligne. Si elle est perdue, personne ne peut
+    la réinitialiser pour vous. [2]
+- heading: La règle qui déjoue la plupart des arnaques
+  text:
+  - Aucune équipe d’assistance, aucun site, aucun airdrop n’a jamais besoin de votre phrase de récupération.
+    Quiconque vous la demande veut voler vos fonds. Ne la saisissez que dans votre propre portefeuille,
+    quand vous le restaurez. [2]
+links:
+  /topics/wallets: 'Thème : Portefeuilles'

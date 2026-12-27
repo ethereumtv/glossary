@@ -1,0 +1,44 @@
+# Terms that have no page of their own. Some link to the page on Ethereum TV that explains them.
+- term: Account abstraction
+  definition: Letting accounts follow programmable rules, for example for signatures, recovery and who pays the gas.
+  page: /topics/protocol/account-abstraction
+- term: Blob
+  definition: A large, temporary piece of data that rollups attach to Ethereum blocks at low cost.
+  page: /eips/eip-4844
+- term: Bundler
+  definition: The operator that gathers requests from smart contract wallets and sends them to Ethereum in one transaction.
+  page: /eips/eip-4337
+- term: Collateral
+  definition: Something of value that a borrower locks up as a guarantee. It can be taken if the loan is not repaid, or if its value falls too far.
+- term: Data availability
+  definition: The guarantee that the data behind a block was really published, so that anyone can check it.
+  page: /topics/layer-2/data-availability
+- term: Frame transaction
+  definition: A proposed kind of transaction made of several steps, so that a wallet can choose its own rules for signatures and gas.
+  page: /eips/eip-8141
+- term: Inclusion list
+  definition: A proposed list of waiting transactions that the next block would have to include if they are valid and fit. Ethereum has not adopted it.
+  page: /eips/eip-7805
+- term: MEV
+  definition: The extra profit available to whoever decides which transactions go in a block, and in what order.
+  page: /topics/protocol/mev
+- term: Nullifier
+  definition: A one-time code that marks a private deposit as spent, without showing which deposit it was.
+- term: Searcher
+  definition: Someone who runs bots that look for profitable trades and pay to have them included in a block.
+- term: Sparse blobpool
+  definition: A new way for nodes to share the waiting area for blobs, listed for the Glamsterdam upgrade. For most blobs, each node downloads only part of the data.
+- term: Stablecoin
+  definition: A token designed to keep a steady value, usually one US dollar.
+  page: /topics/stablecoins/design-reserves
+- term: Token
+  definition: A unit recorded by a smart contract, which can stand for money, a vote, an artwork or anything else.
+- term: Validity proof
+  definition: A proof that a batch of transactions was processed correctly, checked before the result is accepted.
+  page: /topics/layer-2/zk-rollups
+- term: Zero-knowledge proof
+  definition: A way to prove that something is true without revealing why.
+  page: /topics/privacy/zk-proofs
+- term: ZK rollup
+  definition: A rollup that proves each batch of results is correct with a validity proof.
+  page: /topics/layer-2/zk-rollups

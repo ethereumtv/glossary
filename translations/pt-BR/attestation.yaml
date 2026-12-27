@@ -1,0 +1,25 @@
+term: "Atestação"
+of: '7d1caa024dc9'
+native: null
+word:
+  en: "The word ethereum.org uses. In everyday Portuguese it suggests a certificate, so the text also says vote."
+  own: "É a palavra do ethereum.org. Na linguagem comum, lembra um atestado ou certificado; por isso o texto também fala em voto."
+also: ["voto", "attestation"]
+definition: "Uma atestação é o voto assinado de um validador. Ela diz qual bloco o validador vê como o topo da cadeia e quais pontos de verificação ele apoia."
+sections:
+- heading: "O que ela contém"
+  text:
+  - "Uma atestação traz dois votos. Um é para o bloco mais novo que o validador vê, chamado de topo da cadeia. O outro é para um par de pontos de verificação, e é assim que os blocos se tornam finais. [1]"
+- heading: "Como funciona"
+  text:
+  - "Todo validador ativo faz uma atestação por época, ou seja, a cada 6,4 minutos. A vez dele cai em um dos slots dessa época, junto com um grupo aleatório de validadores chamado comitê. [1]"
+  - "Quando validadores de um comitê dão o mesmo voto, suas assinaturas são combinadas em uma só. Isso economiza espaço nos blocos e torna barato compartilhar centenas de milhares de votos. [1]"
+- heading: "Por que importa"
+  text:
+  - "As atestações decidem qual cadeia a rede segue e quando um bloco se torna final. Os validadores ganham recompensas por votar corretamente e no prazo, e pagam uma pequena penalidade quando deixam de votar. [2]"
+more:
+  eip-3076-validator-client-interchange-format: "O que um voto significa para a rede e por que é perigoso assinar dois votos em conflito."
+links:
+  /topics/protocol/consensus: "Tema: Consenso"
+  /topics/protocol/staking: "Guia do tema: Staking e validadores"
+  /eips/eip-7549: "EIP-7549: votos menores"

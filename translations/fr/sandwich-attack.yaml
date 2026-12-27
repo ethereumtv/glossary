@@ -1,0 +1,31 @@
+term: Attaque sandwich
+of: '8ab7afee35aa'
+native: null
+also:
+- sandwich attack
+- échange en sandwich
+definition: Une attaque sandwich place un échange juste avant celui de quelqu’un et un autre juste après,
+  pour profiter de la variation de prix que cet échange provoque.
+sections:
+- heading: Comment ça marche
+  text:
+  - Un robot voit votre échange en attente dans la mempool publique. Il achète d’abord le même jeton,
+    ce qui fait monter le prix. Votre échange passe à ce prix moins favorable et le fait encore monter.
+    Le robot revend alors. Il garde le gain, une fois payés les frais et ce que lui coûte le placement
+    de ses échanges. Ce gain vient de votre moins bon prix. [1]
+- heading: Qui est exposé
+  text:
+  - Les gros échanges, les petits pools et une tolérance de glissement (slippage) généreuse rendent l’opération
+    rentable. Votre limite de glissement plafonne les dégâts mais ne les empêche pas, car un robot peut
+    pousser le prix juste en deçà de cette limite. Une limite serrée lui laisse moins à prendre. [1][2]
+- heading: Comment vous protéger
+  text:
+  - Fixez une limite de glissement basse. Certains portefeuilles et certaines applications envoient les
+    échanges par un canal privé, pour que la plupart des robots ne puissent pas les voir à l’avance. Vous
+    dépendez alors de ceux qui gèrent ce canal. [1]
+more:
+  dexs-uniswap-origin-intents-scaling-lvr-season-6-bell-curve: Les deux échanges placés autour du vôtre,
+    dans un podcast sur l’histoire des plateformes d’échange.
+links:
+  /topics/protocol/mev: 'Guide : MEV'
+  /topics/defi/exchanges: 'Guide : Exchanges et AMM'

@@ -1,0 +1,73 @@
+term: Proposer-builder separation
+category: consensus
+checked: '2026-12-27'
+also:
+- PBS
+definition: Proposer-builder separation, or PBS, splits the job of building a block from the job of proposing it.
+sections:
+- heading: Why split it
+  text:
+  - Choosing the order of transactions can be worth a lot of money, known as MEV, but takes skill and fast machines.
+    If every validator had to do it, large operators would earn more than people who stake at home. With PBS, specialists
+    build the blocks and any validator can sell its turn to the highest bidder. [1]
+- heading: How it works today
+  text:
+  - The split is not part of Ethereum's rules. Most validators run a program called MEV-Boost. It receives offers
+    through relays, middlemen that both sides have to trust. [1][2][4]
+- heading: The cost
+  text:
+  - A few builders make most of the blocks, which gives them power over what gets in. PBS does not prevent censorship
+    by itself. [1][3]
+current:
+  text: EIP-7732 would move the split into Ethereum's own rules, so that relays are no longer required. It is part
+    of the Glamsterdam upgrade, planned for 26 January 2027. [4][5]
+  review_by: '2027-01-26'
+clip:
+  talk: evaluating-pbs-experiment-early-insights-mev-boost-dunne
+  title: 'Evaluating the PBS Experiment: Early insights from MEV-Boost and the Builder Market by Jolene Dunne'
+  speakers:
+  - Jolene Dunne
+  event: Devcon 6
+  date: '2022-10-11'
+  video: BFVSRSN5E_A
+  at: 54
+  until: 96
+more:
+- kind: deeper
+  why: PBS as a way of thinking about the protocol, from a researcher who works on it.
+  talk: updates-proposer-builder-separation-monnot
+  title: Updates on Proposer-Builder Separation
+  speakers:
+  - Barnabe Monnot
+  event: Devcon 6
+  date: '2022-10-11'
+  video: sQQ2UYB3qOI
+  at: 398
+related:
+- block-builder
+- validator
+- censorship-resistance
+- slot
+links:
+- label: 'EIP-7732: PBS inside the protocol'
+  page: /eips/eip-7732
+- label: 'Topic guide: MEV'
+  page: /topics/protocol/mev
+- label: 'Upgrade: Glamsterdam'
+  page: /upgrades/glamsterdam
+sources:
+- title: Proposer-builder separation
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/pbs/
+- title: Maximal extractable value (MEV)
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/mev/
+- title: 'EIP-7805: Fork-choice enforced Inclusion Lists (FOCIL)'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-7805
+- title: 'EIP-7732: Enshrined Proposer-Builder Separation'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-7732
+- title: Glamsterdam
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/glamsterdam/

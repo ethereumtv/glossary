@@ -1,0 +1,58 @@
+term: Client diversity
+category: security
+checked: '2026-12-27'
+definition: Client diversity means that Ethereum's nodes run several independent pieces of software. As long as
+  none is used too widely, a bug in one does much less harm to the network.
+sections:
+- heading: What a client is
+  text:
+  - 'A client is the software that runs an Ethereum node. Independent teams write their own versions from the same
+    specification. A node needs two: one for running transactions, such as Geth or Nethermind, and one for agreeing
+    on blocks, such as Lighthouse or Prysm. [1][2]'
+- heading: Why it matters
+  text:
+  - The share of validators that run each client decides how bad a bug can get. If a faulty client runs more than
+    a third of them, blocks can stop becoming final. With more than two-thirds, the network could finalize a wrong
+    chain, and its validators could lose much of their stake trying to leave it. [1]
+- heading: What to aim for
+  text:
+  - Ideally no client goes above a third. People who run validators can help by choosing a less common client. [1]
+clip:
+  talk: improving-ethereum-resilience-multi-node-validator-winter
+  title: Improving Ethereum Resilience With Multi node Validator Setups
+  speakers:
+  - Luca Winter
+  event: EthStaker at Devconnect Buenos Aires 2025
+  date: '2025-11-18'
+  video: cGqgtzBsFGQ
+  at: 36
+  until: 65
+  quote: Client diversity is the idea of having multiple clients, so that in case one client has an issue, Ethereum
+    doesn't stop, we just keep going.
+more:
+- kind: start
+  why: 'The reasoning in plain words: assume bugs will happen, then limit the damage.'
+  talk: client-diversity-chat-core-dev-updates-daily-gwei-refuel-717
+  title: 'Client diversity chat, Core dev updates - The Daily Gwei Refuel #717 - Ethereum Updates'
+  speakers:
+  - Anthony Sassano
+  event: The Daily Gwei
+  date: '2024-01-22'
+  video: V6zQn-nxexc
+  at: 434
+related:
+- finality
+- validator
+- solo-staking
+- slashing
+- hard-fork
+links:
+- label: 'Topic guide: Staking & Validators'
+  page: /topics/protocol/staking
+sources:
+- title: Client diversity
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/nodes-and-clients/client-diversity/
+- title: Nodes and clients
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/nodes-and-clients/

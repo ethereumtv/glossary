@@ -1,0 +1,30 @@
+term: Époque
+of: '6045f094f494'
+native: null
+also:
+- epoch
+definition: Une époque est une période de 32 créneaux (slots), soit 6,4 minutes, pendant laquelle chaque
+  validateur actif vote une fois.
+sections:
+- heading: Comment ça marche
+  text:
+  - Sur Ethereum, le temps est découpé en créneaux de 12 secondes. Trente-deux créneaux forment une époque.
+    À chaque époque, les validateurs sont répartis au hasard en 32 groupes, et chaque groupe vote dans
+    un créneau. [1][2]
+- heading: Ce qui se passe à la fin
+  text:
+  - Quand une époque se termine, le réseau compte les votes, calcule les récompenses et les pénalités,
+    et peut rendre définitifs des blocs antérieurs. C’est aussi au passage d’une époque à l’autre que
+    des validateurs entrent et sortent. [2][3]
+- heading: Ce que cela change pour vous
+  text:
+  - La finalité se mesure en époques. Une transaction devient normalement définitive au bout de deux à
+    trois époques. [3]
+quotes:
+  danny-ryan-ethereum-foundation-eth2-progress-epicenter: Une époque, c’est un ensemble de 32 créneaux.
+    Comme je l’ai dit, il y a un créneau toutes les 12 secondes, donc une époque toutes les 6,4 minutes.
+more:
+  inside-ethereums-lookahead-logic-eip-7917: Les créneaux et les époques en une phrase.
+links:
+  /topics/protocol/consensus: 'Thème : Consensus'
+  /eips/eip-7917: 'EIP-7917 : un calendrier fixe des proposeurs'

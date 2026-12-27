@@ -1,0 +1,54 @@
+term: Checkpoint
+category: consensus
+checked: '2026-12-27'
+also:
+- epoch boundary block
+definition: A checkpoint is the block that marks the start of an epoch, usually the one in its first slot. Validators
+  vote on checkpoints to make the chain final.
+sections:
+- heading: How it works
+  text:
+  - Each validator's vote names the newest block it sees, but that part does not make anything final. For finality,
+    validators vote on checkpoints, one for each epoch. If the first slot of the epoch is empty, the latest block
+    before it serves as the checkpoint. [1]
+- heading: Justified, then final
+  text:
+  - When validators holding two-thirds of all staked ETH vote for a checkpoint, it becomes justified. When the next
+    checkpoint is justified on top of it, the first one becomes finalized. Every block before it is final too. [2]
+- heading: Another meaning
+  text:
+  - A new node can also start from a recent finalized checkpoint that it gets from a source it trusts, in place
+    of replaying the chain from the beginning. This is called checkpoint sync. [3]
+clip:
+  talk: leanconsensus-call-6-3-slot-finality
+  title: 'leanConsensus Call #6: 3-slot finality'
+  speakers:
+  - Vitalik Buterin
+  - Luca Zanolini
+  - Justin Drake
+  - Francesco D'Amato
+  - Roberto Saltini
+  event: leanConsensus Calls
+  date: '2025-05-16'
+  video: Eft4K0lGdBo
+  at: 731
+  until: 761
+related:
+- epoch
+- finality
+- attestation
+- fork-choice
+- proof-of-stake
+links:
+- label: 'Topic: Consensus'
+  page: /topics/protocol/consensus
+sources:
+- title: Attestations
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/attestations/
+- title: Gasper
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/gasper/
+- title: Weak subjectivity
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/weak-subjectivity/

@@ -1,0 +1,21 @@
+term: "Limite de gas"
+of: '845918ef512d'
+native: null
+also: ["gas limit", "limite de gás"]
+definition: "O limite de gas é o máximo de computação que uma transação pode usar, ou que um bloco inteiro pode conter."
+sections:
+- heading: "Em uma transação"
+  text:
+  - "O gas mede trabalho. Ao enviar uma transação, você define um limite, e normalmente sua carteira faz isso por você. Se o gas acabar enquanto a transação está sendo executada, ela falha e suas mudanças são desfeitas, mas você paga mesmo assim. O que você não usa é devolvido. [1]"
+- heading: "Em um bloco"
+  text:
+  - "O limite de gas do bloco põe um teto no trabalho de cada bloco, para que computadores comuns consigam acompanhar. Um limite maior abre espaço para mais transações, mas exige mais de cada nó. [2]"
+- heading: "Quem decide"
+  text:
+  - "Os validadores. Cada bloco só pode mover o limite um passo minúsculo para cima ou para baixo, então uma grande mudança só acontece quando muitos deles empurram para o mesmo lado. Desde o fim de 2025, os clientes do Ethereum usam 60 milhões como padrão. [2][3]"
+more:
+  eip-7935-set-default-gas-limit-60m: "O que dá errado quando o limite é baixo demais e quando é alto demais."
+links:
+  /eips/eip-7935: "EIP-7935: 60 milhões de gas"
+  /eips/eip-7825: "EIP-7825: um limite por transação"
+  /topics/protocol/l1-scaling: "Guia do tema: Escalabilidade da L1"

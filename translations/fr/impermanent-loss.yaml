@@ -1,0 +1,29 @@
+term: Perte impermanente
+of: '73446b72a857'
+native: null
+also:
+- impermanent loss
+- perte par divergence
+definition: La perte impermanente est l’écart de valeur entre deux jetons placés dans un pool d’échange
+  et les mêmes jetons simplement gardés, quand leurs prix s’éloignent l’un de l’autre.
+sections:
+- heading: Comment ça marche
+  text:
+  - Un pool permet d’échanger un jeton contre l’autre. Quand le prix de l’un monte, les acheteurs le retirent
+    du pool et y laissent le moins cher. Vous vous retrouvez avec davantage du jeton resté en arrière
+    et moins de celui qui a monté. [1][2]
+- heading: Un exemple
+  text:
+  - Vous déposez pour 100 dollars de jetons, moitié en ETH, moitié dans un stablecoin ancré au dollar.
+    Puis l’ETH double. Si vous aviez tout gardé, vous auriez 150 dollars. Dans un pool classique, vous
+    en avez environ 141, avant les frais. L’écart est d’environ 5,7 %. [3]
+- heading: Pourquoi « impermanente »
+  text:
+  - Si les prix reviennent à leur point de départ, l’écart disparaît. Si vous retirez vos jetons avant,
+    la perte est bien réelle. Les frais d’échange peuvent la compenser, mais rien ne le garantit. [3]
+more:
+  liquidity-provision-automated-market-making-ciamac-a16z: Comment les chercheurs la mesurent, et ce que
+    la définition habituelle laisse de côté.
+links:
+  /topics/defi/exchanges: 'Guide : Exchanges et AMM'
+  /topics/defi/yield: 'Guide : Rendement et vaults'

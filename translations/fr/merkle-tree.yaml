@@ -1,0 +1,33 @@
+term: Arbre de Merkle
+of: '04773ba005a2'
+native: null
+also:
+- Merkle tree
+- arbre de hachage
+definition: Un arbre de Merkle résume un grand ensemble de données en une seule valeur courte, appelée
+  la racine, ce qui permet de prouver que tel ou tel élément en fait partie.
+sections:
+- heading: Comment ça marche
+  text:
+  - Chaque élément est transformé en une courte empreinte, appelée hash. Les hashs sont réunis deux par
+    deux et hachés à nouveau, niveau après niveau, jusqu’à ce qu’il n’en reste qu’un. C’est la racine.
+    Si un élément change, la racine change aussi. [1]
+- heading: Prouver la présence d’un élément
+  text:
+  - Pour prouver qu’un élément fait partie de l’ensemble, il suffit de l’élément et d’un hash par niveau.
+    Pour un million d’éléments, cela fait environ 20 hashs. Quiconque connaît la racine peut vérifier.
+    [1]
+- heading: Où Ethereum s’en sert
+  text:
+  - Chaque bloc fige l’ensemble des comptes et des soldes par la racine d’une structure voisine, l’arbre
+    de Merkle-Patricia (Merkle Patricia trie). [2] Les applications utilisent aussi des arbres de Merkle.
+    Un contrat peut par exemple ne garder que la racine d’une longue liste d’adresses, tandis que la liste
+    elle-même est conservée ailleurs. [1]
+quotes:
+  ethereum-30-minutes-buterin-2022: Un arbre de Merkle, c’est une sorte de structure de données qui permet
+    de créer un seul petit objet qui vous engage sur un grand nombre d’objets.
+more:
+  securely-building-verifying-merkle-trees-solidity-garcia: Comment en construire un et le vérifier dans
+    un smart contract.
+links:
+  /topics/privacy/zk-proofs: 'Guide : Preuves ZK'

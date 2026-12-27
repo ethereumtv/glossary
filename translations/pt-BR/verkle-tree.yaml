@@ -1,0 +1,22 @@
+term: "Árvore Verkle"
+of: '2eb14f7d20ab'
+native: null
+word:
+  en: "ethereum.org writes “árvore Verkle”, without “de”: Verkle is not a person. The name blends “vector” and “Merkle”."
+  own: "O ethereum.org escreve “árvore Verkle”, sem “de”: Verkle não é uma pessoa. O nome junta “vector” (vetor) e “Merkle”."
+also: ["Verkle tree", "árvore de Verkle"]
+definition: "Uma árvore Verkle é uma estrutura de dados em forma de árvore, como a árvore de Merkle, mas com provas muito menores."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Em uma árvore de Merkle, uma prova precisa incluir os vizinhos do item em cada nível. Uma árvore Verkle troca os hashes por um tipo de compromisso criptográfico que torna os vizinhos desnecessários. Uma única prova curta pode cobrir muitos itens de uma vez. [1]"
+- heading: "Por que o Ethereum se interessou"
+  text:
+  - "Um nó guarda o saldo de todas as contas e os dados de todos os contratos, e isso não para de crescer. Com provas pequenas o bastante, cada bloco poderia trazer as peças necessárias para verificá-lo, e a maioria dos nós não teria de guardar tudo. Isso se chama ausência de estado (statelessness). [1][2]"
+- heading: "No que deu"
+  text:
+  - "Durante anos, as árvores Verkle foram o plano para o Ethereum. Elas dependem de curvas elípticas, que um computador quântico de grande porte poderia quebrar. A proposta foi deixada de lado em favor de uma árvore binária baseada em hashes. Esse plano ainda é um rascunho, sem data para entrar em uma atualização. [1][2]"
+more:
+  stateless-ethereum-how-verkle-trees-make-ethereum-ballet: "Por que as provas da árvore atual são tão grandes, segundo alguém da engenharia que trabalhou na substituta."
+links:
+  /topics/protocol/l1-scaling: "Guia do tema: Escalabilidade da L1"

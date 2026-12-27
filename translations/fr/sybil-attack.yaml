@@ -1,0 +1,28 @@
+term: Attaque Sybil
+of: '35e90a5b66ba'
+native: null
+also:
+- Sybil attack
+definition: Dans une attaque Sybil, une seule personne se fait passer pour plusieurs afin de gagner de
+  l’influence dans un système qui compte les personnes.
+sections:
+- heading: Comment ça marche
+  text:
+  - 'Créer des comptes sur une blockchain ne coûte presque rien : une seule personne peut donc en avoir
+    des milliers. Tout système qui donne à chaque compte une voix, une récompense ou une part est alors
+    facile à tromper. [1]'
+- heading: Où on la rencontre
+  text:
+  - Les votes et les campagnes de dons sont des cibles fréquentes. Une seule personne s’y fait passer
+    pour de nombreux soutiens. [1]
+- heading: Comment on s’en protège
+  text:
+  - 'Un moyen est de lier le pouvoir à quelque chose de coûteux, et non au nombre de comptes. Ethereum
+    compte les ETH stakés : répartir 3 200 ETH entre cent validateurs n’apporte donc aucun pouvoir supplémentaire.
+    [2]'
+  - Un autre moyen est de demander une preuve que vous êtes une seule et vraie personne, comme un contrôle
+    d’identité ou des liens vers des comptes qui ont un long historique. [1] Ces méthodes peuvent faire
+    perdre aux gens une part de leur vie privée, ou en exclure certains.
+more:
+  ethereum-bitcoin-how-decentralize-buitink-hoskinson: Le problème en une phrase, dans une conversation
+    sur la façon de décentraliser.

@@ -1,0 +1,36 @@
+term: Configuration de confiance
+of: '1c984085ba12'
+native: null
+also:
+- trusted setup
+- cérémonie de configuration
+definition: Une configuration de confiance est une étape qui crée les nombres dont certains systèmes de
+  preuve ont besoin, souvent lors d’une cérémonie à laquelle participent beaucoup de gens. Son secret
+  reste caché si au moins l’un d’eux a été honnête.
+sections:
+- heading: Pourquoi il en faut une
+  text:
+  - 'Certains systèmes de preuve partent de nombres créés à l’aide d’un secret. Quiconque connaîtrait
+    le secret en entier pourrait fabriquer de fausses preuves qui ont l’air vraies : il faut donc le détruire.
+    [1]'
+- heading: Comment se déroule une cérémonie
+  text:
+  - Personne ne détient jamais le secret à lui seul. Chaque participant ajoute sa propre part de hasard,
+    transmet le résultat et supprime cette part. Il suffit que l’un d’eux garde la sienne secrète et la
+    supprime pour que les autres ne puissent pas reconstituer l’ensemble. [1][2]
+- heading: La cérémonie d’Ethereum
+  text:
+  - En 2023, une cérémonie a réuni plus de 140 000 contributions pour les blobs, l’espace de données bon
+    marché destiné aux rollups, arrivé en mars 2024. [2]
+- heading: S’en passer
+  text:
+  - Les STARKs et certains autres systèmes de preuve n’ont pas besoin de configuration de confiance. [1]
+quotes:
+  cyfrin-updraft-fundamentals-of-zero-knowledge-proofs-full-course: Une fois les données générées, les
+    secrets doivent être détruits.
+more:
+  zk-whiteboard-sessions-module-four-snarks-vs-starks-bobbin: Ce que produit la cérémonie, et ce qui tourne
+    mal si le secret subsiste.
+links:
+  /topics/privacy/zk-proofs: 'Guide : Preuves ZK'
+  /eips/eip-4844: 'EIP-4844 : les blobs'

@@ -1,0 +1,51 @@
+name: translations
+
+# Keeps one open issue that lists every translation whose English has changed, and closes it when
+# nothing waits. The site shows the previous translation meanwhile. It never blocks a change.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: translations
+  cancel-in-progress: false
+
+jobs:
+  alert:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main }
+      - uses: actions/setup-node@v4
+        with: { node-version: 22, cache: npm }
+      - run: npm ci
+      - name: Update the issue
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TITLE: Translations waiting for an update
+        run: |
+          node scripts/translations.mjs > "$RUNNER_TEMP/list.md"
+          number=$(gh issue list --state open --author "app/github-actions" --limit 100 --json number,title \
+            --jq "[.[] | select(.title == env.TITLE)][0].number // empty")
+          if [ ! -s "$RUNNER_TEMP/list.md" ]; then
+            echo "Every translation is up to date"
+            if [ -n "$number" ]; then gh issue close "$number" --comment "Every translation is up to date again."; fi
+            exit 0
+          fi
+          {
+            echo "The English of these terms is new or has changed. Until they are translated, the site keeps showing the previous translation."
+            echo
+            head -c 60000 "$RUNNER_TEMP/list.md"
+          } > "$RUNNER_TEMP/body.md"
+          if [ -n "$number" ]; then
+            gh issue edit "$number" --body-file "$RUNNER_TEMP/body.md"
+          else
+            gh issue create --title "$TITLE" --assignee alexwbend --body-file "$RUNNER_TEMP/body.md"
+          fi

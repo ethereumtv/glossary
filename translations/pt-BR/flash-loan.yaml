@@ -1,0 +1,21 @@
+term: "Empréstimo relâmpago (flash loan)"
+of: '1c2f8fbe7398'
+native: null
+also: ["flash loan", "empréstimo instantâneo"]
+definition: "Um empréstimo relâmpago é um empréstimo sem colateral que precisa ser pago dentro da mesma transação. Se não for, a transação inteira é cancelada, como se o empréstimo nunca tivesse existido."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Se uma transação no Ethereum falha no meio do caminho, tudo o que ela fez é desfeito, embora quem a enviou ainda pague a taxa de gas. [4] O empréstimo relâmpago se apoia nessa regra. Uma única transação toma o dinheiro emprestado, faz algo com ele e o devolve com uma taxa, se houver. Se o dinheiro não estiver lá no fim, tudo é desfeito. Quem empresta não precisa saber quem você é. [1][2]"
+- heading: "Para que serve"
+  text:
+  - "Um uso típico é comprar um token onde está barato e vendê-lo onde está caro, em um só passo. Isso exige um smart contract, então a maioria das pessoas nunca usa um empréstimo desses diretamente. [1][2]"
+- heading: "O risco"
+  text:
+  - "Um empréstimo relâmpago permite que qualquer pessoa com o smart contract certo tenha nas mãos, por um instante, uma quantia muito grande. Atacantes já usaram isso para mexer no preço de um mercado e enganar um app que confiava nele. O ponto fraco está no app, não no empréstimo. [3]"
+quotes:
+  borrow-millions-no-collateral-flash-loans-explained-jakub: "Um empréstimo relâmpago tem que ser tomado e pago dentro da mesma transação na blockchain."
+more:
+  automated-flash-loan-attack-synthesis-derka: "Uma definição em uma frase, antes de uma pesquisa sobre como esses ataques são encontrados."
+links:
+  /topics/defi/lending: "Guia do tema: Empréstimos"

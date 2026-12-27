@@ -1,0 +1,21 @@
+term: "Liquidação"
+of: '57a2d5f32884'
+native: null
+also: ["liquidation"]
+definition: "Uma liquidação é a venda forçada do colateral de quem tomou um empréstimo, quando ele já não cobre a dívida com segurança."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Na maioria dos apps de empréstimo, você deposita um colateral que vale mais do que o que toma emprestado. O app define até onde a dívida pode ir em relação ao colateral. Se o preço do colateral cair, ou a dívida crescer, você pode passar desse limite. [1][2]"
+  - "Na maioria dos apps, qualquer pessoa pode então pagar parte da sua dívida, ou toda ela, e ficar com colateral em troca, com um bônus. Quem paga esse bônus é o devedor. [2]"
+- heading: "Por que existe"
+  text:
+  - "Quem empresta não sabe quem são os devedores e não tem como cobrá-los. [1] Liquidações rápidas ajudam a garantir que os empréstimos sejam pagos. Bots competem para fazê-las em segundos. [2] Se os preços caem rápido demais, elas podem chegar tarde, e quem emprestou perde dinheiro."
+- heading: "Como evitar"
+  text:
+  - "Tome emprestado bem abaixo do limite, acompanhe o preço do seu colateral e, antes de chegar ao limite, acrescente mais colateral ou pague parte do empréstimo."
+quotes:
+  lending-borrowing-defi-explained-jakub: "O usuário que quer tomar fundos emprestados tem que fornecer tokens na forma de colateral que vale mais do que o próprio empréstimo que ele quer tomar."
+links:
+  /topics/defi/lending: "Guia do tema: Empréstimos"
+  /topics/protocol/mev: "Guia do tema: MEV"

@@ -1,0 +1,57 @@
+term: Oracle
+category: infrastructure
+checked: '2026-12-27'
+also:
+- blockchain oracle
+definition: An oracle is a service that brings outside information, such as a price, to smart contracts.
+sections:
+- heading: Why it is needed
+  text:
+  - A smart contract can only see what is on its own blockchain. A lending app needs to know what ETH is worth,
+    and an insurance app may need the weather. A contract cannot fetch those facts from the outside world. Someone
+    has to put them on the chain, or the app has to rely on prices from markets that are already there. [1][2]
+- heading: How it works
+  text:
+  - Many oracles ask several independent operators for the same information, then combine the answers, for example
+    by taking the middle value. One wrong or dishonest operator then changes little. [1]
+- heading: The oracle problem
+  text:
+  - An app is only as reliable as its oracle. If the information is wrong, the contract still acts on it, exactly
+    as written. [1] Attackers have made money by pushing a price up or down on one small market that an app used
+    as its only source. [2]
+clip:
+  talk: interaction-oracles-real-nfts-ernst
+  title: The Interaction of Oracles and Real NFTs
+  speakers:
+  - Dominik Ernst
+  event: TOKEN2049 London 2021
+  date: '2021-10-07'
+  video: sNZF95XsSmo
+  at: 58
+  until: 101
+more:
+- kind: deeper
+  why: What oracles are for, and where today's designs waste effort.
+  talk: why-web3-needs-more-oracles-chandler-de-kock
+  title: Why Web3 Needs More Oracles - Chandler De Kock
+  speakers:
+  - Chandler De Kock
+  event: ETHDenver 2022
+  date: '2022-02-11'
+  video: drdQ4tVP43g
+  at: 67
+related:
+- liquidation
+- flash-loan
+- smart-contract
+- liquidity-pool
+links:
+- label: 'Topic guide: Lending'
+  page: /topics/defi/lending
+sources:
+- title: Oracles
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/oracles/
+- title: Smart contract security
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/smart-contracts/security/

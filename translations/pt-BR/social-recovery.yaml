@@ -1,0 +1,23 @@
+term: "Recuperação social"
+of: '66f2627a3f5a'
+native: null
+also: ["social recovery"]
+definition: "A recuperação social é uma forma de voltar a ter acesso a uma carteira com a ajuda de pessoas ou aparelhos que você escolheu com antecedência."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Você usa a carteira com uma só chave, como sempre. Também indica guardiões, como amigos, um segundo celular ou uma empresa. Se você perder a chave, um número suficiente deles pode, em conjunto, definir uma nova, por exemplo, três de cinco. [1]"
+- heading: "O que os guardiões podem fazer"
+  text:
+  - "Se a regra exige mais de um guardião, nenhum deles pode agir sozinho. Mas, se um número suficiente agir em conjunto, eles podem trocar sua chave por uma que eles controlam e ficar com a carteira. É por isso que a escolha importa. [1]"
+- heading: "Do que você precisa"
+  text:
+  - "No Ethereum, a recuperação social geralmente funciona em um smart contract, que faz cumprir a regra. Uma conta comum pode acrescentar esse tipo de código, mas sua chave antiga mantém o controle total. [2][3]"
+- heading: "Como escolher os guardiões"
+  text:
+  - "Escolha pessoas de partes diferentes da sua vida que não se conheçam, para que não consigam conspirar com facilidade. Você pode trocar de guardiões mais tarde, geralmente depois de um prazo de espera. [1]"
+more:
+  social-recovery-ibragimov: "Uma palestra mais recente sobre recuperação em contas inteligentes, com uma proposta de padrão."
+links:
+  /topics/protocol/account-abstraction: "Guia do tema: Abstração de contas"
+  /topics/wallets: "Tema: Carteiras"

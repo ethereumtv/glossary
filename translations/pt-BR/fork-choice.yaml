@@ -1,0 +1,22 @@
+term: "Escolha de fork"
+of: '0359fbdcab15'
+native: null
+word:
+  en: "This site's topic pages say “escolha de fork”. ethereum.org uses both that and “escolha de bifurcação”. “Bifurcação” is the Portuguese word for a fork, and the text uses it for the split itself."
+  own: "As páginas de temas deste site dizem “escolha de fork”. O ethereum.org usa essa forma e também “escolha de bifurcação”. “Bifurcação” é a palavra portuguesa para fork, e o texto a usa para a divisão em si."
+also: ["regra de escolha de fork", "fork choice", "escolha de bifurcação"]
+definition: "A escolha de fork é a regra que os nós seguem para ficar com uma só cadeia quando há duas ou mais válidas."
+sections:
+- heading: "Por que pode haver duas"
+  text:
+  - "As mensagens levam tempo para circular. Um bloco que chega atrasado, ou dois proponentes que discordam sobre qual é o último bloco, podem deixar a rede com duas versões válidas da cadeia. [1]"
+- heading: "Como funciona"
+  text:
+  - "A regra do Ethereum se chama LMD-GHOST. Ela parte do último ponto de verificação justificado e avança. A cada bifurcação, segue o ramo com mais peso. Esse peso vem sobretudo dos votos, contados pelo ETH em staking, mais um reforço temporário para um bloco que chega no prazo. Só conta o voto mais recente de cada validador. [1][2]"
+- heading: "O que isso significa para você"
+  text:
+  - "Um bloco muito recente ainda pode ser substituído se os votos se juntarem em torno de outro. Isso se chama reorganização (reorg). Depois que um bloco é final, a escolha de fork não pode mais se afastar dele. [1][3]"
+more:
+  weak-subjectivity-sync-lin: "A regra desenhada, bloco a bloco e voto a voto."
+links:
+  /topics/protocol/consensus: "Tema: Consenso"

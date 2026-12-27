@@ -1,0 +1,65 @@
+term: Fraud proof
+category: scaling
+checked: '2026-12-27'
+also:
+- fault proof
+definition: A fraud proof is evidence that a result posted by an optimistic rollup is wrong.
+sections:
+- heading: How it works
+  text:
+  - An optimistic rollup posts its results to Ethereum without proving them. For a set time, others can run the
+    same transactions and check them. If the results differ, they can start a challenge. In many designs anyone
+    can do this, though some rollups limit it to approved parties. [1]
+  - In a common design, the two sides narrow the dispute down to a single step of the computation. Ethereum runs
+    only that step and sees who is right. A wrong result is thrown out, and the side that was wrong can lose a deposit.
+    [1]
+- heading: What it needs
+  text:
+  - Fraud proofs work only if the transaction data is public, or nobody could check the results. They also need
+    at least one honest checker who is watching. [1]
+- heading: Compared with a validity proof
+  text:
+  - A fraud proof shows that something is wrong, after the fact. A validity proof shows that a result is right before
+    it is accepted. ZK rollups use the second kind. [1][2]
+clip:
+  talk: zkpodcast-diving-into-arbitrums-optimistic-rollup-zk
+  title: 'ZKPodcast: Diving into Arbitrum’s Optimistic Rollup'
+  speakers:
+  - Steven Goldfeder
+  - Anna Rose
+  - James Prestwich
+  - Ed Felten
+  event: Zero Knowledge
+  date: '2021-05-05'
+  video: sbrjXrbPoM8
+  at: 2758
+  until: 2773
+more:
+- kind: deeper
+  why: What is inside a fraud proof, and why it depends on the data being public.
+  talk: data-availability-problem-vitalik-buterin-silicon-valley
+  title: The Data Availability Problem - Vitalik Buterin | Silicon Valley Ethereum Meetup
+  speakers:
+  - Vitalik Buterin
+  event: Silicon Valley Ethereum Meetup Talks
+  date: '2017-10-06'
+  video: OJT_fR7wexw
+  at: 1337
+related:
+- optimistic-rollup
+- rollup
+- sequencer
+- snark
+- light-client
+links:
+- label: 'Topic guide: ZK rollups'
+  page: /topics/layer-2/zk-rollups
+- label: 'Topic guide: Data availability'
+  page: /topics/layer-2/data-availability
+sources:
+- title: Optimistic rollups
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/scaling/optimistic-rollups/
+- title: Zero-knowledge rollups
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/scaling/zk-rollups/

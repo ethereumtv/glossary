@@ -1,0 +1,22 @@
+term: "Staking solo"
+of: '2399f8538642'
+native: null
+also: ["solo staking", "staking em casa", "staking individual"]
+definition: "Fazer staking solo é operar seu próprio validador do Ethereum, na sua própria máquina e com o seu próprio ETH."
+sections:
+- heading: "Do que você precisa"
+  text:
+  - "Pelo menos 32 ETH, um computador que fique sempre ligado, uma conexão estável à internet e algum tempo para configurar tudo e manter o software atualizado. [1]"
+- heading: "Por que as pessoas fazem isso"
+  text:
+  - "Você fica com suas chaves e com todas as recompensas, sem nenhuma empresa de staking entre você e o Ethereum. Isso também ajuda o Ethereum, porque muitos validadores pequenos e independentes são mais difíceis de pressionar ou desligar do que alguns poucos grandes. [1]"
+- heading: "O que pode dar errado"
+  text:
+  - "Se sua máquina ficar offline enquanto a rede funciona normalmente, você paga pequenas penalidades, um pouco menos do que teria ganhado. Se muitíssimos validadores ficarem offline ao mesmo tempo, as perdas crescem bastante. Você só sofre slashing se assinar mensagens contraditórias, por exemplo, ao rodar as mesmas chaves em duas máquinas. [1][2]"
+- heading: "Com menos de 32 ETH"
+  text:
+  - "Os pools de staking aceitam quantias menores, mas aí você depende de quem os opera e do código deles. [3]"
+more:
+  intro-eth2-staking-beginners-superphiz: "O staking solo comparado aos pools, em uma palestra gravada antes de o staking começar."
+links:
+  /topics/protocol/staking: "Guia do tema: Staking e validadores"

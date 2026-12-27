@@ -1,0 +1,64 @@
+term: Trusted setup
+category: cryptography
+checked: '2026-12-27'
+also:
+- setup ceremony
+definition: A trusted setup is a step that creates the numbers some proof systems need, often run as a ceremony
+  with many people. Its secret stays hidden if at least one of them was honest.
+sections:
+- heading: Why it is needed
+  text:
+  - Some proof systems start from numbers made with a secret. Anyone who knew the whole secret could make false
+    proofs that look real, so it must be destroyed. [1]
+- heading: How a ceremony works
+  text:
+  - No single person ever holds the secret. Each participant adds some randomness of their own, passes on the result
+    and deletes their part. If even one of them keeps their part secret and deletes it, the others cannot rebuild
+    the whole. [1][2]
+- heading: Ethereum's own ceremony
+  text:
+  - In 2023, people made more than 140,000 contributions to a ceremony for blobs, the cheap data space for rollups
+    that arrived in March 2024. [2]
+- heading: Doing without
+  text:
+  - STARKs and some other proof systems need no trusted setup. [1]
+clip:
+  talk: cyfrin-updraft-fundamentals-of-zero-knowledge-proofs-full-course
+  title: Fundamentals of Zero-Knowledge Proofs Full Course
+  speakers:
+  - Ciara Nightingale
+  event: Cyfrin Updraft Courses
+  date: '2025-06-17'
+  video: i2FZJBHhy2U
+  at: 1500
+  until: 1556
+  quote: Once the data has been generated, the secrets must be destroyed.
+more:
+- kind: deeper
+  why: What the ceremony produces, and what goes wrong if the secret survives.
+  talk: zk-whiteboard-sessions-module-four-snarks-vs-starks-bobbin
+  title: 'ZK Whiteboard Sessions - Module Four: SNARKs vs STARKs with Bobbin Threadbare'
+  speakers:
+  - Bobbin Threadbare
+  - Brendan Farmer
+  event: Zero Knowledge
+  date: '2022-08-04'
+  video: qUrA97TG2YU
+  at: 179
+related:
+- snark
+- stark
+- shielded-pool
+- rollup
+links:
+- label: 'Topic guide: ZK proofs'
+  page: /topics/privacy/zk-proofs
+- label: 'EIP-4844: blobs'
+  page: /eips/eip-4844
+sources:
+- title: Zero-knowledge proofs
+  publisher: ethereum.org
+  url: https://ethereum.org/zero-knowledge-proofs/
+- title: Danksharding
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/danksharding/

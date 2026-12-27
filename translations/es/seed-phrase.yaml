@@ -1,0 +1,36 @@
+term: Frase semilla
+of: '57d2dad5e38e'
+native: null
+word:
+  en: ethereum.org lists "frase semilla" and "frase de recuperación" together. The second says what it is for.
+  own: ethereum.org recoge juntas «frase semilla» y «frase de recuperación». La segunda dice para qué sirve.
+also:
+  - seed phrase
+  - frase de recuperación
+  - frase secreta de recuperación
+definition: >-
+  Una frase semilla es una lista de palabras, normalmente 12 o 24, con la que se puede restaurar una
+  billetera. Quien la tiene controla todas las cuentas que se crearon a partir de ella.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Muchas billeteras, al crearlas, eligen un número al azar y lo convierten en palabras de una lista fija
+        de 2.048. Algunas, como las que usan una llave de acceso, no tienen frase semilla. [2] Las cuentas
+        propias de la billetera se calculan a partir de esas palabras, así que la misma frase las recupera en
+        una billetera compatible. [1]
+      - >-
+        Una cuenta que hayas importado con su propia clave privada no está incluida. Haz también una copia de
+        seguridad de esa clave.
+  - heading: Cómo guardarla
+    text:
+      - >-
+        Escríbela en papel o en metal y guárdala en un lugar seguro. No le saques fotos, no la envíes por
+        correo electrónico ni la subas a la nube. Si la pierdes, nadie puede restablecerla por ti. [2]
+  - heading: La regla que frena la mayoría de las estafas
+    text:
+      - >-
+        Ningún equipo de soporte, sitio web o airdrop necesita jamás tu frase semilla. Quien te la pida quiere
+        robarte los fondos. Escríbela solo en tu propia billetera, cuando la estés restaurando. [2]
+links:
+  /topics/wallets: 'Tema: Billeteras'

@@ -1,0 +1,78 @@
+- en: Account abstraction
+  of: 'c8665bc4f3c2'
+  term: Abstraction de compte
+  definition: Le fait de permettre aux comptes de suivre des règles programmables, par exemple pour les
+    signatures, la récupération et le choix de qui paie le gas.
+- en: Blob
+  of: '14003cab1c06'
+  term: Blob
+  definition: Un gros paquet de données temporaire que les rollups attachent aux blocs d’Ethereum à faible
+    coût.
+- en: Bundler
+  of: 'd934fc779f21'
+  term: Assembleur (bundler)
+  definition: L’opérateur qui rassemble les demandes des portefeuilles sous forme de smart contract et
+    les envoie à Ethereum en une seule transaction.
+- en: Collateral
+  of: '2b72c38ba09d'
+  term: Collatéral
+  definition: Un bien de valeur qu’un emprunteur immobilise en garantie. Il peut lui être pris si le prêt
+    n’est pas remboursé, ou si la valeur de ce bien baisse trop.
+- en: Data availability
+  of: 'e431315ba4c7'
+  term: Disponibilité des données
+  definition: La garantie que les données d’un bloc ont réellement été publiées, de sorte que chacun puisse
+    les vérifier.
+- en: Frame transaction
+  of: 'e629b92a00f6'
+  term: Transaction à cadres (frame transaction)
+  definition: Un type de transaction proposé, composé de plusieurs étapes, pour qu’un portefeuille puisse
+    choisir ses propres règles de signature et de gas.
+- en: Inclusion list
+  of: 'b69049b4d881'
+  term: Liste d’inclusion
+  definition: Une liste proposée de transactions en attente que le bloc suivant devrait inclure si elles
+    sont valides et y tiennent. Ethereum ne l’a pas adoptée.
+- en: MEV
+  of: '3568340ddd27'
+  term: MEV
+  definition: Le profit supplémentaire à la portée de ceux qui décident quelles transactions entrent dans
+    un bloc, et dans quel ordre.
+- en: Nullifier
+  of: 'f5b643a9d201'
+  term: Nullificateur (nullifier)
+  definition: Un code à usage unique qui marque un dépôt privé comme dépensé, sans montrer de quel dépôt
+    il s’agit.
+- en: Searcher
+  of: 'eba48c16cb6c'
+  term: Chercheur de MEV (searcher)
+  definition: Une personne qui utilise des robots pour repérer des échanges rentables, et qui paie pour
+    les faire inclure dans un bloc.
+- en: Sparse blobpool
+  of: '9cf1940ae69b'
+  term: Mempool de blobs allégée
+  definition: Une nouvelle façon pour les nœuds de se partager la zone d’attente des blobs, inscrite au
+    programme de la mise à niveau Glamsterdam. Pour la plupart des blobs, chaque nœud ne télécharge qu’une
+    partie des données.
+- en: Stablecoin
+  of: 'b5b4807b80bb'
+  term: Stablecoin
+  definition: Un jeton conçu pour garder une valeur stable, en général un dollar américain.
+- en: Token
+  of: '99c900548660'
+  term: Jeton
+  definition: Une unité enregistrée par un smart contract, qui peut représenter de l’argent, un vote,
+    une œuvre d’art ou n’importe quoi d’autre.
+- en: Validity proof
+  of: 'e1c3b5cdc90a'
+  term: Preuve de validité
+  definition: Une preuve qu’un lot de transactions a été traité correctement, vérifiée avant que le résultat
+    soit accepté.
+- en: Zero-knowledge proof
+  of: '2da8066e82e1'
+  term: Preuve à divulgation nulle de connaissance (ZK)
+  definition: Une façon de prouver que quelque chose est vrai sans révéler pourquoi.
+- en: ZK rollup
+  of: 'fa55fec99a66'
+  term: ZK-rollup
+  definition: Un rollup qui prouve que chaque lot de résultats est correct au moyen d’une preuve de validité.

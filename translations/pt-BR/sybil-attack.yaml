@@ -1,0 +1,18 @@
+term: "Ataque Sybil"
+of: '35e90a5b66ba'
+native: null
+also: ["Sybil attack"]
+definition: "Um ataque Sybil acontece quando uma pessoa finge ser muitas, para ganhar influência em um sistema que conta pessoas."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Criar contas em uma blockchain não custa quase nada, então uma só pessoa pode ter milhares. Fica fácil enganar qualquer sistema que dê a cada conta um voto, uma recompensa ou uma parte de algo. [1]"
+- heading: "Onde aparece"
+  text:
+  - "Votações e rodadas de doação são alvos comuns. Uma pessoa se faz passar por muitos apoiadores. [1]"
+- heading: "Como se evita"
+  text:
+  - "Uma forma é dar poder em função de algo que custa caro, e não a cada conta. No Ethereum, o que pesa é o ETH em staking, então dividir 3.200 ETH entre cem validadores não traz poder extra. [2]"
+  - "Outra forma é pedir alguma prova de que você é uma única pessoa real, como uma verificação de identidade ou vínculos com contas de longo histórico. [1] Esses métodos podem custar às pessoas parte da privacidade, ou deixar algumas delas de fora."
+more:
+  ethereum-bitcoin-how-decentralize-buitink-hoskinson: "O problema em uma frase, em uma conversa sobre como descentralizar."

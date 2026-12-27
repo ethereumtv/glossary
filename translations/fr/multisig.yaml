@@ -1,0 +1,32 @@
+term: Multisig
+of: '808b12328c10'
+native: null
+word:
+  en: Short for "multi-signature". ethereum.org's French glossary uses it as is.
+  own: Abréviation de « multi-signature ». Le glossaire français d’ethereum.org l’emploie tel quel.
+also:
+- portefeuille multisignature
+- portefeuille à signatures multiples
+definition: Un multisig est un portefeuille qui a besoin de plusieurs clés pour approuver une transaction.
+sections:
+- heading: Comment ça marche
+  text:
+  - Vous choisissez les propriétaires et combien d’entre eux doivent être d’accord, par exemple trois
+    sur cinq. L’un d’eux propose une transaction et les autres l’approuvent. Une fois les approbations
+    suffisantes réunies, elle peut être exécutée. Sur Ethereum, un multisig est un smart contract qui
+    fait respecter la règle. [1][2]
+- heading: Pourquoi en utiliser un
+  text:
+  - Avec une configuration comme trois sur cinq, une seule clé perdue ou volée ne suffit pas pour perdre
+    l’argent. Des entreprises, des équipes et des DAO utilisent des multisigs pour qu’aucune personne
+    ne puisse déplacer les fonds à elle seule. [1]
+- heading: Ce qu’il ne résout pas
+  text:
+  - On peut montrer à tous les propriétaires la même information fausse. Si assez d’entre eux approuvent
+    une transaction sans vérifier ce qu’elle fait, le multisig l’exécutera. Garder toutes les clés au
+    même endroit lui enlève aussi tout intérêt.
+quotes:
+  ethereum-next-decade-buterin: 'Un multisig, en gros, c’est : vous avez sept clés, ou un certain nombre
+    de clés, et il vous en faut, disons, quatre pour faire quoi que ce soit.'
+links:
+  /topics/wallets: 'Thème : Portefeuilles'

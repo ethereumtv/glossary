@@ -1,0 +1,23 @@
+term: "Endereço furtivo"
+of: 'fe4edd619333'
+native: null
+also: ["stealth address"]
+definition: "Um endereço furtivo é um endereço de uso único que permite que alguém pague você sem mostrar publicamente que o dinheiro é seu."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Você publica um endereço especial. Para cada pagamento, a carteira de quem envia usa esse endereço para calcular um novo, que ninguém viu antes. Só você consegue calcular a chave que o abre. Quem envia sabe que ele é seu. Para todos os outros, parece um pagamento a um desconhecido. [1]"
+- heading: "O que continua visível"
+  text:
+  - "O endereço de quem envia e o valor continuam públicos. Só a ligação com você fica oculta, e não para quem envia. [1]"
+- heading: "O ponto fraco"
+  text:
+  - "A ligação com você só fica oculta até você mover o dinheiro sem cuidado. Se você enviar vários pagamentos furtivos para a mesma carteira conhecida, ou pagar o gas a partir dela, revela que todos eram seus. [1][2]"
+- heading: "Existe um padrão?"
+  text:
+  - "Sim. A ERC-5564 descreve como criar os endereços e anunciar os pagamentos, para que carteiras diferentes funcionem juntas. [1]"
+quotes:
+  private-information-retrieval-blockchains-beck: "Esse endereço aleatório é o que aparece na blockchain para qualquer pessoa que esteja olhando."
+links:
+  /eips/eip-5564: "ERC-5564: endereços furtivos"
+  /topics/privacy/private-transactions: "Guia do tema: Transações privadas"

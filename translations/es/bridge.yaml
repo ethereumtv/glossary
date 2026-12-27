@@ -1,0 +1,33 @@
+term: Puente
+of: '48521842b5d8'
+native: null
+also:
+  - bridge
+  - puente entre cadenas
+definition: Un puente es un sistema que traslada tokens o mensajes de una blockchain a otra.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Las blockchains no pueden leerse entre sí directamente, así que un puente lleva la información de una
+        a otra. En un diseño habitual, bloqueas un token en un contrato de la primera cadena y el puente crea
+        un token equivalente en la segunda. Para volver, el token equivalente se destruye y el original se
+        libera. Otros puentes queman el token en una cadena y lo acuñan en la otra, o lo intercambian con
+        fondos de un pool. [1]
+  - heading: En quién confías
+    text:
+      - >-
+        Algunos puentes dependen de una empresa o de un grupo de firmantes que dice qué ocurrió en la otra
+        cadena. Otros se apoyan en las propias cadenas. Los primeros pueden ser más rápidos y sencillos, pero
+        dependes de que esas personas sean honestas y cuidadosas. [1][2]
+  - heading: El riesgo principal
+    text:
+      - >-
+        Un token envuelto, el que se crea al bloquear el original, vale lo que valga el puente que lo
+        respalda. Si alguien roba los tokens bloqueados, los equivalentes pueden quedarse sin valor. Muchos
+        puentes guardan grandes sumas en un solo lugar, y han estado entre los principales objetivos de los
+        hackers. [1]
+more:
+  walker-mayerchak-native-usdc-as-liquidity-layer-cross-chain: Qué es un token envuelto y qué le pasa cuando hackean un puente.
+links:
+  /topics/layer-2/interop: 'Guía temática: Puentes e interoperabilidad'

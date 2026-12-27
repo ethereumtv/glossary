@@ -1,0 +1,35 @@
+term: Ataque sándwich
+of: '8ab7afee35aa'
+native: null
+also:
+  - sandwich attack
+  - operación sándwich
+definition: >-
+  Un ataque sándwich coloca una operación justo antes del intercambio de otra persona y otra justo después,
+  para aprovechar el movimiento de precio que provoca ese intercambio.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Un bot ve tu intercambio esperando en la mempool pública. Compra antes el mismo token, y eso hace
+        subir el precio. Tu intercambio se ejecuta a ese precio peor y lo hace subir otra vez. Entonces el bot
+        vende. Se queda con la diferencia de precio, una vez pagadas las comisiones y lo que le cuesta
+        conseguir ese lugar para sus operaciones. Esa ganancia sale del peor precio que obtuviste tú. [1]
+  - heading: Quién está expuesto
+    text:
+      - >-
+        Los intercambios grandes, los pools pequeños y los ajustes de deslizamiento generosos hacen que el
+        ataque valga la pena. Tu límite de deslizamiento pone un tope al daño, pero no lo impide, porque un
+        bot puede empujar el precio hasta quedarse justo dentro del límite. Un límite ajustado le deja menos
+        que ganar. [1][2]
+  - heading: Cómo protegerte
+    text:
+      - >-
+        Fija un límite de deslizamiento bajo. Algunas billeteras y apps envían los intercambios por una ruta
+        privada, para que la mayoría de los bots no pueda verlos de antemano. En ese caso dependes de quien
+        opera esa ruta. [1]
+more:
+  dexs-uniswap-origin-intents-scaling-lvr-season-6-bell-curve: Las dos operaciones que rodean la tuya, en un pódcast sobre la historia de los exchanges.
+links:
+  /topics/protocol/mev: 'Guía temática: MEV'
+  /topics/defi/exchanges: 'Guía temática: Exchanges y AMM'

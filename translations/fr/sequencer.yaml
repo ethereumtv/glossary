@@ -1,0 +1,34 @@
+term: Séquenceur
+of: '01690e66b03d'
+native: null
+also:
+- sequencer
+definition: Un séquenceur est l’opérateur qui met en ordre les transactions d’un rollup.
+sections:
+- heading: Comment ça marche
+  text:
+  - Sur la plupart des rollups, votre transaction part vers un séquenceur, qui décide de l’ordre, exécute
+    les transactions, vous donne une réponse rapide, puis publie plus tard le lot sur Ethereum. [1]
+- heading: Le risque
+  text:
+  - Beaucoup de rollups n’ont qu’un séquenceur, exploité par l’équipe qui les a créés. Il peut tomber
+    en panne, vous faire attendre ou tirer profit du choix de l’ordre. Il ne peut pas signer un paiement
+    à votre place, car il n’a pas votre clé. Mais votre argent n’est à l’abri de l’opérateur que si les
+    preuves du rollup fonctionnent comme elles le doivent et si l’opérateur ne peut pas, à lui seul, modifier
+    le code du rollup. [1]
+- heading: Le moyen de le contourner
+  text:
+  - 'Les rollups bien conçus vous permettent d’envoyer une transaction en passant par Ethereum si le séquenceur
+    vous ignore : elle doit alors être incluse dans un délai fixé. [1]'
+- heading: D’autres modèles
+  text:
+  - Un séquenceur partagé sert plusieurs rollups. Un rollup séquencé par Ethereum (based rollup) n’en
+    a pas et confie l’ordre à Ethereum. [2]
+quotes:
+  security-sequencer-level: Un séquenceur est un service de la blockchain chargé d’organiser les transactions
+    en une séquence.
+more:
+  shared-sequencers-modular-stack-josh-bowen-ben-0xresearch: Le séquenceur du point de vue de l’utilisateur,
+    et ce que changerait un séquenceur partagé.
+links:
+  /topics/layer-2/interop: 'Guide : Bridges et interopérabilité'

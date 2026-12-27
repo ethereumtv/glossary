@@ -1,0 +1,31 @@
+term: Arbre de Verkle
+of: '2eb14f7d20ab'
+native: null
+also:
+- Verkle tree
+- arbre Verkle
+definition: Un arbre de Verkle est une structure de données en forme d’arbre, comme un arbre de Merkle,
+  mais dont les preuves sont beaucoup plus petites.
+sections:
+- heading: Comment ça marche
+  text:
+  - Dans un arbre de Merkle, une preuve doit inclure les voisins de l’élément à chaque niveau. Un arbre
+    de Verkle remplace les hashs par un type d’engagement cryptographique qui rend ces voisins inutiles.
+    Une seule preuve courte peut couvrir de nombreux éléments à la fois. [1]
+- heading: Pourquoi Ethereum s’y est intéressé
+  text:
+  - Un nœud stocke le solde de chaque compte et les données de chaque contrat, et ce volume ne cesse de
+    croître. Avec des preuves assez petites, chaque bloc pourrait transporter les éléments nécessaires
+    à sa vérification, et la plupart des nœuds n’auraient pas à tout stocker. C’est ce qu’on appelle le
+    fonctionnement sans état (statelessness). [1][2]
+- heading: Ce que l’idée est devenue
+  text:
+  - Pendant des années, les arbres de Verkle ont été le plan retenu pour Ethereum. Ils reposent sur des
+    courbes elliptiques, qu’un grand ordinateur quantique pourrait casser. La proposition a été mise de
+    côté au profit d’un arbre binaire fondé sur des hashs. Ce plan est encore un brouillon, sans date
+    de mise à niveau. [1][2]
+more:
+  stateless-ethereum-how-verkle-trees-make-ethereum-ballet: Pourquoi les preuves de l’arbre actuel sont
+    si volumineuses, par quelqu’un qui a participé au développement de son remplaçant.
+links:
+  /topics/protocol/l1-scaling: 'Guide : Scalabilité du L1'

@@ -1,0 +1,32 @@
+term: Prêt flash
+of: '1c2f8fbe7398'
+native: null
+also:
+- flash loan
+definition: Un prêt flash est un prêt sans collatéral qui doit être remboursé dans la même transaction.
+  S’il ne l’est pas, toute la transaction est annulée, comme si le prêt n’avait jamais eu lieu.
+sections:
+- heading: Comment ça marche
+  text:
+  - Si une transaction échoue en cours de route sur Ethereum, tout ce qu’elle a fait est annulé, mais
+    l’expéditeur paie quand même les frais de gas. [4] Le prêt flash exploite cette règle. Une seule transaction
+    emprunte l’argent, s’en sert et le rembourse, avec des frais s’il y en a. S’il manque de l’argent
+    à la fin, tout est annulé. Le prêteur n’a pas besoin de savoir qui vous êtes. [1][2]
+- heading: À quoi il sert
+  text:
+  - 'Un usage typique : acheter un jeton là où il est bon marché et le revendre là où il est cher, en
+    une seule opération. Il faut un smart contract pour le faire, si bien que la plupart des gens n’en
+    utilisent jamais directement. [1][2]'
+- heading: Le risque
+  text:
+  - Un prêt flash permet à quiconque dispose du bon smart contract de détenir une très grosse somme pendant
+    un instant. Des attaquants s’en sont servis pour faire bouger le prix sur un marché et tromper une
+    application qui s’y fiait. La faiblesse est dans l’application, pas dans le prêt. [3]
+quotes:
+  borrow-millions-no-collateral-flash-loans-explained-jakub: Un prêt flash doit être emprunté et remboursé
+    dans la même transaction sur la blockchain.
+more:
+  automated-flash-loan-attack-synthesis-derka: Une définition en une phrase, avant une recherche sur la
+    façon de découvrir ce type d’attaque.
+links:
+  /topics/defi/lending: 'Guide : Prêt et emprunt'

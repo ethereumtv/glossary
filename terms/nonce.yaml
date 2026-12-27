@@ -1,0 +1,63 @@
+term: Nonce
+category: transactions
+checked: '2026-12-27'
+also:
+- transaction count
+definition: A nonce is a counter on each account. It puts the account's transactions in order and stops any of them
+  from being used twice.
+sections:
+- heading: How it works
+  text:
+  - Your account's first transaction has nonce 0, the next has 1, and so on. The network accepts them only in that
+    order, and only one transaction can ever go through with each number. A copy of an old transaction is therefore
+    rejected. [1][2]
+- heading: When you notice it
+  text:
+  - If a transaction is stuck because its fee is too low, every later one from the same account waits behind it.
+    To replace it, send a new one with the same nonce and a clearly higher fee. Many nodes ask for at least 10%
+    more. This is what the "speed up" and "cancel" buttons in a wallet do.
+- heading: Another meaning
+  text:
+  - 'In cryptography, a nonce is any number that is used only once. Mining also used one: miners tried billions
+    of them to find a valid block. Ethereum stopped mining in 2022. [3]'
+clip:
+  talk: zkpodcast-blockchain-101-transaction-lifecycle-mempool-zk
+  title: 'ZKPodcast: Blockchain 101: Transaction lifecycle & the mempool'
+  speakers:
+  - Tomasz Drwięga
+  event: Zero Knowledge
+  date: '2019-04-23'
+  video: ul68Qzj50yM
+  at: 1767
+  until: 1843
+more:
+- kind: deeper
+  why: Why the nonce makes every transaction unique.
+  talk: peep-eip-12-eip-2938-ansgar-dietrichs-sam-wilson
+  title: 'Peep an EIP #12: EIP-2938 with Ansgar Dietrichs & Sam Wilson'
+  speakers:
+  - Ansgar Dietrichs
+  - Sam Wilson
+  - Pooja Ranjan
+  event: PEEPanEIP
+  date: '2020-11-16'
+  video: HvZd6z2YdZs
+  at: 2579
+related:
+- mempool
+- gas-limit
+- smart-contract
+- seed-phrase
+links:
+- label: 'Topic guide: Account abstraction'
+  page: /topics/protocol/account-abstraction
+sources:
+- title: Ethereum accounts
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/accounts/
+- title: Transactions
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/transactions/
+- title: Glossary
+  publisher: ethereum.org
+  url: https://ethereum.org/glossary/

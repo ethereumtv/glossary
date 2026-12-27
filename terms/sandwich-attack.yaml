@@ -1,0 +1,61 @@
+term: Sandwich attack
+category: defi
+checked: '2026-12-27'
+also:
+- sandwich trade
+definition: A sandwich attack places one trade just before someone's swap and another just after it, to profit from
+  the price move that the swap causes.
+sections:
+- heading: How it works
+  text:
+  - A bot sees your swap waiting in the public mempool. It buys the same token first, which pushes the price up.
+    Your swap goes through at the worse price and pushes it up again. The bot then sells. It keeps the price gain,
+    after paying fees and the cost of getting its trades placed. That gain comes out of your worse price. [1]
+- heading: Who is exposed
+  text:
+  - Large swaps, small pools and generous slippage settings make it worthwhile. Your slippage limit caps the damage
+    but does not prevent it, because a bot can push the price up to just inside the limit. A tight limit leaves
+    it less to take. [1][2]
+- heading: How to protect yourself
+  text:
+  - Set a low slippage limit. Some wallets and apps send swaps through a private route, so that most bots cannot
+    see them in advance. You then rely on whoever runs that route. [1]
+clip:
+  talk: daily-gwei-ama-series-16-11th-december-2022
+  title: 'The Daily Gwei AMA Series #16 - 11th of December, 2022'
+  speakers:
+  - Anthony Sassano
+  event: The Daily Gwei
+  date: '2022-12-11'
+  video: PUS8XjR9c5U
+  at: 3951
+  until: 3989
+more:
+- kind: deeper
+  why: The two trades around yours, in a podcast on the history of exchanges.
+  talk: dexs-uniswap-origin-intents-scaling-lvr-season-6-bell-curve
+  title: 'DEXs: Uniswap Origin, Intents, Scaling, and LVR | Season 6 Premiere'
+  speakers:
+  - Mike Ippolito
+  - Dan Robinson
+  event: Bell Curve
+  date: '2023-09-26'
+  video: OJsGuvCydL4
+  at: 1820
+related:
+- slippage
+- mempool
+- liquidity-pool
+- block-builder
+links:
+- label: 'Topic guide: MEV'
+  page: /topics/protocol/mev
+- label: 'Topic guide: Exchanges'
+  page: /topics/defi/exchanges
+sources:
+- title: Maximal extractable value (MEV)
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/mev/
+- title: Glossary
+  publisher: ethereum.org
+  url: https://ethereum.org/glossary/

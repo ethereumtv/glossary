@@ -1,0 +1,21 @@
+term: "Cliente leve"
+of: '9ea293abea6a'
+native: null
+also: ["light client", "nó leve"]
+definition: "Um cliente leve é um software que verifica o Ethereum usando poucos dados, em vez de baixar e executar tudo."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Ele baixa apenas os resumos curtos dos blocos, chamados cabeçalhos. Um grupo de 512 validadores, o comitê de sincronização, assina cada novo cabeçalho. O grupo muda a cada 27 horas, mais ou menos. Se um número suficiente de membros assinou, o cliente leve aceita o cabeçalho e o usa para conferir qualquer saldo ou transação que receba. [1][2]"
+- heading: "Por que importa"
+  text:
+  - "A maioria das carteiras pergunta ao servidor de uma empresa o que há na blockchain e acredita na resposta. Um cliente leve pode conferir essa resposta e é pequeno o bastante para rodar em um celular ou em um navegador. [1]"
+- heading: "O que ele não faz"
+  text:
+  - "Ele não executa as transações, então confia que a maior parte do comitê de sincronização é honesta. É uma garantia mais fraca que a de operar um nó completo, mas muito melhor do que não conferir nada. [1]"
+quotes:
+  cross-chain-bridging-next-generation-safer-bridges-how-lumi: "Em essência, os clientes leves ajudam os usuários a interagir com uma blockchain de forma descentralizada e segura, sem ter que sincronizar o estado inteiro da blockchain."
+more:
+  eth-2-0-light-clients-how-light-light-nava: "O que um cliente leve tem de fazer e de quão poucos dados deveria precisar."
+links:
+  /topics/protocol/l1-scaling: "Guia do tema: Escalabilidade da L1"

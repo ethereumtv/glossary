@@ -1,0 +1,57 @@
+term: Paymaster
+category: wallets
+checked: '2026-12-27'
+definition: A paymaster is a smart contract that pays the gas for someone else's transaction.
+sections:
+- heading: Why it exists
+  text:
+  - Every Ethereum transaction costs gas, and gas is paid in ETH. Someone who has only dollars in a stablecoin,
+    or nothing yet, would first have to buy ETH. A paymaster removes that step. [1][2]
+- heading: How it works
+  text:
+  - Paymasters are part of ERC-4337, a standard for smart contract wallets. The paymaster keeps a deposit of ETH.
+    When a request from a user arrives, it checks its own rules and, if they are met, pays the gas from that deposit.
+    [1]
+- heading: Who pays in the end
+  text:
+  - An app can sponsor its users as a cost of doing business. Or the paymaster takes a token from the user, such
+    as a stablecoin, to cover the gas. [1][2]
+clip:
+  talk: eli5-account-abstraction-by-liraz-devcon-bogota-siri
+  title: 'ELI5: Account Abstraction by Liraz | Devcon Bogotá'
+  speakers:
+  - Liraz Siri
+  event: Devcon 6
+  date: '2022-10-11'
+  video: QuYZWJj65AY
+  at: 2679
+  until: 2725
+more:
+- kind: start
+  why: What a paymaster changes for someone who uses an app for the first time.
+  talk: how-coinbase-might-bring-1-billion-people-onchain-unchained
+  title: How Coinbase Might Bring 1 Billion People Onchain Using Its Smart Wallet
+  speakers:
+  - Luke Youngblood
+  event: Unchained
+  date: '2024-06-07'
+  video: rmqQxc5qGLc
+  at: 634
+related:
+- smart-contract
+- passkey
+- social-recovery
+- mempool
+- gas-limit
+links:
+- label: 'ERC-4337: smart accounts'
+  page: /eips/eip-4337
+- label: 'Topic guide: Account abstraction'
+  page: /topics/protocol/account-abstraction
+sources:
+- title: 'ERC-4337: Account Abstraction Using Alt Mempool'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-4337
+- title: Account abstraction
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/account-abstraction/

@@ -1,0 +1,23 @@
+term: "Reentrância"
+of: 'ff0ba462aff7'
+native: null
+word:
+  en: "The word Alchemy uses in Brazilian Portuguese. ethereum.org says “reentrada”, which can also be any return or comeback."
+  own: "É a palavra que a Alchemy usa em português do Brasil. O ethereum.org diz “reentrada”, que também pode ser qualquer volta ou retorno."
+also: ["ataque de reentrância", "reentrada", "reentrancy"]
+definition: "Reentrância é um bug que permite a um atacante chamar de novo um smart contract antes que ele termine de atualizar seus registros."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Imagine um contrato que paga o seu saldo e só depois o zera. Se o dinheiro vai para outro contrato, esse contrato pode executar código no momento em que o recebe. Ele pede o saldo de novo, e o primeiro contrato ainda acha que deve o dinheiro. Isso se repete até o contrato ficar vazio. [1]"
+- heading: "O caso famoso"
+  text:
+  - "Em 2016, um atacante usou esse bug para tirar 3,6 milhões de ETH de um projeto chamado The DAO. O Ethereum mudou suas regras com um hard fork para devolver o dinheiro. [1][2]"
+- heading: "Como se evita"
+  text:
+  - "Atualize primeiro os registros e envie o dinheiro por último. Também ajuda uma trava que recuse uma segunda chamada enquanto a primeira está em execução. [1][3]"
+- heading: "Uma forma mais discreta"
+  text:
+  - "Na reentrância somente leitura, o atacante não esvazia o contrato. Outro app lê um valor dele no momento errado e age com base em um número incorreto."
+quotes:
+  read-only-reentrancy-novel-vulnerability-class-sachinoglou: "A execução de um smart contract é interrompida e o estado não foi totalmente atualizado."

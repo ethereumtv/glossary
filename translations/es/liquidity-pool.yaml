@@ -1,0 +1,37 @@
+term: Pool de liquidez
+of: '146160f88353'
+native: null
+word:
+  en: We keep "pool", the word this site already uses. "Fondo" would also be read as an investment fund.
+  own: >-
+    Mantenemos «pool», la palabra que ya usa este sitio. «Fondo» también se entendería como fondo de
+    inversión.
+also:
+  - liquidity pool
+  - fondo de liquidez
+definition: >-
+  Un pool de liquidez es una reserva de tokens guardada en un smart contract, con la que se pueden hacer
+  intercambios.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Un exchange tradicional empareja a quien compra con quien vende. Con un pool, operas con el contrato.
+        Un pool sencillo tiene dos tokens, y una fórmula fija el precio según la cantidad que hay de cada uno.
+        Cuando compras uno de los tokens, queda menos de él, así que su precio sube. [1]
+  - heading: Quién lo llena
+    text:
+      - >-
+        Cualquiera puede aportar tokens y convertirse en proveedor de liquidez. Quienes intercambian pagan una
+        comisión cada vez. Los proveedores se la reparten, aunque en algunos pools el protocolo se queda con
+        una parte. [1]
+  - heading: Los riesgos
+    text:
+      - >-
+        Cuando los dos precios se separan, un proveedor puede acabar con menos que si hubiera conservado los
+        tokens. Es la pérdida impermanente. [2] Un error en el contrato, o un token que resulta no valer nada,
+        también puede costarte todo lo que aportaste.
+more:
+  what-are-liquidity-pools: La idea en un minuto y por qué cualquiera puede participar.
+links:
+  /topics/defi/exchanges: 'Guía temática: Exchanges y AMM'

@@ -1,0 +1,20 @@
+term: "Ataque sanduíche"
+of: '8ab7afee35aa'
+native: null
+also: ["sandwich attack", "ataque de sanduíche", "operação sanduíche"]
+definition: "Um ataque sanduíche coloca uma negociação logo antes da troca de alguém e outra logo depois, para lucrar com o movimento de preço que essa troca provoca."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Um bot vê sua troca esperando na mempool pública. Ele compra o mesmo token primeiro, o que empurra o preço para cima. Sua troca é feita pelo preço pior e o empurra para cima de novo. Então o bot vende. Ele fica com o ganho de preço, depois de pagar as taxas e o custo de ter suas negociações posicionadas. Esse ganho sai do preço pior que você pagou. [1]"
+- heading: "Quem está exposto"
+  text:
+  - "Trocas grandes, pools pequenos e limites de slippage folgados fazem o ataque valer a pena. Seu limite de slippage contém o prejuízo, mas não o impede, porque um bot pode empurrar o preço até quase encostar no limite. Um limite apertado deixa menos para ele tirar. [1][2]"
+- heading: "Como se proteger"
+  text:
+  - "Defina um limite de slippage baixo. Algumas carteiras e alguns apps enviam as trocas por um caminho privado, para que a maioria dos bots não possa vê-las antes da hora. Nesse caso, você depende de quem opera esse caminho. [1]"
+more:
+  dexs-uniswap-origin-intents-scaling-lvr-season-6-bell-curve: "As duas negociações em torno da sua, em um podcast sobre a história das exchanges."
+links:
+  /topics/protocol/mev: "Guia do tema: MEV"
+  /topics/defi/exchanges: "Guia do tema: Exchanges e AMMs"

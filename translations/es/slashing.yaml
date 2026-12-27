@@ -1,0 +1,48 @@
+term: Slashing
+of: '07ab58edde09'
+native: null
+word:
+  en: >-
+    This site and its guides say "slashing". ethereum.org often translates it as "recorte" (cut), which does
+    not suggest a punishment.
+  own: >-
+    Este sitio y sus guías dicen «slashing». ethereum.org lo traduce a menudo como «recorte», que no da idea
+    de castigo.
+also:
+  - recorte
+definition: >-
+  El slashing es la penalización que destruye parte del ETH en staking de un validador y lo expulsa de la red
+  por incumplir ciertas reglas.
+sections:
+  - heading: Qué se castiga
+    text:
+      - >-
+        Dos tipos de contradicción: proponer dos bloques distintos para el mismo slot y firmar dos votos que
+        se contradicen. Estar desconectado no es uno de ellos. Eso suele costar solo pequeñas penalizaciones.
+        [1]
+  - heading: Cuánto se pierde
+    text:
+      - >-
+        Una pequeña parte se quita en el acto: para un validador con 32 ETH, unos 0,008 ETH. Unos 18 días
+        después llega una segunda penalización, que depende de cuántos otros validadores sufrieron slashing
+        por las mismas fechas. Un error aislado cuesta poco. Si un tercio de todo el ETH en staking sufre
+        slashing a la vez, puede perderse todo. [1][2]
+  - heading: Cómo ocurre en la práctica
+    text:
+      - >-
+        La mayoría de los casos son errores, no ataques. Lo más habitual es tener el mismo validador en dos
+        máquinas como respaldo, de modo que las dos firman. [4]
+current: >-
+  Está previsto que, a partir del 7 de enero de 2027, el slashing por votos contradictorios se desactive por
+  un tiempo, según EIP-8560. El objetivo es evitar que un atacante capaz de romper las firmas actuales
+  provoque el slashing de validadores honestos. El slashing por proponer dos bloques sigue activo. [3]
+quotes:
+  phase-0-announced-eth-staking-here-preston-van-loon-bankless: >-
+    El slashing es un mecanismo de Eth2 para desalentar cierto tipo de comportamiento que podría confundir o
+    retrasar la finalidad.
+more:
+  how-eigenlayer-unlocks-infrastructure-innovation-empire: >-
+    Por qué el slashing funciona como elemento disuasorio, contado como uno de los superpoderes de la prueba
+    de participación.
+links:
+  /topics/protocol/staking: 'Guía temática: Staking y validadores'

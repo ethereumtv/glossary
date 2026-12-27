@@ -1,0 +1,51 @@
+term: Reentrancy
+category: security
+checked: '2026-12-27'
+also:
+- reentrancy attack
+definition: Reentrancy is a bug that lets an attacker call back into a smart contract before it has finished updating
+  its records.
+sections:
+- heading: How it works
+  text:
+  - Suppose a contract pays out your balance and only then sets it to zero. If the money goes to another contract,
+    that contract can run code when it arrives. It asks for the balance again, and the first contract still thinks
+    that the money is owed. This repeats until the contract is empty. [1]
+- heading: The famous case
+  text:
+  - In 2016 an attacker used this bug to take 3.6 million ETH from a project called The DAO. Ethereum changed its
+    rules with a hard fork to return the money. [1][2]
+- heading: How it is prevented
+  text:
+  - Update the records first and send money last. A lock that refuses a second call while the first one is running
+    also helps. [1][3]
+- heading: A quieter form
+  text:
+  - In read-only reentrancy, the attacker does not empty the contract. Another app reads a value from it at the
+    wrong moment and acts on a wrong number.
+clip:
+  talk: read-only-reentrancy-novel-vulnerability-class-sachinoglou
+  title: Read-only Reentrancy - a Novel Vulnerability class responsible for 100m+ funds at risk
+  speakers:
+  - Ioannis Sachinoglou
+  event: Devcon 6
+  date: '2022-10-11'
+  video: 8D5ZJyU-dX0
+  at: 90
+  until: 166
+  quote: An execution of a smart contract is interrupted and the state has not been fully updated.
+related:
+- smart-contract
+- flash-loan
+- hard-fork
+- oracle
+sources:
+- title: Smart contract security
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/smart-contracts/security/
+- title: Timeline of all Ethereum forks
+  publisher: ethereum.org
+  url: https://ethereum.org/ethereum-forks/
+- title: ReentrancyGuard
+  publisher: OpenZeppelin Contracts
+  url: https://github.com/OpenZeppelin/openzeppelin-contracts/blob/master/contracts/utils/ReentrancyGuard.sol

@@ -1,0 +1,25 @@
+term: "Slashing"
+of: '07ab58edde09'
+native: null
+word:
+  en: "Kept in English, as in this site's guides: a translation such as “corte” or “penalidade” would blur it with the ordinary small penalties."
+  own: "Fica em inglês, como nos guias deste site: uma tradução como “corte” ou “penalidade” se confundiria com as pequenas penalidades comuns."
+also: ["corte de stake", "punição de validadores"]
+definition: "Slashing é a penalidade que destrói parte do ETH em staking de um validador e o remove da rede, por violar certas regras."
+sections:
+- heading: "O que é punido"
+  text:
+  - "Dois tipos de contradição: propor dois blocos diferentes para o mesmo slot e assinar dois votos em conflito. Ficar offline não é um deles. Isso costuma custar apenas pequenas penalidades. [1]"
+- heading: "Quanto se perde"
+  text:
+  - "Uma pequena parte é tirada na hora: para um validador com 32 ETH, cerca de 0,008 ETH. Uma segunda penalidade vem uns 18 dias depois e depende de quantos outros sofreram slashing mais ou menos na mesma época. Um erro isolado custa pouco. Se um terço de todo o ETH em staking sofre slashing junto, pode-se perder tudo. [1][2]"
+- heading: "Como acontece na prática"
+  text:
+  - "A maioria dos casos é de erros, não de ataques. O mais comum é rodar o mesmo validador em duas máquinas, como reserva, e as duas acabarem assinando. [4]"
+current: "A partir de 7 de janeiro de 2027, está previsto que o slashing por votos em conflito seja desligado por um tempo, conforme a EIP-8560. O objetivo é impedir que um atacante que quebre as assinaturas atuais cause o slashing de validadores honestos. O slashing por propostas duplicadas continua valendo. [3]"
+quotes:
+  phase-0-announced-eth-staking-here-preston-van-loon-bankless: "Slashing é um mecanismo no Eth2 para desestimular um certo tipo de comportamento que poderia confundir ou atrasar a finalidade."
+more:
+  how-eigenlayer-unlocks-infrastructure-innovation-empire: "Por que o slashing funciona como dissuasão, apresentado como um dos superpoderes da prova de participação."
+links:
+  /topics/protocol/staking: "Guia do tema: Staking e validadores"

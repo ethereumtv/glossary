@@ -1,0 +1,70 @@
+term: Rollup
+category: scaling
+checked: '2026-12-27'
+also:
+- layer 2 rollup
+definition: A rollup is a separate chain that runs transactions outside Ethereum and posts their data back to it,
+  to inherit its security.
+sections:
+- heading: How it works
+  text:
+  - A rollup collects many transactions, runs them, and posts them to Ethereum together, in compressed form. Everyone
+    in the batch shares the cost, so each transaction is much cheaper. [1]
+- heading: Why the data matters
+  text:
+  - Because the data is published on Ethereum, anyone can copy it and rebuild the rollup's records, even if its
+    operator later disappears. On a rollup built for privacy, parts of those records stay hidden from others. Ethereum itself
+    keeps most of this data for only about 18 days, so someone has to save it. [2][3] A chain that keeps its data
+    elsewhere is not a rollup in this sense.
+- heading: Two kinds
+  text:
+  - An optimistic rollup assumes that its results are right and leaves time to challenge them. A ZK rollup sends
+    a proof with each result. [1]
+- heading: What to check
+  text:
+  - Many rollups still have an operator who can stop them, or a small group who can change their code. How much
+    a rollup inherits from Ethereum depends on those details.
+clip:
+  talk: rollups-ultimate-ethereum-scaling-strategy-arbitrum-jakub
+  title: 'Rollups: The Ultimate Ethereum Scaling Strategy? Arbitrum and Optimism Explained'
+  speakers:
+  - Jakub (Finematics)
+  event: Finematics Educational Videos
+  date: '2021-08-02'
+  video: 7pWxCklcNsU
+  at: 168
+  until: 218
+more:
+- kind: deeper
+  why: What it means to inherit security, on a whiteboard.
+  talk: zk-whiteboard-sessions-module-nine-introduction-zkrollups
+  title: 'ZK Whiteboard Sessions – Module Nine: Introduction to zkRollups with Barry Whitehat'
+  speakers:
+  - Barry Whitehat
+  event: Zero Knowledge
+  date: '2022-09-13'
+  video: lJS4z2n4P1E
+  at: 655
+related:
+- optimistic-rollup
+- based-rollup
+- sequencer
+- bridge
+- fraud-proof
+links:
+- label: 'Topic guide: ZK rollups'
+  page: /topics/layer-2/zk-rollups
+- label: 'Topic guide: Data availability'
+  page: /topics/layer-2/data-availability
+- label: 'EIP-4844: blobs'
+  page: /eips/eip-4844
+sources:
+- title: What is layer 2?
+  publisher: ethereum.org
+  url: https://ethereum.org/layer-2/learn/
+- title: Scaling
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/scaling/
+- title: Danksharding
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/danksharding/

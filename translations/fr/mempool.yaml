@@ -1,0 +1,36 @@
+term: Mempool
+of: '6a9ed48d98c3'
+native: null
+word:
+  en: We keep the English word, as ethereum.org does in French. It is short for "memory pool".
+  own: Nous gardons le mot anglais, comme ethereum.org en français. C’est l’abréviation de « memory pool ».
+also:
+- pool de transactions
+- transaction pool
+definition: La mempool est la zone d’attente où les nœuds gardent les transactions qui ne sont pas encore
+  dans un bloc.
+sections:
+- heading: Comment ça marche
+  text:
+  - 'Quand vous envoyez une transaction, elle arrive à un nœud, qui la vérifie et la transmet. Chaque
+    nœud tient sa propre liste : il n’existe donc pas de mempool unique. Celui qui fabrique le bloc suivant
+    y puise, et commence en général par les transactions qui offrent les pourboires les plus élevés. [1][2]'
+- heading: Tout le monde peut la voir
+  text:
+  - La mempool publique est ouverte. Des robots la lisent pour repérer des échanges dont ils peuvent tirer
+    profit, par exemple en achetant juste avant vous. C’est une source courante de MEV. [2]
+- heading: Les canaux privés
+  text:
+  - Certains portefeuilles envoient plutôt les transactions directement aux constructeurs de blocs, pour
+    que les robots ne les voient pas. Vous comptez alors sur ces constructeurs pour inclure la transaction
+    et ne pas la divulguer. [2]
+quotes:
+  zk-podcast-monsters-mempool-dan-robinson-paradigm: Sur Ethereum ou sur n’importe quelle blockchain,
+    la mempool, c’est l’ensemble des transactions qui ont été publiées […] mais qui n’ont pas encore été
+    confirmées dans un bloc.
+more:
+  wallets-mev-decoding-ethereums-supply-chain-matt-empire: Ce qu’est une mempool privée, et qui peut voir
+    votre transaction.
+links:
+  /topics/protocol/mev: 'Guide : MEV'
+  /eips/eip-7805: 'EIP-7805 : les listes d’inclusion'

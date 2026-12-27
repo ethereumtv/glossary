@@ -1,0 +1,24 @@
+term: "Sequenciador"
+of: '01690e66b03d'
+native: null
+also: ["sequencer"]
+definition: "Um sequenciador é o operador que põe em ordem as transações de um rollup."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Na maioria dos rollups, sua transação vai para um sequenciador, que decide a ordem, executa as transações, dá a você uma resposta rápida e depois publica o lote no Ethereum. [1]"
+- heading: "O risco"
+  text:
+  - "Muitos rollups têm um único sequenciador, operado pela equipe que os criou. Ele pode sair do ar, atrasar suas transações ou lucrar com a escolha da ordem. Não pode assinar um pagamento por você, porque não tem sua chave. Mas seu dinheiro só está a salvo do operador se as provas do rollup funcionarem como devem e se o operador não puder mudar o código sozinho. [1]"
+- heading: "Como contornar o problema"
+  text:
+  - "Rollups bem projetados permitem que você envie uma transação pelo Ethereum se o sequenciador ignorar você, e nesse caso ela tem de ser incluída dentro de um prazo definido. [1]"
+- heading: "Outros modelos"
+  text:
+  - "Um sequenciador compartilhado atende vários rollups. Um rollup sequenciado pelo Ethereum (based rollup) não tem nenhum e deixa a ordem com o Ethereum. [2]"
+quotes:
+  security-sequencer-level: "Um sequenciador é um serviço da blockchain que é responsável por organizar as transações em sequência."
+more:
+  shared-sequencers-modular-stack-josh-bowen-ben-0xresearch: "O sequenciador do ponto de vista do usuário e o que mudaria se fosse compartilhado."
+links:
+  /topics/layer-2/interop: "Guia do tema: Pontes e interoperabilidade"

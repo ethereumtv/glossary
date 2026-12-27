@@ -1,0 +1,62 @@
+term: Mempool
+category: transactions
+checked: '2026-12-27'
+also:
+- transaction pool
+definition: The mempool is the waiting area where nodes keep transactions that are not in a block yet.
+sections:
+- heading: How it works
+  text:
+  - When you send a transaction, it reaches one node, which checks it and passes it on. Each node keeps its own
+    list, so there is no single mempool. Whoever makes the next block picks from it, and usually starts with the
+    transactions that pay the highest tips. [1][2]
+- heading: Everyone can see it
+  text:
+  - The public mempool is open. Bots read it to find trades they can profit from, for example by buying just before
+    you do. This is a common source of MEV. [2]
+- heading: Private routes
+  text:
+  - Some wallets send transactions straight to block builders instead, so that the bots do not see them. You then
+    rely on those builders to include the transaction and keep it to themselves. [2]
+clip:
+  talk: zk-podcast-monsters-mempool-dan-robinson-paradigm
+  title: 'ZK Podcast: Monsters in the Mempool with Dan Robinson from Paradigm'
+  speakers:
+  - Dan Robinson
+  event: Zero Knowledge
+  date: '2020-10-28'
+  video: K2t-DXZZOxo
+  at: 635
+  until: 672
+  quote: The mempool on Ethereum or on any blockchain is the set of transactions that have been published […] but
+    haven't yet been confirmed into a block.
+more:
+- kind: deeper
+  why: What a private mempool is, and who gets to see your transaction.
+  talk: wallets-mev-decoding-ethereums-supply-chain-matt-empire
+  title: 'Wallets and MEV: Decoding Ethereum’s Supply Chain | Matt Cutler, Blocknative'
+  speakers:
+  - Jason Yanowitz
+  - Matt Cutler
+  event: Empire
+  date: '2023-09-26'
+  video: xv1Y6TmJwOo
+  at: 3115
+related:
+- block-builder
+- nonce
+- sandwich-attack
+- censorship-resistance
+- gas-limit
+links:
+- label: 'Topic guide: MEV'
+  page: /topics/protocol/mev
+- label: 'EIP-7805: inclusion lists'
+  page: /eips/eip-7805
+sources:
+- title: Transactions
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/transactions/
+- title: Maximal extractable value (MEV)
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/mev/

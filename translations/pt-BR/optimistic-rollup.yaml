@@ -1,0 +1,22 @@
+term: "Rollup otimista"
+of: '73a35127e14a'
+native: null
+also: ["optimistic rollup"]
+definition: "Um rollup otimista é um rollup cujos resultados são considerados corretos, a menos que alguém prove o contrário dentro de um prazo definido."
+sections:
+- heading: "Como funciona"
+  text:
+  - "O rollup executa as transações fora do Ethereum e depois publica nele os dados e o resultado. Ele não envia uma prova. Há um período, geralmente de cerca de uma semana, para conferir o trabalho e contestá-lo com uma prova de fraude. Em muitos modelos, qualquer pessoa pode fazer isso, embora alguns rollups restrinjam essa possibilidade a participantes aprovados. [1]"
+- heading: "O que isso significa para você"
+  text:
+  - "As transações no próprio rollup levam segundos. Em muitos rollups, levar dinheiro de volta ao Ethereum pela ponte oficial demora cerca de uma semana, porque antes o resultado precisa passar pelo período de contestação. [1] Alguns encurtaram esse prazo acrescentando outros tipos de prova. Em junho de 2026, por exemplo, a Base anunciou uma redução de sete dias para cinco. [3] Alguns serviços pagam você antes, em troca de uma taxa, e esperam no seu lugar."
+- heading: "Comparado a um rollup ZK"
+  text:
+  - "Um rollup ZK prova cada resultado, então não há período de contestação. Um rollup otimista não precisa calcular essas provas, mas depende de pelo menos uma pessoa honesta que confira. [1][2]"
+quotes:
+  rollups-ultimate-ethereum-scaling-strategy-arbitrum-jakub: "Os rollups otimistas publicam dados na layer 1 e presumem que estão corretos, daí o nome “otimista”."
+more:
+  speedrun-rollups-beginners-guide-l2s-zk-wtf-people-lin: "Como funciona o período de contestação, em um guia de layer 2 para iniciantes."
+links:
+  /topics/layer-2/zk-rollups: "Guia do tema: Rollups ZK"
+  /eips/eip-4844: "EIP-4844: blobs"

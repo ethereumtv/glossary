@@ -1,0 +1,25 @@
+term: "Configuração confiável (trusted setup)"
+of: '1c984085ba12'
+native: null
+also: ["trusted setup", "cerimônia de configuração"]
+definition: "Uma configuração confiável é uma etapa que cria os números de que alguns sistemas de prova precisam, muitas vezes feita como uma cerimônia com muita gente. Seu segredo permanece oculto se pelo menos uma dessas pessoas tiver sido honesta."
+sections:
+- heading: "Por que é necessária"
+  text:
+  - "Alguns sistemas de prova partem de números criados com um segredo. Quem conhecesse o segredo inteiro poderia fazer provas falsas que parecem verdadeiras, então ele precisa ser destruído. [1]"
+- heading: "Como funciona uma cerimônia"
+  text:
+  - "Ninguém chega a ter o segredo sozinho. Cada participante acrescenta um pouco de aleatoriedade própria, passa o resultado adiante e apaga a sua parte. Se ao menos um deles mantiver sua parte em segredo e a apagar, os outros não conseguem reconstruir o todo. [1][2]"
+- heading: "A cerimônia do próprio Ethereum"
+  text:
+  - "Em 2023, foram feitas mais de 140.000 contribuições a uma cerimônia para os blobs, o espaço de dados barato para rollups que chegou em março de 2024. [2]"
+- heading: "Como dispensá-la"
+  text:
+  - "Os STARKs e alguns outros sistemas de prova não precisam de configuração confiável. [1]"
+quotes:
+  cyfrin-updraft-fundamentals-of-zero-knowledge-proofs-full-course: "Depois que os dados foram gerados, os segredos têm que ser destruídos."
+more:
+  zk-whiteboard-sessions-module-four-snarks-vs-starks-bobbin: "O que a cerimônia produz e o que dá errado se o segredo sobreviver."
+links:
+  /topics/privacy/zk-proofs: "Guia do tema: Provas ZK"
+  /eips/eip-4844: "EIP-4844: blobs"

@@ -1,0 +1,21 @@
+term: "Frase de recuperação (seed phrase)"
+of: '57d2dad5e38e'
+native: null
+word:
+  en: "MetaMask and Brave say “frase de recuperação” in Brazilian Portuguese. It tells a newcomer what the words are for; the literal “frase-semente” does not."
+  own: "MetaMask e Brave dizem “frase de recuperação” em português do Brasil. O nome explica para que servem as palavras, o que “frase-semente”, a tradução literal, não faz."
+also: ["seed phrase", "frase-semente", "frase de recuperação secreta"]
+definition: "Uma frase de recuperação é uma lista de palavras, geralmente 12 ou 24, que pode restaurar uma carteira. Quem a tem controla todas as contas criadas a partir dela."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Muitas carteiras, ao serem criadas, sorteiam um número e o transformam em palavras de uma lista fixa de 2.048. Algumas, como as que usam uma chave de acesso (passkey), não têm frase de recuperação. [2] As contas da própria carteira são calculadas a partir dessas palavras, então a mesma frase as traz de volta em uma carteira compatível. [1]"
+  - "Uma conta que você importou com a chave privada dela não está incluída. Faça backup dessa chave também."
+- heading: "Como guardá-la"
+  text:
+  - "Escreva-a em papel ou metal e guarde em um lugar seguro. Não tire foto, não envie por e-mail nem salve na nuvem. Ninguém pode redefini-la para você se ela for perdida. [2]"
+- heading: "A regra que evita a maioria dos golpes"
+  text:
+  - "Nenhuma equipe de suporte, nenhum site e nenhum airdrop precisa da sua frase de recuperação, nunca. Quem pede a frase quer roubar seus fundos. Digite-a apenas na sua própria carteira, quando estiver restaurando o acesso. [2]"
+links:
+  /topics/wallets: "Tema: Carteiras"

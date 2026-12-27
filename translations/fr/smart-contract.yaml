@@ -1,0 +1,38 @@
+term: Smart contract
+of: '6e0446cf4191'
+native: null
+word:
+  en: This site keeps the English. ethereum.org says "contrat intelligent", although there is nothing
+    intelligent about a program that just follows its code.
+  own: 'Ce site garde l’anglais. ethereum.org dit « contrat intelligent », bien que le programme n’ait
+    rien d’intelligent : il suit son code.'
+also:
+- contrat intelligent
+definition: Un smart contract (contrat intelligent) est un programme enregistré sur Ethereum, qui s’exécute
+  exactement comme il est écrit quand quelqu’un l’appelle.
+sections:
+- heading: Comment ça marche
+  text:
+  - 'Un développeur écrit le programme et le met sur la chaîne, où il reçoit une adresse. N’importe qui
+    peut ensuite lui envoyer une transaction. Chaque nœud exécute le même code et obtient le même résultat :
+    aucun ordinateur ne peut donc contourner les règles à lui seul. Certains contrats donnent toutefois
+    des pouvoirs spéciaux à un propriétaire. [1][2]'
+- heading: Ce qu’il peut faire
+  text:
+  - Il peut détenir de l’argent, tenir des registres et suivre des règles comme « libérer les fonds quand
+    les deux parties sont d’accord ». Sur Ethereum, les jetons, les plateformes d’échange et les applications
+    de prêt sont des smart contracts. [1]
+- heading: Ce qu’il ne peut pas faire
+  text:
+  - Il ne peut ni démarrer tout seul ni consulter quoi que ce soit en dehors de la chaîne. Il a besoin
+    que quelqu’un l’appelle, et d’un oracle pour les informations extérieures. [2][3]
+- heading: Le revers de la médaille
+  text:
+  - 'Un code qui s’exécute exactement comme il est écrit exécute aussi ses erreurs. En général, le code
+    d’un contrat déployé ne peut pas être modifié. Certains sont conçus pour que leurs propriétaires puissent
+    y substituer un nouveau code : vous faites alors aussi confiance à ces propriétaires. [4]'
+quotes:
+  finematics-code-is-law-smart-contracts-explained-ethereum-defi: Un smart contract est un morceau de
+    code qui peut être exécuté automatiquement et de façon déterministe.
+links:
+  /topics/protocol/account-abstraction: 'Guide : Abstraction de compte'

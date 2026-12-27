@@ -1,0 +1,69 @@
+term: Hard fork
+category: governance
+checked: '2026-12-27'
+also:
+- network upgrade
+definition: A hard fork is a change to Ethereum's rules that every node must adopt to stay on the same chain.
+sections:
+- heading: How it works
+  text:
+  - Developers agree on the changes and on a time. Everyone who runs a node installs new software before that moment.
+    Nodes that do not update reject the new blocks and are left behind on the old rules. [1][2]
+- heading: Planned upgrades
+  text:
+  - Most hard forks are planned and do not split the chain. They are Ethereum's regular upgrades, such as Dencun,
+    Pectra and Fusaka. As a user, you have nothing to do and no coins to claim. [1][3]
+- heading: When people disagree
+  text:
+  - If a group keeps the old rules on purpose, there are two chains. This happened in 2016, after a vote among ETH
+    holders backed returning the ETH taken in the DAO hack. The chain that refused became Ethereum Classic. [1]
+- heading: Hard or soft
+  text:
+  - In a soft fork, the new rules are stricter than the old ones, so nodes that have not updated still accept the
+    new blocks. [2]
+clip:
+  talk: cyfrin-updraft-blockchain-basics-full-course
+  title: Blockchain Basics Full Course
+  speakers:
+  - Ciara Nightingale
+  - Jessica Young
+  event: Cyfrin Updraft Courses
+  date: '2025-11-12'
+  video: sw4NAjY1bg8
+  at: 13479
+  until: 13491
+  quote: A hard fork is a change to the protocol that isn't backwards compatible.
+more:
+- kind: deeper
+  why: Vitalik Buterin on why hard forks can be fairer than soft forks.
+  talk: vitalik-buterin-ethereum-2-0-lex-fridman
+  title: 'Vitalik Buterin: Ethereum 2.0'
+  speakers:
+  - Vitalik Buterin
+  - Lex Fridman
+  event: Lex Fridman Podcast
+  date: '2021-06-03'
+  video: XW0QZmtbjvs
+  at: 3230
+related:
+- client-diversity
+- validator
+- fork-choice
+- finality
+links:
+- label: All EIPs and upgrades
+  page: /eips
+- label: 'Upgrade: Fusaka'
+  page: /upgrades/fusaka
+- label: 'Upgrade: Pectra'
+  page: /upgrades/pectra
+sources:
+- title: Timeline of all Ethereum forks
+  publisher: ethereum.org
+  url: https://ethereum.org/ethereum-forks/
+- title: Glossary
+  publisher: ethereum.org
+  url: https://ethereum.org/glossary/
+- title: Glamsterdam
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/glamsterdam/

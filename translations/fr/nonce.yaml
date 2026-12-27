@@ -1,0 +1,28 @@
+term: Nonce
+of: 'b430fb1c0a02'
+native: null
+also:
+- compteur de transactions
+definition: Un nonce est un compteur propre à chaque compte. Il met les transactions du compte en ordre
+  et empêche que l’une d’elles serve deux fois.
+sections:
+- heading: Comment ça marche
+  text:
+  - La première transaction de votre compte a le nonce 0, la suivante le nonce 1, et ainsi de suite. Le
+    réseau ne les accepte que dans cet ordre, et une seule transaction peut passer avec chaque numéro.
+    La copie d’une ancienne transaction est donc rejetée. [1][2]
+- heading: Quand vous le remarquez
+  text:
+  - Si une transaction est bloquée parce que ses frais sont trop bas, toutes les suivantes du même compte
+    attendent derrière elle. Pour la remplacer, envoyez-en une nouvelle avec le même nonce et des frais
+    nettement plus élevés. Beaucoup de nœuds exigent au moins 10 % de plus. C’est ce que font les boutons
+    « accélérer » et « annuler » d’un portefeuille.
+- heading: Un autre sens
+  text:
+  - 'En cryptographie, un nonce est tout nombre qui ne sert qu’une fois. Le minage en utilisait un aussi :
+    les mineurs en essayaient des milliards pour trouver un bloc valide. Ethereum a abandonné le minage
+    en 2022. [3]'
+more:
+  peep-eip-12-eip-2938-ansgar-dietrichs-sam-wilson: Pourquoi le nonce rend chaque transaction unique.
+links:
+  /topics/protocol/account-abstraction: 'Guide : Abstraction de compte'

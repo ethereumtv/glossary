@@ -1,0 +1,30 @@
+term: Oracle
+of: '2d1f318b14e0'
+native: null
+also:
+- oracle blockchain
+definition: Un oracle est un service qui fournit à des smart contracts des informations venues de l’extérieur,
+  comme un prix.
+sections:
+- heading: Pourquoi il en faut
+  text:
+  - Un smart contract ne voit que ce qui se trouve sur sa propre blockchain. Une application de prêt a
+    besoin de savoir combien vaut l’ETH, et une application d’assurance peut avoir besoin de la météo.
+    Un contrat ne peut pas aller chercher ces informations dans le monde extérieur. Il faut que quelqu’un
+    les mette sur la chaîne, ou que l’application se fie aux prix de marchés qui s’y trouvent déjà. [1][2]
+- heading: Comment ça marche
+  text:
+  - Beaucoup d’oracles demandent la même information à plusieurs opérateurs indépendants, puis combinent
+    les réponses, par exemple en prenant la valeur du milieu. Un opérateur qui se trompe ou qui triche
+    ne change alors pas grand-chose. [1]
+- heading: Le problème de l’oracle
+  text:
+  - Une application n’est pas plus fiable que son oracle. Si l’information est fausse, le contrat agit
+    quand même en conséquence, exactement comme son code le prévoit. [1] Des attaquants ont gagné de l’argent
+    en faisant monter ou baisser un prix sur un petit marché dont une application avait fait sa seule
+    source. [2]
+more:
+  why-web3-needs-more-oracles-chandler-de-kock: À quoi servent les oracles, et où les modèles d’aujourd’hui
+    gaspillent des efforts.
+links:
+  /topics/defi/lending: 'Guide : Prêt et emprunt'

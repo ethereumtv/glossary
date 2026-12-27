@@ -1,0 +1,34 @@
+term: Client léger
+of: '9ea293abea6a'
+native: null
+also:
+- light client
+- nœud léger
+definition: Un client léger est un logiciel qui vérifie Ethereum à partir d’une petite quantité de données,
+  au lieu de tout télécharger et de tout exécuter.
+sections:
+- heading: Comment ça marche
+  text:
+  - Il ne télécharge que de courts résumés des blocs, appelés en-têtes. Un groupe de 512 validateurs,
+    le comité de synchronisation, signe chaque nouvel en-tête. Ce groupe change toutes les 27 heures environ.
+    Si assez de ses membres ont signé, le client léger accepte l’en-tête, puis s’en sert pour vérifier
+    n’importe quel solde ou n’importe quelle transaction qu’on lui soumet. [1][2]
+- heading: Pourquoi c’est important
+  text:
+  - La plupart des portefeuilles demandent au serveur d’une entreprise ce qu’il y a sur la chaîne, et
+    croient la réponse. Un client léger peut vérifier cette réponse, et il est assez petit pour tourner
+    sur un téléphone ou dans un navigateur. [1]
+- heading: Ce qu’il ne fait pas
+  text:
+  - 'Il n’exécute pas lui-même les transactions : il suppose donc que la plupart des membres du comité
+    de synchronisation sont honnêtes. C’est moins sûr que de faire tourner un nœud complet, mais bien
+    mieux que de ne rien vérifier. [1]'
+quotes:
+  cross-chain-bridging-next-generation-safer-bridges-how-lumi: Pour l’essentiel, les clients légers aident
+    les utilisateurs à interagir avec une blockchain de façon décentralisée et sûre, sans avoir à synchroniser
+    tout l’état de la blockchain.
+more:
+  eth-2-0-light-clients-how-light-light-nava: Ce qu’un client léger doit faire, et le peu de données dont
+    il devrait avoir besoin.
+links:
+  /topics/protocol/l1-scaling: 'Guide : Scalabilité du L1'

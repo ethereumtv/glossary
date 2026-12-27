@@ -1,0 +1,24 @@
+term: "SNARK"
+of: '04b948f04b71'
+native: null
+also: ["zk-SNARK"]
+definition: "Um SNARK é uma prova curta de que um cálculo foi feito corretamente. Verificá-la é muito mais rápido do que refazer o cálculo."
+sections:
+- heading: "O que significam as letras"
+  text:
+  - "Succinct Non-interactive Argument of Knowledge, ou argumento de conhecimento sucinto e não interativo. Sucinto quer dizer que a prova é pequena. Não interativo quer dizer que ela é uma só mensagem, sem idas e vindas de perguntas. [1]"
+- heading: "Como o Ethereum usa SNARKs"
+  text:
+  - "Um rollup ZK executa milhares de transações e envia ao Ethereum uma única prova de que o resultado está certo. Apps de privacidade usam uma prova dessas para mostrar que você pode sacar um dinheiro sem dizer qual depósito é o seu. [1][2]"
+- heading: "Nem sempre há segredo"
+  text:
+  - "A prova pode esconder os detalhes e, nesse caso, se chama zk-SNARK. Muitos rollups usam provas só para poupar trabalho e não escondem nada. [2]"
+- heading: "O porém"
+  text:
+  - "Muitos SNARKs precisam de uma configuração confiável, e muitos dependem de uma matemática que um computador quântico de grande porte poderia quebrar. Os STARKs evitam as duas coisas, mas suas provas são maiores. [1]"
+  - "Uma curva muito usada, a BN254, é ainda mais fraca. Em dezembro de 2026, a Ethereum Foundation disse que ela deve ser tratada como insegura até contra computadores comuns. [3]"
+quotes:
+  zk-whiteboard-sessions-module-one-what-snark-by-dan-boneh: "Na verdade, o que é um SNARK? É uma prova curta de que uma certa afirmação é verdadeira."
+links:
+  /topics/privacy/zk-proofs: "Guia do tema: Provas ZK"
+  /topics/layer-2/zk-rollups: "Guia do tema: Rollups ZK"

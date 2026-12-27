@@ -1,0 +1,57 @@
+term: SNARK
+category: cryptography
+checked: '2026-12-27'
+also:
+- zk-SNARK
+definition: A SNARK is a short proof that a computation was done correctly. Checking it is much quicker than doing
+  the computation again.
+sections:
+- heading: What the letters mean
+  text:
+  - Succinct Non-interactive Argument of Knowledge. Succinct means that the proof is small. Non-interactive means
+    that it is one message, with no questions back and forth. [1]
+- heading: How Ethereum uses it
+  text:
+  - A ZK rollup runs thousands of transactions and sends Ethereum one proof that the result is right. Privacy apps
+    use one to show that you may withdraw money without saying which deposit is yours. [1][2]
+- heading: Not always secret
+  text:
+  - The proof can hide the details, and is then called a zk-SNARK. Many rollups use proofs only to save work, and
+    hide nothing. [2]
+- heading: The catch
+  text:
+  - Many SNARKs need a trusted setup, and many rely on mathematics that a large quantum computer could break. STARKs
+    avoid both, but their proofs are larger. [1]
+  - One widely used curve, BN254, is weaker still. In December 2026 the Ethereum Foundation said to treat it as
+    insecure even against ordinary computers. [3]
+clip:
+  talk: zk-whiteboard-sessions-module-one-what-snark-by-dan-boneh
+  title: 'ZK Whiteboard Sessions - Module One: What is a SNARK? by Dan Boneh'
+  speakers:
+  - Dan Boneh
+  event: Zero Knowledge
+  date: '2022-08-02'
+  video: h-94UhJLeck
+  at: 27
+  until: 64
+  quote: Really, what a SNARK is, it's a short proof that a certain statement is true.
+related:
+- stark
+- trusted-setup
+- shielded-pool
+- rollup
+links:
+- label: 'Topic guide: ZK proofs'
+  page: /topics/privacy/zk-proofs
+- label: 'Topic guide: ZK rollups'
+  page: /topics/layer-2/zk-rollups
+sources:
+- title: Zero-knowledge proofs
+  publisher: ethereum.org
+  url: https://ethereum.org/zero-knowledge-proofs/
+- title: Zero-knowledge rollups
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/scaling/zk-rollups/
+- title: BN254 security warning
+  publisher: Ethereum Foundation blog
+  url: https://blog.ethereum.org/2026/12/06/bn254-security-warning

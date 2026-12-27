@@ -1,0 +1,48 @@
+term: Seed phrase
+category: wallets
+checked: '2026-12-27'
+also:
+- recovery phrase
+- secret recovery phrase
+definition: A seed phrase is a list of words, usually 12 or 24, that can restore a wallet. Whoever has it controls
+  every account that was made from it.
+sections:
+- heading: How it works
+  text:
+  - Many wallets, when you create them, pick a random number and turn it into words from a fixed list of 2,048.
+    Some wallets, such as those that use a passkey, have no seed phrase. [2] The wallet's own accounts are worked
+    out from those words, so the same phrase brings them back on a compatible wallet. [1]
+  - An account that you imported with its own private key is not included. Back up that key too.
+- heading: How to keep it
+  text:
+  - Write it on paper or metal and store it somewhere safe. Do not photograph it, email it or put it in cloud storage.
+    Nobody can reset it for you if it is lost. [2]
+- heading: The rule that stops most scams
+  text:
+  - No support team, website or airdrop ever needs your seed phrase. Anyone who asks you for it wants to steal your
+    funds. Type it only into your own wallet, when you are restoring it. [2]
+clip:
+  talk: why-web3-wallet-your-identity-milk-road
+  title: Why a web3 wallet is your identity
+  speakers:
+  - Jay Hamilton
+  event: Milk Road
+  date: '2022-07-18'
+  video: SI-2taghKYI
+  at: 260
+  until: 283
+related:
+- passkey
+- social-recovery
+- multisig
+- nonce
+links:
+- label: 'Topic: Wallets'
+  page: /topics/wallets
+sources:
+- title: 'BIP-39: Mnemonic code for generating deterministic keys'
+  publisher: Bitcoin Improvement Proposals
+  url: https://github.com/bitcoin/bips/blob/master/bip-0039.mediawiki
+- title: Protect your ETH
+  publisher: ethereum.org
+  url: https://ethereum.org/security/ethereum/

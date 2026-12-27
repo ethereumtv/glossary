@@ -1,0 +1,25 @@
+term: "Separação entre proponente e construtor (PBS)"
+of: '47cd3a170550'
+native: null
+word:
+  en: "The name used on this site's topic pages. ethereum.org uses both “propositor” and “proponente” for proposer."
+  own: "É o nome usado nas páginas de temas deste site. O ethereum.org usa tanto “propositor” quanto “proponente”."
+also: ["PBS", "proposer-builder separation", "separação entre propositor e construtor"]
+definition: "A separação entre proponente e construtor, ou PBS, separa a tarefa de montar um bloco da tarefa de propô-lo."
+sections:
+- heading: "Por que separar"
+  text:
+  - "Escolher a ordem das transações pode valer muito dinheiro, o chamado MEV, mas exige habilidade e máquinas rápidas. Se todo validador tivesse de fazer isso, os grandes operadores ganhariam mais do que quem faz staking em casa. Com a PBS, especialistas montam os blocos, e qualquer validador pode vender sua vez a quem der o maior lance. [1]"
+- heading: "Como funciona hoje"
+  text:
+  - "A separação não faz parte das regras do Ethereum. A maioria dos validadores roda um programa chamado MEV-Boost. Ele recebe ofertas por meio de relays (retransmissores), intermediários em quem os dois lados precisam confiar. [1][2][4]"
+- heading: "O custo"
+  text:
+  - "Alguns poucos construtores fazem a maioria dos blocos, o que lhes dá poder sobre o que entra. A PBS, sozinha, não impede a censura. [1][3]"
+current: "A EIP-7732 levaria a separação para as regras do próprio Ethereum, de modo que os relays deixariam de ser necessários. Ela faz parte da atualização Glamsterdam, planejada para 26 de janeiro de 2027. [4][5]"
+more:
+  updates-proposer-builder-separation-monnot: "A PBS como uma forma de pensar o protocolo, por alguém que a pesquisa."
+links:
+  /eips/eip-7732: "EIP-7732: PBS dentro do protocolo"
+  /topics/protocol/mev: "Guia do tema: MEV"
+  /upgrades/glamsterdam: "Atualização: Glamsterdam"

@@ -1,0 +1,21 @@
+term: "Diversidade de clientes"
+of: '9b427a9e14bf'
+native: null
+also: ["client diversity"]
+definition: "Diversidade de clientes significa que os nós do Ethereum se dividem entre vários programas independentes. Desde que nenhum deles seja usado demais, um bug em um deles prejudica muito menos a rede."
+sections:
+- heading: "O que é um cliente"
+  text:
+  - "Um cliente é o software que faz funcionar um nó do Ethereum. Equipes independentes escrevem suas próprias versões a partir da mesma especificação. Um nó precisa de dois: um para executar as transações, como Geth ou Nethermind, e outro para chegar a um acordo sobre os blocos, como Lighthouse ou Prysm. [1][2]"
+- heading: "Por que importa"
+  text:
+  - "A parcela de validadores que usa cada cliente define o tamanho do estrago que um bug pode causar. Se um cliente com defeito estiver em mais de um terço deles, os blocos podem deixar de se tornar finais. Com mais de dois terços, a rede poderia finalizar uma cadeia errada, e os validadores desse cliente poderiam perder boa parte do seu ETH em staking ao tentar sair dela. [1]"
+- heading: "Qual é a meta"
+  text:
+  - "O ideal é que nenhum cliente passe de um terço. Quem opera validadores pode ajudar escolhendo um cliente menos comum. [1]"
+quotes:
+  improving-ethereum-resilience-multi-node-validator-winter: "Diversidade de clientes é a ideia de ter vários clientes, para que, se um cliente tiver um problema, o Ethereum não pare, a gente simplesmente siga em frente."
+more:
+  client-diversity-chat-core-dev-updates-daily-gwei-refuel-717: "O raciocínio em palavras simples: parta do princípio de que haverá bugs e limite o estrago."
+links:
+  /topics/protocol/staking: "Guia do tema: Staking e validadores"

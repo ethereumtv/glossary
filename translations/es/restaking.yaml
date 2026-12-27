@@ -1,0 +1,37 @@
+term: Restaking
+of: '4fd6fecf54f2'
+native: null
+word:
+  en: We keep the English because this site keeps "staking". ETHGlossary also has "restaking" in Spanish.
+  own: Mantenemos el inglés porque este sitio mantiene «staking». ETHGlossary también usa «restaking» en español.
+definition: >-
+  El restaking consiste en usar ETH que ya está en staking para dar seguridad también a otros servicios, con
+  más recompensa y más riesgo.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        El ETH en staking da seguridad a Ethereum porque se les puede quitar a quienes hacen trampa. Con el
+        restaking, ese mismo ETH responde también por otros servicios, como un puente o un oráculo. Cada
+        servicio fija sus propias reglas y paga a quienes le dan seguridad. EigenLayer popularizó la idea. [1]
+  - heading: Por qué lo usan los servicios
+    text:
+      - >-
+        Sin él, un servicio nuevo tendría que encontrar su propio grupo de personas dispuestas a poner dinero
+        en riesgo. Con el restaking, puede tomar prestada la seguridad de quienes ya tienen ETH en staking.
+        [1]
+  - heading: Los riesgos
+    text:
+      - >-
+        El mismo ETH puede perderse ahora por más motivos. Si respalda varios servicios, perderlo por culpa de
+        uno debilita también a los demás. [1] Vitalik Buterin, cofundador de Ethereum, también ha advertido
+        contra los diseños que podrían empujar al propio Ethereum a intervenir cuando falla un servicio
+        externo. [2]
+quotes:
+  eigenlayer-will-change-ethereum-forever-bankless: >-
+    El restaking es la idea de que el mismo ETH en staking que da seguridad a la red de prueba de
+    participación de Ethereum puede usarse ahora para dar seguridad a muchas otras redes.
+more:
+  zk7-hyperscale-data-availability-zk-systems-sreeram-kanan: La idea, explicada por quien fundó EigenLayer.
+links:
+  /topics/protocol/staking: 'Guía temática: Staking y validadores'

@@ -1,0 +1,31 @@
+term: STARK
+of: '12c8bc60b0e9'
+native: null
+also:
+- zk-STARK
+definition: Un STARK est un type de preuve qui se passe de configuration de confiance et qui, pense-t-on,
+  résiste aux ordinateurs quantiques. En contrepartie, il est plus volumineux que la plupart des SNARKs.
+sections:
+- heading: Ce que veulent dire les lettres
+  text:
+  - 'Scalable Transparent Argument of Knowledge, soit « argument de connaissance transparent et capable
+    de passer à l’échelle ». Scalable signifie que produire et vérifier la preuve reste faisable quand
+    le calcul grandit. Transparent signifie que les valeurs de départ sont des nombres aléatoires publics :
+    aucun secret ne peut donc être divulgué. [1]'
+- heading: Comment Ethereum s’en sert
+  text:
+  - 'Certains ZK-rollups prouvent leurs résultats avec des STARKs. [2] Une preuve plus volumineuse coûte
+    plus cher à vérifier sur Ethereum : certains systèmes enveloppent donc un STARK dans un petit SNARK
+    avant de le publier. Ethereum vérifie alors le SNARK, et l’on retrouve les points faibles de celui-ci.
+    [3][4]'
+- heading: Pourquoi c’est important maintenant
+  text:
+  - Les STARKs reposent surtout sur des fonctions de hachage. On s’attend à ce qu’elles résistent aux
+    ordinateurs quantiques bien mieux que les courbes elliptiques sur lesquelles s’appuient beaucoup de
+    SNARKs. [1]
+more:
+  hasu-gets-stark-pilled-eli-ben-sasson-uncommon-core: Une présentation en une phrase, avant une longue
+    discussion avec l’une des personnes qui les ont inventés.
+links:
+  /topics/privacy/zk-proofs: 'Guide : Preuves ZK'
+  /topics/security/post-quantum: 'Guide : Post-quantique'

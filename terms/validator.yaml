@@ -1,0 +1,57 @@
+term: Validator
+category: consensus
+checked: '2026-12-27'
+definition: A validator is a participant that has staked ETH to propose blocks and vote on them.
+sections:
+- heading: What it does
+  text:
+  - About every six minutes, a validator votes on the state of the chain. Now and then it is picked at random to
+    propose a block. It earns ETH for both. [1][2]
+- heading: What it takes
+  text:
+  - A deposit of at least 32 ETH and a computer that runs Ethereum's software all the time. Since May 2025, one
+    validator can hold up to 2,048 ETH, so large operators need fewer of them. [1][3]
+- heading: What it can lose
+  text:
+  - Being offline usually costs small penalties. They grow if so many validators are offline that the chain stops
+    finalizing. Signing contradictory messages can lead to slashing, which removes the validator and destroys part
+    of its stake, or all of it if many are slashed together. [2]
+- heading: Validator or node?
+  text:
+  - A full node is software that follows the chain and checks every block. A validator needs one, but anyone can
+    run a node without staking. [1][4]
+clip:
+  talk: cyfrin-updraft-rocket-pool-reth-integration-full-course
+  title: 'Cyfrin Updraft: Rocket Pool rETH Integration Full Course'
+  speakers:
+  - Tasuku Nakamura
+  event: Cyfrin Updraft Courses
+  date: '2025-04-21'
+  video: ZRMW4D4jv3k
+  at: 266
+  until: 285
+  quote: The purpose of ETH staking is to run validators, secure the network and earn ETH rewards.
+related:
+- proof-of-stake
+- slashing
+- attestation
+- solo-staking
+- slot
+links:
+- label: 'Topic guide: Staking & Validators'
+  page: /topics/protocol/staking
+- label: 'EIP-7251: larger validators'
+  page: /eips/eip-7251
+sources:
+- title: Proof-of-stake (PoS)
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/
+- title: Proof-of-stake rewards and penalties
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/
+- title: 'EIP-7251: Increase the MAX_EFFECTIVE_BALANCE'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-7251
+- title: Home stake your ETH
+  publisher: ethereum.org
+  url: https://ethereum.org/staking/solo/

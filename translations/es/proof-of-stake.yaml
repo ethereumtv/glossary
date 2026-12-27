@@ -1,0 +1,40 @@
+term: Prueba de participación
+of: '83365acfc799'
+native: null
+word:
+  en: The phrase ethereum.org uses, together with the English short form PoS.
+  own: Es la expresión de ethereum.org, junto con la sigla inglesa PoS.
+also:
+  - proof of stake
+  - PoS
+definition: >-
+  La prueba de participación es el sistema en el que los validadores bloquean ETH para dar seguridad a
+  Ethereum y pueden perderlo si hacen trampa.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Para operar tu propio validador, depositas al menos 32 ETH. Quien tiene menos puede unirse a un pool
+        de staking. Cada 12 segundos se elige al azar un validador para que proponga un bloque, y otros lo
+        votan. El trabajo honesto se recompensa con ETH. Ciertas trampas hacen que se destruya parte del
+        depósito. [1]
+  - heading: Por qué es seguro
+    text:
+      - >-
+        Un atacante tendría que controlar una cantidad enorme de ETH en staking. En condiciones normales,
+        revertir un bloque definitivo exige votos contradictorios de al menos un tercio de ese ETH, y las
+        reglas están hechas para destruirlo. [1]
+  - heading: Qué había antes
+    text:
+      - >-
+        Hasta el 15 de septiembre de 2022, Ethereum usaba la prueba de trabajo, en la que las computadoras
+        competían gastando electricidad. El cambio, llamado The Merge, redujo el consumo de energía de la red
+        en torno a un 99,95 %. [1][2]
+current: >-
+  Está previsto que, a partir del 7 de enero de 2027, se desactive por un tiempo la penalización automática
+  por votos contradictorios, llamada slashing, según EIP-8560. [3]
+more:
+  ethereum-30-minutes-buterin-2022: Cómo convertirse en validador y para qué sirven los pools de staking.
+links:
+  /topics/protocol/staking: 'Guía temática: Staking y validadores'
+  /upgrades/the-merge: 'Actualización: The Merge'

@@ -1,0 +1,42 @@
+term: Quadratic funding
+category: governance
+checked: '2026-12-27'
+also:
+- QF
+definition: Quadratic funding is a way to share out a matching fund that gives more weight to the number of donors
+  than to the size of their gifts.
+sections:
+- heading: How it works
+  text:
+  - People give to the projects they like. A separate fund, paid for by sponsors, then adds money on top. To work
+    out the shares, take the square root of every gift to a project, add the roots, and square the total. Then take
+    away the gifts themselves. The bigger what is left, the bigger the project's share of the fund. [1]
+- heading: An example
+  text:
+  - One project gets 100 dollars from one person. Another gets 1 dollar from each of 100 people. Both raised 100
+    dollars. The formula gives the first a score of 100 and the second a score of 10,000. After taking away the
+    100 dollars each one raised, that leaves 0 and 9,900. All of the matching money goes to the second.
+- heading: The weak point
+  text:
+  - It pays to pretend to be many people. A round needs a way to tell real donors from fake accounts, which is why
+    quadratic funding is often discussed together with Sybil attacks. Voting systems built on the same idea have
+    the same weakness. [2]
+clip:
+  talk: how-can-1-turn-into-27-quadratic-funding-explained-jakub
+  title: How Can $1 Turn Into $27? Quadratic Funding Explained
+  speakers:
+  - Jakub (Finematics)
+  event: Finematics Educational Videos
+  date: '2020-12-07'
+  video: hEHv-dE4xl8
+  at: 272
+related:
+- sybil-attack
+- smart-contract
+sources:
+- title: A Flexible Design for Funding Public Goods
+  publisher: Buterin, Hitzig and Weyl, arXiv
+  url: https://arxiv.org/abs/1809.06421
+- title: Decentralized identity
+  publisher: ethereum.org
+  url: https://ethereum.org/decentralized-identity/

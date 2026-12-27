@@ -1,0 +1,20 @@
+term: "Slippage"
+of: 'f376a9c795ea'
+native: null
+word:
+  en: "The word you will see in MetaMask in Brazilian Portuguese. ethereum.org translates it as “derrapagem”."
+  own: "É a palavra que aparece na MetaMask em português do Brasil. O ethereum.org traduz como “derrapagem”."
+also: ["derrapagem", "deslizamento de preço"]
+definition: "Slippage é a diferença entre o preço que você espera em uma negociação e o preço que obtém."
+sections:
+- heading: "Por que acontece"
+  text:
+  - "Passa algum tempo entre o momento em que você aperta o botão e o momento em que sua negociação é concluída. Nesse intervalo, outras negociações podem mover o preço. A sua também o move: quanto maior ela é em relação ao pool, pior fica o preço. Esse segundo efeito se chama impacto no preço, e algumas pessoas o contam à parte. [1][2]"
+- heading: "O ajuste na sua carteira"
+  text:
+  - "As exchanges permitem escolher o slippage máximo que você aceita, por exemplo, 0,5%. Se o preço ficar pior do que isso, a negociação falha e você mantém seus tokens, embora muitas vezes ainda pague a taxa da rede. [4]"
+- heading: "Como escolher um limite"
+  text:
+  - "Se for baixo demais, sua negociação pode falhar várias vezes. Se for alto demais, bots podem tirar a diferença de você com um ataque sanduíche. [3][4]"
+links:
+  /topics/defi/exchanges: "Guia do tema: Exchanges e AMMs"

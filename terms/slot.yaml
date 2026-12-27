@@ -1,0 +1,48 @@
+term: Slot
+category: consensus
+checked: '2026-12-27'
+definition: A slot is a 12-second window in which one validator may propose a block.
+sections:
+- heading: How it works
+  text:
+  - For every slot, Ethereum picks one validator at random to propose a block. A group of other validators votes
+    on what it sees. Thirty-two slots make an epoch. [1]
+- heading: Empty slots
+  text:
+  - A slot can stay empty if the chosen validator is offline or too late. The next slot then goes on as normal.
+    Slots and blocks are therefore counted separately, and their numbers differ. [1][2]
+- heading: What it means for you
+  text:
+  - A transaction waits for the next slot at least, so it takes a few seconds in the best case. It takes longer
+    if blocks are full or your fee is low. [2]
+clip:
+  talk: merged-tim-beiko-danny-ryan-bankless
+  title: MERGED with Tim Beiko & Danny Ryan
+  speakers:
+  - Tim Beiko
+  - Danny Ryan
+  - Ryan Sean Adams
+  - David Hoffman
+  event: Bankless
+  date: '2022-09-20'
+  video: 9jk-O2zaAEQ
+  at: 605
+  until: 615
+related:
+- epoch
+- validator
+- attestation
+- preconfirmation
+- finality
+links:
+- label: 'Topic: Consensus'
+  page: /topics/protocol/consensus
+- label: 'EIP-7732: a slot split in two'
+  page: /eips/eip-7732
+sources:
+- title: Proof-of-stake (PoS)
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/
+- title: Blocks
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/blocks/

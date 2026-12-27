@@ -1,0 +1,20 @@
+term: "Slot"
+of: 'ec1ff6bc2f56'
+native: null
+word:
+  en: "ethereum.org keeps “slot” in Portuguese too. Think of it as a time slot."
+  own: "O ethereum.org também mantém “slot” em português. Pense em uma janela de tempo reservada."
+definition: "Um slot é uma janela de 12 segundos em que um validador pode propor um bloco."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Para cada slot, o Ethereum sorteia um validador para propor um bloco. Um grupo de outros validadores vota no que vê. Trinta e dois slots formam uma época. [1]"
+- heading: "Slots vazios"
+  text:
+  - "Um slot pode ficar vazio se o validador escolhido estiver offline ou se atrasar demais. O slot seguinte segue normalmente. Por isso, slots e blocos são contados separadamente, e seus números são diferentes. [1][2]"
+- heading: "O que isso significa para você"
+  text:
+  - "Uma transação espera pelo menos o próximo slot, então leva alguns segundos no melhor dos casos. Demora mais se os blocos estiverem cheios ou se a sua taxa for baixa. [2]"
+links:
+  /topics/protocol/consensus: "Tema: Consenso"
+  /eips/eip-7732: "EIP-7732: um slot dividido em dois"

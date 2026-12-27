@@ -1,0 +1,26 @@
+term: Point de contrôle
+of: 'd9e12c34f669'
+native: null
+also:
+- checkpoint
+definition: Un point de contrôle est le bloc qui marque le début d’une époque, en général celui de son
+  premier créneau (slot). Les validateurs votent sur les points de contrôle pour rendre la chaîne définitive.
+sections:
+- heading: Comment ça marche
+  text:
+  - Le vote de chaque validateur désigne le bloc le plus récent qu’il voit, mais cette partie ne rend
+    rien définitif. Pour la finalité, les validateurs votent sur des points de contrôle, un par époque.
+    Si le premier créneau de l’époque est vide, c’est le dernier bloc avant lui qui sert de point de contrôle.
+    [1]
+- heading: Justifié, puis définitif
+  text:
+  - 'Quand des validateurs détenant les deux tiers de tous les ETH stakés votent pour un point de contrôle,
+    il devient justifié. Quand le point de contrôle suivant est justifié à sa suite, le premier est finalisé :
+    il devient définitif. Tous les blocs qui le précèdent le sont aussi. [2]'
+- heading: Un autre sens
+  text:
+  - Un nouveau nœud peut aussi démarrer à partir d’un point de contrôle finalisé récent, obtenu d’une
+    source à laquelle il fait confiance, au lieu de rejouer la chaîne depuis le début. C’est la synchronisation
+    par point de contrôle (checkpoint sync). [3]
+links:
+  /topics/protocol/consensus: 'Thème : Consensus'

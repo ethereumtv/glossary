@@ -1,0 +1,49 @@
+term: Rollup basado (based rollup)
+of: 'd9ca3ff80e32'
+native: null
+word:
+  en: >-
+    A literal translation of "based", as in based on Ethereum. We keep the English next to it because "basado"
+    alone does not say on what.
+  own: >-
+    Traducción literal de «based», en el sentido de «basado en Ethereum». Dejamos el inglés al lado porque
+    «basado», por sí solo, no dice en qué.
+also:
+  - based rollup
+  - rollup secuenciado por la L1
+definition: >-
+  Un rollup basado deja que el orden de sus transacciones lo decidan los validadores que proponen los bloques
+  de Ethereum, junto con sus constructores. No tiene un secuenciador propio.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        La mayoría de los rollups depende de un secuenciador, un operador que pone en orden las transacciones.
+        Un rollup basado deja esa tarea en manos de Ethereum. Quien propone el siguiente bloque de Ethereum
+        puede incluir en él el siguiente bloque del rollup, sin pedir permiso. [1]
+  - heading: Qué gana
+    text:
+      - >-
+        En el diseño básico, el orden de las transacciones sigue funcionando mientras funcione Ethereum, y
+        hereda su descentralización y buena parte de su resistencia a la censura. No hay un secuenciador único
+        que pueda desconectarse o dejarte fuera. Un rollup que añade operadores autorizados renuncia a una
+        parte de esto. Otras piezas del rollup, como sus pruebas, también pueden fallar. [1]
+  - heading: A qué renuncia
+    text:
+      - >-
+        El rollup renuncia a los ingresos por ordenar transacciones, porque ese valor va a parar a Ethereum.
+        [1]
+      - >-
+        Además, las confirmaciones siguen el ritmo de los bloques de Ethereum, uno cada 12 segundos, salvo que
+        el rollup añada preconfirmaciones, que son promesas hechas antes de que exista el bloque. Taiko, un
+        rollup basado, las incorporó en 2025 con una lista corta de operadores autorizados, así que volvió a
+        hacer falta algo de confianza. [2][3]
+quotes:
+  ethereums-goldilocks-zone-blob-discussion-more-daily-gwei: >-
+    Dicho de la forma más sencilla: un rollup basado es un rollup que usa la red de validadores de la L1 de
+    Ethereum para su secuenciación.
+more:
+  taiko-based-boosted-rollups-explainer-rollup: Cómo lo construyó un equipo y qué significa en la práctica «sin secuenciador».
+links:
+  /topics/layer-2/interop: 'Guía temática: Puentes e interoperabilidad'
+  /eips/eip-7917: 'EIP-7917: un calendario fijo de proponentes'

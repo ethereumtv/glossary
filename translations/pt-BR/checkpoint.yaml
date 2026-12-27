@@ -1,0 +1,20 @@
+term: "Ponto de verificação (checkpoint)"
+of: 'd9e12c34f669'
+native: null
+word:
+  en: "The term ethereum.org uses. We add the English in brackets because it often appears in technical texts."
+  own: "É o termo do ethereum.org. Damos o inglês entre parênteses porque ele aparece muito em textos técnicos."
+also: ["checkpoint", "bloco de fronteira da época"]
+definition: "Um ponto de verificação é o bloco que marca o início de uma época, normalmente o do primeiro slot. Os validadores votam em pontos de verificação para tornar a cadeia final."
+sections:
+- heading: "Como funciona"
+  text:
+  - "O voto de cada validador indica o bloco mais novo que ele vê, mas essa parte não torna nada final. Para chegar à finalidade, os validadores votam em pontos de verificação, um para cada época. Se o primeiro slot da época estiver vazio, o último bloco antes dele serve de ponto de verificação. [1]"
+- heading: "Justificado, depois final"
+  text:
+  - "Quando validadores que detêm dois terços de todo o ETH em staking votam em um ponto de verificação, ele se torna justificado. Quando o ponto de verificação seguinte é justificado em cima dele, o primeiro se torna finalizado. Todos os blocos anteriores a ele também são finais. [2]"
+- heading: "Outro sentido"
+  text:
+  - "Um nó novo também pode partir de um ponto de verificação finalizado recente, obtido de uma fonte em que confia, em vez de reprocessar a cadeia desde o começo. Isso se chama sincronização por ponto de verificação (checkpoint sync). [3]"
+links:
+  /topics/protocol/consensus: "Tema: Consenso"

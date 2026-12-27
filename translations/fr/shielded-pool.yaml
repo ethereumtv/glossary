@@ -1,0 +1,38 @@
+term: Pool masqué
+of: '3f0e9dafb5d4'
+native: null
+word:
+  en: The word in ethereum.org's French glossary.
+  own: C’est le mot du glossaire français d’ethereum.org.
+also:
+- shielded pool
+- pool de confidentialité
+- mixeur
+definition: Un pool masqué est une réserve commune de fonds qui cache de quel dépôt provient un retrait.
+sections:
+- heading: Comment ça marche
+  text:
+  - Beaucoup de gens déposent de l’argent dans le même contrat. Pour retirer le vôtre, vous fournissez
+    une preuve à divulgation nulle de connaissance (ZK). Elle montre que l’un des dépôts vous appartient,
+    sans dire lequel. Un code à usage unique, appelé nullificateur (nullifier), empêche quiconque de retirer
+    deux fois le même dépôt. [1][2]
+- heading: Ce qui protège votre vie privée
+  text:
+  - Le nombre. Si le pool contient dix dépôts semblables et que rien d’autre ne vous trahit, un observateur
+    a une chance sur dix de tomber juste. Avec dix mille, deviner au hasard n’a presque plus aucun intérêt.
+    [1]
+- heading: Ce qui peut vous trahir
+  text:
+  - Retirer un montant inhabituel, retirer juste après avoir déposé, ou renvoyer l’argent vers un portefeuille
+    qui porte votre historique peut révéler le lien.
+- heading: Écarter l’argent volé
+  text:
+  - Certains modèles vous demandent aussi de prouver que votre argent provient d’un ensemble de dépôts
+    approuvé. On les appelle souvent pools de confidentialité (privacy pools). [2]
+current: En décembre 2026, la Fondation Ethereum a déclaré que BN254, une courbe sur laquelle reposent
+  les preuves de beaucoup de ces pools, devait être considérée comme non sûre. Elle a conseillé à ceux
+  qui ont de l’argent dans Tornado Cash de le retirer calmement. Si vous utilisez un autre pool, vérifiez
+  ce qu’en dit son équipe. [3]
+links:
+  /topics/privacy/private-transactions: 'Guide : Transactions privées'
+  /topics/privacy/zk-proofs: 'Guide : Preuves ZK'

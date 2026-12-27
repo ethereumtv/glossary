@@ -1,0 +1,33 @@
+term: Preuve de fraude
+of: '9d86496e35a1'
+native: null
+also:
+- fraud proof
+- fault proof
+definition: Une preuve de fraude est un élément qui démontre qu’un résultat publié par un rollup optimiste
+  est faux.
+sections:
+- heading: Comment ça marche
+  text:
+  - Un rollup optimiste publie ses résultats sur Ethereum sans les prouver. Pendant un délai fixé, d’autres
+    peuvent exécuter les mêmes transactions et vérifier ces résultats. S’ils diffèrent, ils peuvent lancer
+    une contestation. Dans beaucoup de modèles, tout le monde peut le faire, mais certains rollups réservent
+    ce droit à des participants agréés. [1]
+  - Dans un modèle courant, les deux parties resserrent le désaccord jusqu’à une seule étape du calcul.
+    Ethereum n’exécute que cette étape et voit qui a raison. Un résultat faux est rejeté, et la partie
+    qui avait tort peut perdre un dépôt. [1]
+- heading: Ce qu’elle exige
+  text:
+  - Les preuves de fraude ne fonctionnent que si les données des transactions sont publiques, sans quoi
+    personne ne pourrait vérifier les résultats. Il faut aussi qu’au moins un vérificateur honnête soit
+    à l’affût. [1]
+- heading: Par rapport à une preuve de validité
+  text:
+  - Une preuve de fraude montre, après coup, que quelque chose est faux. Une preuve de validité montre
+    qu’un résultat est juste avant qu’il soit accepté. Les ZK-rollups utilisent la seconde. [1][2]
+more:
+  data-availability-problem-vitalik-buterin-silicon-valley: Ce que contient une preuve de fraude, et pourquoi
+    elle dépend de la publication des données.
+links:
+  /topics/layer-2/zk-rollups: 'Guide : ZK-rollups'
+  /topics/layer-2/data-availability: 'Guide : Disponibilité des données'

@@ -1,0 +1,36 @@
+term: Recuperación social
+of: '66f2627a3f5a'
+native: null
+also:
+  - social recovery
+definition: >-
+  La recuperación social es una forma de volver a entrar en una billetera con la ayuda de personas o
+  dispositivos que elegiste de antemano.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Usas la billetera con una sola clave, como siempre. Además, nombras guardianes, como amistades, un
+        segundo teléfono o una empresa. Si pierdes la clave, un número suficiente de ellos puede fijar una
+        nueva en conjunto, por ejemplo, tres de cinco. [1]
+  - heading: Qué pueden hacer los guardianes
+    text:
+      - >-
+        Si la regla exige más de un guardián, ninguno puede actuar solo. Pero si se ponen de acuerdo los
+        suficientes, pueden sustituir tu clave por la suya y quedarse con la billetera. Por eso es importante
+        elegirlos bien. [1]
+  - heading: Qué necesitas
+    text:
+      - >-
+        En Ethereum, la recuperación social suele funcionar con un smart contract, que hace cumplir la regla.
+        Una cuenta común puede añadir ese código, pero su clave antigua conserva el control total. [2][3]
+  - heading: Cómo elegir guardianes
+    text:
+      - >-
+        Elige personas de distintos ámbitos de tu vida que no se conozcan entre sí, para que no les resulte
+        fácil conspirar. Puedes cambiar de guardianes más adelante, normalmente tras un plazo de espera. [1]
+more:
+  social-recovery-ibragimov: Una charla más reciente sobre la recuperación en cuentas inteligentes, con una propuesta de estándar.
+links:
+  /topics/protocol/account-abstraction: 'Guía temática: Abstracción de cuentas'
+  /topics/wallets: 'Tema: Billeteras'

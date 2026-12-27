@@ -1,0 +1,28 @@
+term: Pool de liquidité
+of: '146160f88353'
+native: null
+also:
+- liquidity pool
+- réserve de liquidité
+definition: Un pool de liquidité est une réserve de jetons détenue par un smart contract, avec laquelle
+  on peut faire des échanges.
+sections:
+- heading: Comment ça marche
+  text:
+  - Une plateforme d’échange traditionnelle met en relation un acheteur et un vendeur. Avec un pool, vous
+    échangez avec le contrat. Un pool simple contient deux jetons, et une formule fixe le prix selon la
+    quantité de chacun. Quand vous achetez un jeton, il en reste moins, donc son prix monte. [1]
+- heading: Qui le remplit
+  text:
+  - N’importe qui peut ajouter des jetons et devenir fournisseur de liquidité. Ceux qui échangent paient
+    des frais à chaque opération. Les fournisseurs se les partagent, même si, dans certains pools, le
+    protocole en garde une partie. [1]
+- heading: Les risques
+  text:
+  - Quand les deux prix s’éloignent l’un de l’autre, un fournisseur peut se retrouver avec moins que s’il
+    avait gardé ses jetons. C’est la perte impermanente. [2] Un bug dans le contrat, ou un jeton qui se
+    révèle sans valeur, peut aussi vous coûter tout ce que vous avez déposé.
+more:
+  what-are-liquidity-pools: L’idée en une minute, et pourquoi tout le monde peut participer.
+links:
+  /topics/defi/exchanges: 'Guide : Exchanges et AMM'

@@ -1,0 +1,59 @@
+term: Merkle tree
+category: cryptography
+checked: '2026-12-27'
+also:
+- hash tree
+definition: A Merkle tree sums up a large set of data in one short value, called the root, so that any item can
+  be proven to belong to the set.
+sections:
+- heading: How it works
+  text:
+  - Each item is turned into a short fingerprint, called a hash. Hashes are joined in pairs and hashed again, level
+    after level, until one is left. That is the root. If any item changes, the root changes too. [1]
+- heading: Proving one item
+  text:
+  - To prove that an item is in the set, you need only the item and one hash per level. For a million items, that
+    is about 20 hashes. Anyone who knows the root can check it. [1]
+- heading: Where Ethereum uses it
+  text:
+  - Every block commits to all accounts and balances through the root of a related structure, the Merkle Patricia
+    trie. [2] Apps use Merkle trees too. For example, a contract can keep just the root of a long list of addresses,
+    while the list itself is kept elsewhere. [1]
+clip:
+  talk: ethereum-30-minutes-buterin-2022
+  title: Ethereum in 30 minutes
+  speakers:
+  - Vitalik Buterin
+  event: Devcon 6
+  date: '2022-10-11'
+  video: UihMqcj-cqc
+  at: 1635
+  until: 1668
+  quote: A Merkle tree is like this data structure that lets you create one small object that commits to a large
+    number of objects.
+more:
+- kind: deeper
+  why: How to build one and check it inside a smart contract.
+  talk: securely-building-verifying-merkle-trees-solidity-garcia
+  title: Securely building and verifying Merkle Trees with Solidity and Javascript
+  speakers:
+  - Ernesto García
+  event: ETHDenver 2023
+  date: '2023-02-24'
+  video: 07dbN_4rbKk
+  at: 121
+related:
+- verkle-tree
+- light-client
+- shielded-pool
+- stark
+links:
+- label: 'Topic guide: ZK proofs'
+  page: /topics/privacy/zk-proofs
+sources:
+- title: Merkle proofs for offline data integrity
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/tutorials/merkle-proofs-for-offline-data-integrity/
+- title: Merkle Patricia trie
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/data-structures-and-encoding/patricia-merkle-trie/

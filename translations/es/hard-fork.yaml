@@ -1,0 +1,45 @@
+term: Bifurcación dura (hard fork)
+of: 'b27602f66869'
+native: null
+word:
+  en: ethereum.org says "bifurcación dura". We add the English for readers who first met it that way.
+  own: >-
+    ethereum.org dice «bifurcación dura». Añadimos el inglés para quien lo haya conocido así.
+also:
+  - hard fork
+  - actualización de la red
+definition: >-
+  Una bifurcación dura es un cambio en las reglas de Ethereum que todos los nodos deben adoptar para seguir en
+  la misma cadena.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Los desarrolladores acuerdan los cambios y la fecha. Todos los que operan un nodo instalan software
+        nuevo antes de ese momento. Los nodos que no se actualizan rechazan los bloques nuevos y se quedan
+        atrás, con las reglas antiguas. [1][2]
+  - heading: Actualizaciones planificadas
+    text:
+      - >-
+        La mayoría de las bifurcaciones duras están planificadas y no dividen la cadena. Son las
+        actualizaciones periódicas de Ethereum, como Dencun, Pectra y Fusaka. Si solo usas Ethereum, no tienes
+        que hacer nada ni hay monedas que reclamar. [1][3]
+  - heading: Cuando no hay acuerdo
+    text:
+      - >-
+        Si un grupo conserva las reglas antiguas a propósito, quedan dos cadenas. Ocurrió en 2016, después de
+        que una votación entre quienes tenían ETH apoyara devolver el ETH sustraído en el hackeo de The DAO.
+        La cadena que se negó pasó a ser Ethereum Classic. [1]
+  - heading: Dura o suave
+    text:
+      - >-
+        En una bifurcación suave (soft fork), las reglas nuevas son más estrictas que las antiguas, así que
+        los nodos sin actualizar siguen aceptando los bloques nuevos. [2]
+quotes:
+  cyfrin-updraft-blockchain-basics-full-course: Una bifurcación dura es un cambio en el protocolo que no es compatible con las versiones anteriores.
+more:
+  vitalik-buterin-ethereum-2-0-lex-fridman: Vitalik Buterin explica por qué las bifurcaciones duras pueden ser más justas que las suaves.
+links:
+  /eips: Todas las EIP y actualizaciones
+  /upgrades/fusaka: 'Actualización: Fusaka'
+  /upgrades/pectra: 'Actualización: Pectra'

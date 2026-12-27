@@ -1,0 +1,69 @@
+term: Censorship resistance
+category: security
+checked: '2026-12-27'
+definition: Censorship resistance means that it is very hard to keep a valid transaction that pays the going fee
+  off the chain for long, whoever sent it.
+sections:
+- heading: How Ethereum gets it
+  text:
+  - A new validator is chosen every 12 seconds to propose a block. If one leaves your transaction out, the next
+    can include it. Keeping it out for good would take control of more than half of all staked ETH. Such a group
+    could refuse to build on any block that includes it. [1][2]
+- heading: Where it is weak
+  text:
+  - Most validators buy their blocks from a small number of specialized builders. If those builders all skip a transaction,
+    it can wait much longer than it should. [3]
+- heading: What is proposed
+  text:
+  - Inclusion lists, described in EIP-7805, would let several validators per slot list transactions they have seen.
+    If a block's transactions ignored the lists without a good reason, the network would not build on them. [3]
+current:
+  text: In December 2026, developers left inclusion lists out of the planned Hegotá upgrade. No upgrade has them
+    scheduled. [4]
+  review_by: '2027-01-26'
+clip:
+  talk: 134-ethereum-uncensored-justin-drake-bankless
+  title: 134 - Ethereum Uncensored with Justin Drake
+  speakers:
+  - Justin Drake
+  event: Bankless
+  date: '2022-08-29'
+  video: azjpYTB7PVE
+  at: 545
+  until: 586
+  quote: Censorship resistance is this idea that transactions that are valid and paying transaction fees should
+    get included on chain.
+more:
+- kind: deeper
+  why: Why censorship is hard to prove, from the person who started Ethereum.
+  talk: introduction-cryptoeconomics-vitalik-buterin
+  title: Introduction to Cryptoeconomics - Vitalik Buterin
+  speakers:
+  - Vitalik Buterin
+  event: Devcon and EF Talks
+  date: '2017-02-23'
+  video: pKqdjaH1dRo
+  at: 3193
+related:
+- block-builder
+- mempool
+- proposer-builder-separation
+- validator
+links:
+- label: 'EIP-7805: inclusion lists'
+  page: /eips/eip-7805
+- label: 'Topic guide: MEV'
+  page: /topics/protocol/mev
+sources:
+- title: Block proposal
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/block-proposal/
+- title: Proof-of-stake attack and defense
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/attack-and-defense/
+- title: 'EIP-7805: Fork-choice enforced Inclusion Lists (FOCIL)'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-7805
+- title: Hegotá
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/hegota/

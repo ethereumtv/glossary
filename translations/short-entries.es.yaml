@@ -1,0 +1,64 @@
+- en: Account abstraction
+  of: 'c8665bc4f3c2'
+  term: Abstracción de cuentas
+  definition: Permite que las cuentas sigan reglas programables, por ejemplo, para las firmas, la recuperación y quién paga el gas.
+- en: Blob
+  of: '14003cab1c06'
+  term: Blob
+  definition: Un paquete de datos grande y temporal que los rollups adjuntan a los bloques de Ethereum a bajo costo.
+- en: Bundler
+  of: 'd934fc779f21'
+  term: Empaquetador (bundler)
+  definition: El operador que reúne solicitudes de billeteras basadas en smart contracts y las envía a Ethereum en una sola transacción.
+- en: Collateral
+  of: '2b72c38ba09d'
+  term: Colateral
+  definition: Algo de valor que un prestatario deja bloqueado como garantía. Puede perderlo si no devuelve el préstamo o si su valor baja demasiado.
+- en: Data availability
+  of: 'e431315ba4c7'
+  term: Disponibilidad de datos
+  definition: La garantía de que los datos de un bloque se publicaron de verdad, para que cualquiera pueda comprobarlo.
+- en: Frame transaction
+  of: 'e629b92a00f6'
+  term: Transacción por marcos
+  definition: Un tipo de transacción propuesto, formado por varios pasos, para que una billetera pueda elegir sus propias reglas de firma y de gas.
+- en: Inclusion list
+  of: 'b69049b4d881'
+  term: Lista de inclusión
+  definition: Una propuesta de lista de transacciones en espera que el siguiente bloque tendría que incluir si son válidas y caben. Ethereum no la ha adoptado.
+- en: MEV
+  of: '3568340ddd27'
+  term: MEV
+  definition: La ganancia adicional que puede obtener quien decide qué transacciones entran en un bloque y en qué orden.
+- en: Nullifier
+  of: 'f5b643a9d201'
+  term: Anulador (nullifier)
+  definition: Un código de un solo uso que marca como gastado un depósito privado, sin mostrar qué depósito era.
+- en: Searcher
+  of: 'eba48c16cb6c'
+  term: Buscador (searcher)
+  definition: Alguien que opera bots que buscan operaciones rentables y paga para que se incluyan en un bloque.
+- en: Sparse blobpool
+  of: '9cf1940ae69b'
+  term: Blobpool dispersa
+  definition: Una nueva forma de que los nodos compartan la sala de espera de los blobs, incluida en la lista de la actualización Glamsterdam. Con la mayoría de los blobs, cada nodo descarga solo una parte de los datos.
+- en: Stablecoin
+  of: 'b5b4807b80bb'
+  term: Stablecoin
+  definition: Un token diseñado para mantener un valor estable, normalmente de un dólar estadounidense.
+- en: Token
+  of: '99c900548660'
+  term: Token
+  definition: Una unidad registrada por un smart contract, que puede representar dinero, un voto, una obra de arte o cualquier otra cosa.
+- en: Validity proof
+  of: 'e1c3b5cdc90a'
+  term: Prueba de validez
+  definition: Una prueba de que un lote de transacciones se procesó correctamente, que se comprueba antes de aceptar el resultado.
+- en: Zero-knowledge proof
+  of: '2da8066e82e1'
+  term: Prueba de conocimiento cero
+  definition: Una forma de demostrar que algo es cierto sin revelar por qué.
+- en: ZK rollup
+  of: 'fa55fec99a66'
+  term: Rollup ZK
+  definition: Un rollup que demuestra con una prueba de validez que cada lote de resultados es correcto.

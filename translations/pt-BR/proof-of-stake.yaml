@@ -1,0 +1,21 @@
+term: "Prova de participação"
+of: '83365acfc799'
+native: null
+also: ["proof of stake", "PoS"]
+definition: "A prova de participação é o sistema em que os validadores bloqueiam ETH para proteger o Ethereum e podem perdê-lo se trapacearem."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Para operar seu próprio validador, você deposita pelo menos 32 ETH. Quem tem menos pode entrar em um pool de staking. A cada 12 segundos, um validador é sorteado para propor um bloco, e outros votam nele. O trabalho honesto rende ETH. Certos tipos de trapaça destroem parte do depósito. [1]"
+- heading: "Por que é seguro"
+  text:
+  - "Um atacante precisaria controlar uma quantidade enorme de ETH em staking. Em condições normais, reverter um bloco final exige votos em conflito de pelo menos um terço dele, e as regras foram feitas para destruir esse ETH. [1]"
+- heading: "Como era antes"
+  text:
+  - "Até 15 de setembro de 2022, o Ethereum usava a prova de trabalho, em que computadores competiam gastando eletricidade. A mudança, chamada The Merge, reduziu o consumo de energia da rede em cerca de 99,95%. [1][2]"
+current: "A partir de 7 de janeiro de 2027, está previsto que a penalidade automática por votos em conflito, chamada slashing, seja desligada por um tempo, conforme a EIP-8560. [3]"
+more:
+  ethereum-30-minutes-buterin-2022: "Como se tornar validador e para que servem os pools de staking."
+links:
+  /topics/protocol/staking: "Guia do tema: Staking e validadores"
+  /upgrades/the-merge: "Atualização: The Merge"

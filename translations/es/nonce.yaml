@@ -1,0 +1,35 @@
+term: Nonce
+of: 'b430fb1c0a02'
+native: null
+word:
+  en: ethereum.org also keeps "nonce" in Spanish.
+  own: ethereum.org también mantiene «nonce» en español.
+also:
+  - contador de transacciones
+definition: >-
+  Un nonce es un contador que tiene cada cuenta. Pone en orden sus transacciones e impide que una misma se use
+  dos veces.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        La primera transacción de tu cuenta tiene el nonce 0, la siguiente el 1, y así sucesivamente. La red
+        solo las acepta en ese orden, y con cada número solo puede ejecutarse una transacción. Por eso se
+        rechaza la copia de una transacción antigua. [1][2]
+  - heading: Cuándo lo notas
+    text:
+      - >-
+        Si una transacción se atasca porque su comisión es demasiado baja, todas las posteriores de la misma
+        cuenta esperan detrás. Para reemplazarla, envía una nueva con el mismo nonce y una comisión claramente
+        más alta. Muchos nodos piden al menos un 10 % más. Eso es lo que hacen los botones «acelerar» y
+        «cancelar» de una billetera.
+  - heading: Otro significado
+    text:
+      - >-
+        En criptografía, un nonce es cualquier número que se usa una sola vez. La minería también usaba uno:
+        los mineros probaban miles de millones hasta encontrar un bloque válido. Ethereum dejó la minería en
+        2022. [3]
+more:
+  peep-eip-12-eip-2938-ansgar-dietrichs-sam-wilson: Por qué el nonce hace única cada transacción.
+links:
+  /topics/protocol/account-abstraction: 'Guía temática: Abstracción de cuentas'

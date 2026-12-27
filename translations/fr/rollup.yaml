@@ -1,0 +1,38 @@
+term: Rollup
+of: 'e613dd834fbc'
+native: null
+word:
+  en: The English word is kept, as on ethereum.org in French.
+  own: Le mot anglais est resté, comme sur ethereum.org en français.
+also:
+- rollup de couche 2
+definition: Un rollup est une chaîne distincte qui exécute des transactions en dehors d’Ethereum et y
+  publie leurs données, pour hériter de sa sécurité.
+sections:
+- heading: Comment ça marche
+  text:
+  - 'Un rollup rassemble de nombreuses transactions, les exécute et les publie ensemble sur Ethereum,
+    sous forme compressée. Toutes les transactions du lot se partagent le coût : chacune revient donc
+    beaucoup moins cher. [1]'
+- heading: Pourquoi les données comptent
+  text:
+  - 'Comme les données sont publiées sur Ethereum, n’importe qui peut les copier et reconstituer les registres
+    du rollup, même si son opérateur disparaît ensuite. Sur un rollup conçu pour la confidentialité, une
+    partie de ces registres reste cachée aux autres. Ethereum lui-même ne garde la plupart de ces données
+    que pendant environ 18 jours : quelqu’un doit donc les sauvegarder. [2][3] Une chaîne qui garde ses
+    données ailleurs n’est pas un rollup en ce sens.'
+- heading: Deux sortes
+  text:
+  - Un rollup optimiste présume que ses résultats sont justes et laisse du temps pour les contester. Un
+    ZK-rollup envoie une preuve avec chaque résultat. [1]
+- heading: Ce qu’il faut vérifier
+  text:
+  - Beaucoup de rollups ont encore un opérateur qui peut les arrêter, ou un petit groupe qui peut modifier
+    leur code. Ce qu’un rollup hérite d’Ethereum dépend de ces détails.
+more:
+  zk-whiteboard-sessions-module-nine-introduction-zkrollups: Ce que veut dire hériter de la sécurité,
+    au tableau blanc.
+links:
+  /topics/layer-2/zk-rollups: 'Guide : ZK-rollups'
+  /topics/layer-2/data-availability: 'Guide : Disponibilité des données'
+  /eips/eip-4844: 'EIP-4844 : les blobs'

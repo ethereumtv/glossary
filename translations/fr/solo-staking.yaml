@@ -1,0 +1,37 @@
+term: Staking en solo
+of: '2399f8538642'
+native: null
+word:
+  en: Also called "staking à domicile" (home staking), a phrase ethereum.org often uses.
+  own: On dit aussi « staking à domicile », une expression fréquente sur ethereum.org.
+also:
+- staking à domicile
+- solo staking
+definition: Le staking en solo consiste à faire tourner votre propre validateur Ethereum sur votre propre
+  machine, avec vos propres ETH.
+sections:
+- heading: Ce qu’il vous faut
+  text:
+  - Au moins 32 ETH, un ordinateur qui reste allumé, une connexion internet stable, et un peu de temps
+    pour installer les logiciels et les tenir à jour. [1]
+- heading: Pourquoi le faire
+  text:
+  - Vous gardez vos clés et la totalité des récompenses, et aucune société de staking ne s’interpose entre
+    vous et Ethereum. Cela aide aussi Ethereum, car de nombreux petits validateurs indépendants sont plus
+    difficiles à contraindre ou à arrêter que quelques gros. [1]
+- heading: Ce qui peut mal tourner
+  text:
+  - Si votre machine est hors ligne alors que le réseau fonctionne normalement, vous payez de petites
+    pénalités, un peu moins que ce que vous auriez gagné. Si un très grand nombre de validateurs sont
+    hors ligne en même temps, les pertes deviennent bien plus lourdes. Vous ne subissez un slashing que
+    si vous signez des messages contradictoires, par exemple en utilisant les mêmes clés sur deux machines.
+    [1][2]
+- heading: Avec moins de 32 ETH
+  text:
+  - Les pools de staking acceptent des montants plus petits, mais vous dépendez alors de leurs opérateurs
+    et de leur code. [3]
+more:
+  intro-eth2-staking-beginners-superphiz: Le staking en solo comparé aux pools, dans une conférence enregistrée
+    avant le lancement du staking.
+links:
+  /topics/protocol/staking: 'Guide : Staking et validateurs'

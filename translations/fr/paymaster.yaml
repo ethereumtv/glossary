@@ -1,0 +1,34 @@
+term: Payeur de gas (paymaster)
+of: 'a57c2a5ab6ae'
+native: null
+word:
+  en: Our own wording. ETHGlossary, from the Ethereum Foundation, keeps "paymaster", which does not tell a
+    newcomer what it does.
+  own: C’est notre propre formulation. ETHGlossary, de la Fondation Ethereum, garde « paymaster », qui ne dit
+    pas à un débutant à quoi cela sert.
+also:
+- paymaster
+definition: Un payeur de gas (paymaster) est un smart contract qui paie le gas de la transaction de quelqu’un
+  d’autre.
+sections:
+- heading: Pourquoi il existe
+  text:
+  - Chaque transaction sur Ethereum coûte du gas, et le gas se paie en ETH. Une personne qui n’a que des
+    dollars en stablecoin, ou encore rien du tout, devrait d’abord acheter des ETH. Un payeur de gas supprime
+    cette étape. [1][2]
+- heading: Comment ça marche
+  text:
+  - Les payeurs de gas font partie de l’ERC-4337, un standard pour les portefeuilles sous forme de smart
+    contract. Le payeur de gas garde un dépôt d’ETH. Quand la demande d’un utilisateur arrive, il vérifie
+    ses propres règles et, si elles sont respectées, paie le gas avec ce dépôt. [1]
+- heading: Qui paie au bout du compte
+  text:
+  - Une application peut prendre ces frais en charge pour ses utilisateurs, comme un coût d’exploitation.
+    Ou bien le payeur de gas prélève un jeton auprès de l’utilisateur, par exemple un stablecoin, pour
+    couvrir le gas. [1][2]
+more:
+  how-coinbase-might-bring-1-billion-people-onchain-unchained: Ce qu’un payeur de gas change pour quelqu’un
+    qui utilise une application pour la première fois.
+links:
+  /eips/eip-4337: 'ERC-4337 : les comptes intelligents'
+  /topics/protocol/account-abstraction: 'Guide : Abstraction de compte'

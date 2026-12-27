@@ -1,0 +1,33 @@
+term: Constructeur de blocs
+of: '2c0dcfd4c891'
+native: null
+also:
+- constructeur
+- block builder
+definition: Un constructeur de blocs est un spécialiste qui assemble des transactions en un bloc, puis
+  fait une offre pour que le validateur dont c’est le tour propose ce bloc.
+sections:
+- heading: Pourquoi les constructeurs existent
+  text:
+  - 'L’ordre des transactions dans un bloc peut valoir de l’argent : c’est ce qu’on appelle la MEV. Trouver
+    l’ordre le plus rentable demande des logiciels rapides et de bonnes connexions. Le constructeur s’en
+    charge, et le validateur n’a pas à le faire. [1][2]'
+- heading: Comment ça marche
+  text:
+  - Les constructeurs recueillent des transactions dans la mempool publique et par des canaux privés,
+    puis assemblent le bloc le plus rentable possible. Chacun offre ensuite au proposeur un paiement en
+    échange de l’utilisation de son bloc. Le proposeur en choisit un, en général celui de l’offre la plus
+    élevée. [1][2]
+- heading: Le risque
+  text:
+  - Il arrive que quelques gros constructeurs produisent la plupart des blocs, ce qui leur donne une influence
+    sur ce qui y entre. Les listes d’inclusion sont l’une des réponses proposées. Des validateurs désigneraient
+    des transactions en attente, et le bloc devrait inclure celles qui sont valides et qui y tiennent.
+    Ethereum n’a pas ce mécanisme aujourd’hui. [3]
+more:
+  one-block-one-batch-examining-potential-frequent-george: Comment les constructeurs surenchérissent les
+    uns sur les autres pour un même bloc.
+links:
+  /topics/protocol/mev: 'Guide : MEV'
+  /eips/eip-7732: 'EIP-7732 : les constructeurs dans le protocole'
+  /eips/eip-7805: 'EIP-7805 : les listes d’inclusion'

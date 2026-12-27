@@ -1,0 +1,36 @@
+term: Adresse furtive
+of: 'fe4edd619333'
+native: null
+word:
+  en: The word in ethereum.org's French glossary.
+  own: C’est le mot du glossaire français d’ethereum.org.
+also:
+- stealth address
+definition: Une adresse furtive est une adresse à usage unique qui permet à quelqu’un de vous payer sans
+  montrer publiquement que l’argent est à vous.
+sections:
+- heading: Comment ça marche
+  text:
+  - Vous publiez une adresse spéciale. Pour chaque paiement, le portefeuille de l’expéditeur s’en sert
+    pour calculer une nouvelle adresse que personne n’a encore jamais vue. Vous seul pouvez calculer la
+    clé qui l’ouvre. L’expéditeur sait qu’elle est à vous. Pour tous les autres, cela ressemble à un paiement
+    à un inconnu. [1]
+- heading: Ce qui reste visible
+  text:
+  - L’adresse de l’expéditeur et le montant restent publics. Seul le lien avec vous est caché, et il ne
+    l’est pas pour l’expéditeur. [1]
+- heading: Le point faible
+  text:
+  - Le lien avec vous ne reste caché que tant que vous ne déplacez pas l’argent imprudemment. Si vous
+    transférez plusieurs paiements furtifs vers un même portefeuille connu, ou si vous payez le gas depuis
+    celui-ci, vous révélez qu’ils étaient tous à vous. [1][2]
+- heading: Existe-t-il un standard ?
+  text:
+  - Oui. L’ERC-5564 décrit comment créer les adresses et annoncer les paiements, pour que des portefeuilles
+    différents puissent fonctionner ensemble. [1]
+quotes:
+  private-information-retrieval-blockchains-beck: C’est cette adresse aléatoire qui apparaît sur la chaîne
+    pour tous ceux qui regardent.
+links:
+  /eips/eip-5564: 'ERC-5564 : les adresses furtives'
+  /topics/privacy/private-transactions: 'Guide : Transactions privées'

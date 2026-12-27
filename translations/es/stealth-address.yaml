@@ -1,0 +1,41 @@
+term: Dirección sigilosa
+of: 'fe4edd619333'
+native: null
+word:
+  en: The phrase ethereum.org uses. "Sigilosa" says that the address avoids notice, not that it cannot be seen.
+  own: >-
+    Es la expresión de ethereum.org. «Sigilosa» indica que la dirección pasa inadvertida, no que sea
+    invisible.
+also:
+  - stealth address
+definition: >-
+  Una dirección sigilosa es una dirección de un solo uso que permite que alguien te pague sin mostrar en
+  público que el dinero es tuyo.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Publicas una dirección especial. En cada pago, la billetera de quien envía la usa para calcular una
+        dirección nueva que nadie ha visto antes. Solo tú puedes calcular la clave que la abre. Quien envía
+        sabe que es tuya. Para todos los demás, parece un pago a alguien desconocido. [1]
+  - heading: Qué queda a la vista
+    text:
+      - >-
+        La dirección de quien envía y el importe siguen siendo públicos. Solo se oculta el vínculo contigo, y
+        no para quien envía. [1]
+  - heading: El punto débil
+    text:
+      - >-
+        El vínculo contigo sigue oculto solo hasta que mueves el dinero sin cuidado. Si envías varios pagos
+        sigilosos a la misma billetera conocida, o pagas el gas desde ella, revelas que todos eran tuyos.
+        [1][2]
+  - heading: ¿Hay un estándar?
+    text:
+      - >-
+        Sí. ERC-5564 describe cómo crear las direcciones y anunciar los pagos, para que distintas billeteras
+        puedan entenderse entre sí. [1]
+quotes:
+  private-information-retrieval-blockchains-beck: Esta dirección aleatoria es lo que aparece en la cadena para cualquiera que esté mirando.
+links:
+  /eips/eip-5564: 'ERC-5564: direcciones sigilosas'
+  /topics/privacy/private-transactions: 'Guía temática: Transacciones privadas'

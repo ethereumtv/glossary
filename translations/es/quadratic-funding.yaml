@@ -1,0 +1,39 @@
+term: Financiación cuadrática
+of: '923e5a5b81ec'
+native: null
+word:
+  en: >-
+    ETHGlossary has "financiamiento cuadrático". We use "financiación", the word this site already uses in its
+    topic names.
+  own: >-
+    ETHGlossary propone «financiamiento cuadrático». Usamos «financiación», la palabra que ya aparece en los
+    temas de este sitio.
+also:
+  - quadratic funding
+  - financiamiento cuadrático
+  - QF
+definition: >-
+  La financiación cuadrática es una forma de repartir un fondo de aportaciones complementarias que da más peso
+  al número de donantes que al tamaño de sus donaciones.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        La gente dona a los proyectos que le gustan. Un fondo aparte, pagado por patrocinadores, añade después
+        más dinero. Para calcular el reparto, se saca la raíz cuadrada de cada donación a un proyecto, se
+        suman las raíces y se eleva el total al cuadrado. Luego se restan las propias donaciones. Cuanto mayor
+        es lo que queda, mayor es la parte del fondo que recibe el proyecto. [1]
+  - heading: Un ejemplo
+    text:
+      - >-
+        Un proyecto recibe 100 dólares de una sola persona. Otro recibe 1 dólar de cada una de 100 personas.
+        Ambos han reunido 100 dólares. La fórmula da al primero una puntuación de 100 y al segundo una de
+        10.000. Al restar los 100 dólares que reunió cada uno, quedan 0 y 9.900. Todo el dinero del fondo va
+        al segundo.
+  - heading: El punto débil
+    text:
+      - >-
+        Resulta rentable hacerse pasar por muchas personas. Una ronda necesita alguna forma de distinguir a
+        los donantes reales de las cuentas falsas, y por eso la financiación cuadrática se suele tratar junto
+        con los ataques Sybil. Los sistemas de votación basados en la misma idea tienen la misma debilidad.
+        [2]

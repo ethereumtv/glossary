@@ -1,0 +1,32 @@
+term: Résistance à la censure
+of: 'f2c4e0e260c8'
+native: null
+definition: La résistance à la censure signifie qu’il est très difficile de tenir longtemps à l’écart
+  de la chaîne une transaction valide qui paie les frais du moment, quel qu’en soit l’expéditeur.
+sections:
+- heading: Comment Ethereum l’obtient
+  text:
+  - Toutes les 12 secondes, un nouveau validateur est choisi pour proposer un bloc. S’il laisse votre
+    transaction de côté, le suivant peut l’inclure. Pour l’écarter définitivement, il faudrait contrôler
+    plus de la moitié de tous les ETH stakés. Un tel groupe pourrait refuser de construire à la suite
+    de tout bloc qui la contient. [1][2]
+- heading: Son point faible
+  text:
+  - La plupart des validateurs achètent leurs blocs à un petit nombre de constructeurs spécialisés. Si
+    tous ces constructeurs ignorent une transaction, elle peut attendre bien plus longtemps qu’elle ne
+    le devrait. [3]
+- heading: Ce qui est proposé
+  text:
+  - Les listes d’inclusion, décrites dans l’EIP-7805, permettraient à plusieurs validateurs par créneau
+    (slot) d’énumérer des transactions qu’ils ont vues. Si un bloc ne tenait pas compte de ces listes
+    sans bonne raison, le réseau ne construirait pas à sa suite. [3]
+current: En décembre 2026, les développeurs ont écarté les listes d’inclusion de Hegotá, une mise à niveau prévue. Elles ne sont programmées dans aucune mise à niveau. [4]
+quotes:
+  134-ethereum-uncensored-justin-drake-bankless: La résistance à la censure, c’est l’idée que les transactions
+    valides, qui paient des frais de transaction, doivent être incluses dans la chaîne.
+more:
+  introduction-cryptoeconomics-vitalik-buterin: Pourquoi la censure est difficile à prouver, par la personne
+    à l’origine d’Ethereum.
+links:
+  /eips/eip-7805: 'EIP-7805 : les listes d’inclusion'
+  /topics/protocol/mev: 'Guide : MEV'

@@ -1,0 +1,112 @@
+term: Finality
+category: consensus
+checked: '2026-12-27'
+definition: Finality is the point after which a block, and every transaction in it, can no longer be changed. In
+  normal conditions, undoing it would take validators with at least a third of all staked ETH to break the rules.
+note: On Ethereum, a block becomes final about 16 minutes after it is added.
+sections:
+- heading: How it works
+  text:
+  - Ethereum adds blocks every 12 seconds. A very recent one can still be replaced if the network settles on a different
+    version of events. [1]
+  - To close the question, validators vote on *checkpoints*, the blocks that mark the start of each epoch. A checkpoint
+    backed by two-thirds of all staked ETH is *justified*. When the next one is justified too, the first becomes
+    *finalized*, and so does every block before it. [1][2][3]
+  figure: finality-epochs
+- heading: Why it cannot be undone
+  text:
+  - 'In normal conditions, two conflicting blocks can both become final only if at least a third of the staked ETH
+    votes for both. Voting twice breaks the rules, and Ethereum is designed to destroy that stake. The exception
+    is a network split that lasts for weeks: each side could then reach finality without the other. [1][6]'
+- heading: When finality stops
+  text:
+  - If validators with more than a third of the staked ETH go offline, votes no longer reach two-thirds. Blocks
+    keep coming, but none become final. It happened twice in May 2023, for about 25 minutes and about an hour. [1][4]
+  - After more than four epochs without finality, inactive validators start to lose ETH much faster, until the active
+    ones make up two-thirds again. [2]
+- heading: Confirmed or final?
+  text:
+  - A wallet may say that a transaction is confirmed as soon as it is in a block. For most apps that is close to
+    enough. Final is a stronger guarantee, worth waiting for when a lot of money is at stake.
+current:
+  text: A draft proposal, EIP-8453, would redesign how Ethereum agrees on blocks, partly to reach finality sooner.
+    It was still under review on 27 December 2026. [5]
+  review_by: '2027-01-26'
+clip:
+  talk: ethereum-30-minutes-buterin-2022
+  title: Ethereum in 30 minutes
+  speakers:
+  - Vitalik Buterin
+  event: Devcon 6
+  date: '2022-10-11'
+  video: UihMqcj-cqc
+  at: 1504
+  until: 1574
+  quote: If more than two-thirds of validators are online and honest, then after two epochs […] a block gets finalized
+    and that block cannot be reverted.
+  quote_note: He counts validators to keep it simple. The rule counts the ETH they have staked.
+more:
+- kind: start
+  why: What finality protects you from, in plain words, the day after Ethereum lost it for 25 minutes.
+  talk: beacon-chain-finality-issue-bullish-eth-chat-more-daily-gwei
+  title: Beacon Chain finality issue, Bullish ETH chat & more
+  speakers:
+  - Anthony Sassano
+  event: The Daily Gwei
+  date: '2023-05-12'
+  video: 1fyWESmdeMY
+  at: 295
+- kind: deeper
+  why: The two votes and the checkpoints, step by step.
+  talk: ethereum-protocol-101-first-principles-future-vitale
+  title: 'Ethereum protocol 101: from first principles to future development'
+  speakers:
+  - Wolfgang Vitale
+  event: EthereumZuri.ch 2024
+  date: '2024-04-06'
+  video: om779FmNt8s
+  at: 3303
+- kind: recent
+  why: Why it takes 16 minutes today, and how researchers hope to reach seconds.
+  talk: from-16-minutes-to-seconds-a-roadmap-to-fast-finality-on-ethereum
+  title: 'From 16 Minutes to Seconds: A Roadmap to Fast Finality on Ethereum'
+  speakers:
+  - Yann Vonlanthen
+  event: Devcon 8
+  date: '2026-11-03'
+  video: dLe4uNzLpZ4
+  at: 4
+related:
+- checkpoint
+- epoch
+- fork-choice
+- proof-of-stake
+- slashing
+- slot
+- validator
+links:
+- label: 'Topic: Consensus'
+  page: /topics/protocol/consensus
+- label: 'Topic guide: Staking & Validators'
+  page: /topics/protocol/staking
+- label: 'Upgrade: The Merge'
+  page: /upgrades/the-merge
+sources:
+- title: 'Proof-of-stake: finality'
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/#finality
+- title: Gasper
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/gasper/
+- title: The Beacon Chain
+  publisher: Ethereum consensus specifications
+  url: https://github.com/ethereum/consensus-specs/blob/master/specs/phase0/beacon-chain.md
+- title: Cascading network effects on Ethereum's finality
+  publisher: Ethereum Research forum
+  url: https://ethresear.ch/t/cascading-network-effects-on-ethereums-finality/15871
+- title: 'EIP-8453: Decoupled Consensus (draft)'
+  publisher: ethereum/EIPs on GitHub
+  url: https://github.com/ethereum/EIPs/pull/12566
+- title: Casper the Friendly Finality Gadget
+  publisher: Vitalik Buterin and Virgil Griffith
+  url: https://arxiv.org/abs/1710.09437

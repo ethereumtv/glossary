@@ -1,0 +1,64 @@
+term: Solo staking
+category: consensus
+checked: '2026-12-27'
+also:
+- home staking
+definition: Solo staking means running your own Ethereum validator on your own machine, with your own ETH.
+sections:
+- heading: What you need
+  text:
+  - At least 32 ETH, a computer that stays on, a steady internet connection, and some time to set it up and update
+    the software. [1]
+- heading: Why people do it
+  text:
+  - You keep your keys and all of the rewards, and no staking company stands between you and Ethereum. It also helps
+    Ethereum, because many small independent validators are harder to pressure or switch off than a few large ones.
+    [1]
+- heading: What can go wrong
+  text:
+  - If your machine is offline while the network runs normally, you pay small penalties, a bit less than you would
+    have earned. If very many validators are offline at once, the losses grow much larger. You are slashed only
+    if you sign contradictory messages, for example by running the same keys on two machines. [1][2]
+- heading: With less than 32 ETH
+  text:
+  - Staking pools accept smaller amounts, but you then rely on their operators and their code. [3]
+clip:
+  talk: ethereum-solo-staking-renaissance-dmitry-gusakov
+  title: Ethereum solo staking renaissance  - Dmitry Gusakov
+  speakers:
+  - Dima Gusakov
+  event: EthereumZuri.ch 2025
+  date: '2025-01-30'
+  video: LoW_KRMKD24
+  at: 230
+  until: 255
+more:
+- kind: start
+  why: Solo staking compared with pools, from a talk recorded before staking began.
+  talk: intro-eth2-staking-beginners-superphiz
+  title: '''Intro to Eth2 & Staking for Beginners'' - Superphiz'
+  speakers:
+  - Superphiz
+  event: ETHOnline 2020
+  date: '2020-10-01'
+  video: tpkpW031RCI
+  at: 521
+related:
+- validator
+- proof-of-stake
+- slashing
+- client-diversity
+- restaking
+links:
+- label: 'Topic guide: Staking & Validators'
+  page: /topics/protocol/staking
+sources:
+- title: Home stake your ETH
+  publisher: ethereum.org
+  url: https://ethereum.org/staking/solo/
+- title: Proof-of-stake rewards and penalties
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/rewards-and-penalties/
+- title: Pooled staking
+  publisher: ethereum.org
+  url: https://ethereum.org/staking/pools/

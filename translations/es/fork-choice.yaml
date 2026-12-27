@@ -1,0 +1,40 @@
+term: Elección de bifurcación
+of: '0359fbdcab15'
+native: null
+word:
+  en: >-
+    The words ethereum.org uses for the fork-choice algorithm. A "bifurcación" is a point where the chain
+    splits in two.
+  own: >-
+    Son las palabras con que ethereum.org nombra este algoritmo. Una bifurcación es un punto en el que la
+    cadena se divide en dos.
+also:
+  - fork choice
+  - regla de elección de bifurcación
+  - elección de fork
+definition: >-
+  La elección de bifurcación es la regla que siguen los nodos para quedarse con una sola cadena cuando hay dos
+  o más válidas.
+sections:
+  - heading: Por qué puede haber dos
+    text:
+      - >-
+        Los mensajes tardan en viajar. Un bloque que llega tarde, o dos proponentes que no coinciden en cuál
+        es el último bloque, pueden dejar la red con dos versiones válidas de la cadena. [1]
+  - heading: Cómo funciona
+    text:
+      - >-
+        La regla de Ethereum se llama LMD-GHOST. Parte del último punto de control justificado y avanza desde
+        ahí. En cada división toma la rama con más peso detrás. Ese peso son sobre todo votos, contados según
+        el ETH en staking, más un impulso breve para el bloque que llega a tiempo. De cada validador solo
+        cuenta el voto más reciente. [1][2]
+  - heading: Qué significa para ti
+    text:
+      - >-
+        Un bloque muy reciente todavía puede reemplazarse si los votos se acumulan detrás de otro. Esto se
+        llama reorganización (reorg). Una vez que un bloque es definitivo, la elección de bifurcación ya no
+        puede apartarse de él. [1][3]
+more:
+  weak-subjectivity-sync-lin: La regla dibujada, bloque a bloque y voto a voto.
+links:
+  /topics/protocol/consensus: 'Tema: Consenso'

@@ -1,0 +1,59 @@
+term: Bridge
+category: scaling
+checked: '2026-12-27'
+also:
+- cross-chain bridge
+definition: A bridge is a system that moves tokens or messages from one blockchain to another.
+sections:
+- heading: How it works
+  text:
+  - Blockchains cannot read each other directly, so a bridge carries the information between them. In a common design,
+    you lock a token in a contract on the first chain and the bridge creates a matching token on the second. To
+    go back, the matching token is destroyed and the original is released. Other bridges burn the token on one chain
+    and mint it on the other, or swap it from a pool. [1]
+- heading: Whom you trust
+  text:
+  - Some bridges rely on a company or a group of signers to say what happened on the other chain. Others rely on
+    the chains themselves. The first kind can be faster and simpler, but you depend on those people being honest
+    and careful. [1][2]
+- heading: The main risk
+  text:
+  - A wrapped token, the kind made when the original is locked, is only as good as the bridge behind it. If the
+    locked tokens are stolen, the matching tokens can become worthless. Many bridges hold large sums in one place,
+    and bridges have been among the biggest targets for hackers. [1]
+clip:
+  talk: security-blindspots-beyond-l2s-donno
+  title: Security Blindspots Beyond L2s
+  speakers:
+  - Luca Donno
+  event: ETHDenver 2026
+  date: '2026-02-17'
+  video: 9fLuYCOjlb8
+  at: 155
+more:
+- kind: start
+  why: What a wrapped token is, and what happens to it when a bridge is hacked.
+  talk: walker-mayerchak-native-usdc-as-liquidity-layer-cross-chain
+  title: Native USDC as a Liquidity Layer for Cross-Chain Applications
+  speakers:
+  - Walker Mayerchak
+  event: ETHCC 6
+  date: '2023-07-17'
+  video: G8Ap4hS5kCw
+  at: 109
+related:
+- rollup
+- light-client
+- multisig
+- optimistic-rollup
+- liquidity-pool
+links:
+- label: 'Topic guide: Bridging and interoperability'
+  page: /topics/layer-2/interop
+sources:
+- title: Bridges, for developers
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/bridges/
+- title: Introduction to blockchain bridges
+  publisher: ethereum.org
+  url: https://ethereum.org/bridges/

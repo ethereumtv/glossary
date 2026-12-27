@@ -1,0 +1,19 @@
+term: "Pool de liquidez"
+of: '146160f88353'
+native: null
+also: ["liquidity pool"]
+definition: "Um pool de liquidez é uma reserva de tokens guardada em um smart contract, com a qual as pessoas podem negociar."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Uma exchange tradicional casa um comprador com um vendedor. Com um pool, você negocia com o contrato. Um pool simples guarda dois tokens, e uma fórmula define o preço a partir da quantidade que ele tem de cada um. Quando você compra um token, sobra menos dele, e por isso o preço sobe. [1]"
+- heading: "Quem abastece o pool"
+  text:
+  - "Qualquer pessoa pode acrescentar tokens e virar provedor de liquidez. Quem negocia paga uma taxa em cada troca. Os provedores a dividem entre si, embora em alguns pools o protocolo fique com uma parte. [1]"
+- heading: "Os riscos"
+  text:
+  - "Quando os dois preços se afastam, um provedor pode acabar com menos do que teria se tivesse guardado os tokens. Isso é a perda impermanente. [2] Um bug no contrato, ou um token que se revela sem valor, também pode custar tudo o que você depositou."
+more:
+  what-are-liquidity-pools: "A ideia em um minuto e por que qualquer pessoa pode participar."
+links:
+  /topics/defi/exchanges: "Guia do tema: Exchanges e AMMs"

@@ -1,0 +1,33 @@
+term: Attestation
+of: '7d1caa024dc9'
+native: null
+also:
+- vote d’un validateur
+definition: Une attestation est le vote signé d’un validateur. Elle dit quel bloc il considère comme la
+  tête de la chaîne et quels points de contrôle il soutient.
+sections:
+- heading: Ce qu’elle contient
+  text:
+  - 'Une attestation contient deux votes. L’un porte sur le bloc le plus récent que voit le validateur,
+    appelé la tête de la chaîne. L’autre porte sur une paire de points de contrôle : c’est ainsi que les
+    blocs deviennent définitifs. [1]'
+- heading: Comment ça marche
+  text:
+  - Chaque validateur actif émet une attestation par époque, soit toutes les 6,4 minutes. Son tour vient
+    dans l’un des créneaux (slots) de l’époque, qu’il partage avec un groupe de validateurs tirés au sort,
+    appelé comité. [1]
+  - Quand des validateurs d’un même comité votent de la même façon, leurs signatures sont réunies en une
+    seule. Cela économise de la place dans les blocs et permet de diffuser à peu de frais des centaines
+    de milliers de votes. [1]
+- heading: Pourquoi c’est important
+  text:
+  - Les attestations déterminent quelle chaîne suit le réseau et à quel moment un bloc devient définitif.
+    Les validateurs touchent des récompenses quand ils votent correctement et à temps, et paient une petite
+    pénalité quand ils manquent un vote. [2]
+more:
+  eip-3076-validator-client-interchange-format: Ce qu’un vote représente pour le réseau, et pourquoi il
+    est dangereux d’en signer deux qui se contredisent.
+links:
+  /topics/protocol/consensus: 'Thème : Consensus'
+  /topics/protocol/staking: 'Guide : Staking et validateurs'
+  /eips/eip-7549: 'EIP-7549 : des votes plus compacts'

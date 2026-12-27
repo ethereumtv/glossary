@@ -1,0 +1,50 @@
+term: Stealth address
+category: privacy
+checked: '2026-12-27'
+definition: A stealth address is a one-time address that lets someone pay you without showing publicly that the
+  money is yours.
+sections:
+- heading: How it works
+  text:
+  - You publish one special address. For each payment, the sender's wallet uses it to work out a new address that
+    nobody has seen before. Only you can work out the key that opens it. The sender knows that it is yours. To everyone
+    else, it looks like a payment to a stranger. [1]
+- heading: What stays visible
+  text:
+  - The sender's address and the amount are still public. Only the link to you is hidden, and not from the sender.
+    [1]
+- heading: The weak point
+  text:
+  - The link to you stays hidden only until you move the money carelessly. If you send several stealth payments
+    to the same known wallet, or pay the gas from it, you reveal that they were all yours. [1][2]
+- heading: Is there a standard
+  text:
+  - Yes. ERC-5564 describes how to create the addresses and announce the payments, so that different wallets can
+    work together. [1]
+clip:
+  talk: private-information-retrieval-blockchains-beck
+  title: Private Information Retrieval on Blockchains
+  speakers:
+  - Chris Beck
+  event: ETHDenver 2023
+  date: '2023-02-24'
+  video: 0GH5jjhVSSI
+  at: 807
+  until: 842
+  quote: This random address is what appears on-chain to any onlookers.
+related:
+- shielded-pool
+- paymaster
+- snark
+links:
+- label: 'ERC-5564: stealth addresses'
+  page: /eips/eip-5564
+- label: 'Topic guide: Private transactions'
+  page: /topics/privacy/private-transactions
+sources:
+- title: 'ERC-5564: Stealth Addresses'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-5564
+- title: Using stealth addresses
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/tutorials/stealth-addr/

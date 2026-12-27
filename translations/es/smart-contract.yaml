@@ -1,0 +1,42 @@
+term: Smart contract (contrato inteligente)
+of: '6e0446cf4191'
+native: null
+word:
+  en: This site keeps "smart contract" in Spanish. ethereum.org says "contrato inteligente", so we give both.
+  own: >-
+    Este sitio mantiene «smart contract» en español. ethereum.org dice «contrato inteligente», así que damos
+    los dos.
+also:
+  - contrato inteligente
+definition: >-
+  Un smart contract es un programa guardado en Ethereum que se ejecuta exactamente como está escrito cuando
+  alguien lo llama.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Un desarrollador escribe el programa y lo pone en la cadena, donde recibe una dirección. A partir de
+        ahí, cualquiera puede enviarle una transacción. Todos los nodos ejecutan el mismo código y obtienen el
+        mismo resultado, así que ninguna computadora puede saltarse las reglas por su cuenta. Eso sí, algunos
+        contratos dan poderes especiales a un propietario. [1][2]
+  - heading: Qué puede hacer
+    text:
+      - >-
+        Puede guardar dinero, llevar registros y seguir reglas como «libera los fondos cuando ambas partes
+        estén de acuerdo». Los tokens, los exchanges y las apps de préstamos de Ethereum son smart contracts.
+        [1]
+  - heading: Qué no puede hacer
+    text:
+      - >-
+        No puede ponerse en marcha solo ni consultar nada fuera de la cadena. Necesita que alguien lo llame y
+        un oráculo que le dé los datos externos. [2][3]
+  - heading: La otra cara
+    text:
+      - >-
+        Un código que se ejecuta exactamente como está escrito también ejecuta sus errores. Por lo general, el
+        código de un contrato ya desplegado no se puede editar. Algunos están hechos para que sus propietarios
+        puedan cambiarlo por código nuevo, lo que significa que también confías en ellos. [4]
+quotes:
+  finematics-code-is-law-smart-contracts-explained-ethereum-defi: Un smart contract es un fragmento de código que puede ejecutarse de forma automática y determinista.
+links:
+  /topics/protocol/account-abstraction: 'Guía temática: Abstracción de cuentas'

@@ -1,0 +1,40 @@
+term: Billetera multifirma
+of: '808b12328c10'
+native: null
+word:
+  en: >-
+    ethereum.org says "multifirma". We add "billetera" (wallet) so that a newcomer knows at once what kind of
+    thing it is.
+  own: ethereum.org dice «multifirma». Añadimos «billetera» para que se entienda enseguida de qué se trata.
+also:
+  - multisig
+  - multifirma
+  - cartera multifirma
+  - monedero multifirma
+definition: Una billetera multifirma es una billetera que necesita varias claves para aprobar una transacción.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Tú eliges quiénes son los propietarios y cuántos deben estar de acuerdo, por ejemplo, tres de cinco.
+        Uno propone una transacción y los demás la aprueban. Cuando hay suficientes aprobaciones, puede
+        ejecutarse. En Ethereum, una billetera multifirma es un smart contract que hace cumplir la regla.
+        [1][2]
+  - heading: Por qué usar una
+    text:
+      - >-
+        Con una configuración como tres de cinco, una sola clave perdida o robada no basta para perder el
+        dinero. Empresas, equipos y DAO usan billeteras multifirma para que nadie pueda mover los fondos por
+        su cuenta. [1]
+  - heading: Lo que no resuelve
+    text:
+      - >-
+        Todos los propietarios pueden recibir la misma información falsa. Si un número suficiente aprueba una
+        transacción sin comprobar qué hace, la billetera la ejecutará. Guardar todas las claves en el mismo
+        sitio también le quita todo el sentido.
+quotes:
+  ethereum-next-decade-buterin: >-
+    Una multifirma básicamente dice que tienes siete claves, o un cierto número de claves, y que necesitas,
+    por ejemplo, cuatro de ellas para hacer cualquier cosa.
+links:
+  /topics/wallets: 'Tema: Billeteras'

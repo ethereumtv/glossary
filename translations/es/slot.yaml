@@ -1,0 +1,31 @@
+term: Slot
+of: 'ec1ff6bc2f56'
+native: null
+word:
+  en: >-
+    Also the word on ethereum.org in Spanish. A literal "ranura" would suggest an opening in an object, not a
+    stretch of time.
+  own: >-
+    También es la palabra de ethereum.org en español. «Ranura», la traducción literal, haría pensar en una
+    abertura y no en un lapso de tiempo.
+definition: Un slot es un intervalo de 12 segundos en el que un validador puede proponer un bloque.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Para cada slot, Ethereum elige al azar un validador para que proponga un bloque. Un grupo de otros
+        validadores vota según lo que ve. Treinta y dos slots forman una época. [1]
+  - heading: Slots vacíos
+    text:
+      - >-
+        Un slot puede quedar vacío si el validador elegido está desconectado o llega demasiado tarde. El
+        siguiente slot sigue entonces con normalidad. Por eso los slots y los bloques se cuentan por separado
+        y sus números no coinciden. [1][2]
+  - heading: Qué significa para ti
+    text:
+      - >-
+        Una transacción espera como mínimo hasta el siguiente slot, así que tarda unos segundos en el mejor de
+        los casos. Tarda más si los bloques están llenos o si tu comisión es baja. [2]
+links:
+  /topics/protocol/consensus: 'Tema: Consenso'
+  /eips/eip-7732: 'EIP-7732: un slot dividido en dos'

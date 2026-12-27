@@ -1,0 +1,34 @@
+term: Ataque Sybil
+of: '35e90a5b66ba'
+native: null
+word:
+  en: The word ethereum.org uses. Sybil is a proper name, so it is not translated.
+  own: Es la expresión de ethereum.org. Sybil es un nombre propio, así que no se traduce.
+also:
+  - Sybil attack
+definition: >-
+  Un ataque Sybil se produce cuando una persona se hace pasar por muchas para ganar influencia en un sistema
+  que cuenta personas.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Crear cuentas en una blockchain no cuesta casi nada, así que una sola persona puede tener miles.
+        Cualquier sistema que dé a cada cuenta un voto, una recompensa o una parte resulta entonces fácil de
+        engañar. [1]
+  - heading: Dónde se ve
+    text:
+      - >-
+        Las votaciones y las rondas de donaciones son objetivos habituales. Una persona se hace pasar por
+        muchas que apoyan lo mismo. [1]
+  - heading: Cómo se evita
+    text:
+      - >-
+        Una forma es dar poder a cambio de algo costoso, y no por cada cuenta. En Ethereum, lo que cuenta es
+        el ETH en staking, así que repartir 3.200 ETH entre cien validadores no da ningún poder adicional. [2]
+      - >-
+        Otra es pedir alguna prueba de que eres una sola persona real, como una verificación de identidad o
+        vínculos con cuentas que tengan un largo historial. [1] Estos métodos pueden costar algo de privacidad
+        o dejar fuera a algunas personas.
+more:
+  ethereum-bitcoin-how-decentralize-buitink-hoskinson: El problema en una frase, en una conversación sobre cómo descentralizar.

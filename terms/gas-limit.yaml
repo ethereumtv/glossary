@@ -1,0 +1,66 @@
+term: Gas limit
+category: transactions
+checked: '2026-12-27'
+definition: The gas limit is the most computation a transaction may use, or that a whole block may contain.
+sections:
+- heading: For a transaction
+  text:
+  - Gas measures work. You set a limit when you send a transaction, and your wallet normally does it for you. If
+    the gas runs out while the transaction is running, it fails and its changes are undone, but you still pay. What
+    you do not use is refunded. [1]
+- heading: For a block
+  text:
+  - The block gas limit caps the work in each block, so that ordinary computers can keep up. A higher limit makes
+    room for more transactions, but asks more of every node. [2]
+- heading: Who decides
+  text:
+  - Validators do. Each block can move the limit up or down by only a tiny step, so a big change happens only when
+    many of them push the same way. Since late 2025, Ethereum's client software has used 60 million as the default.
+    [2][3]
+clip:
+  talk: ethereum-competitors-eip-1559-updates-much-more-daily-gwei
+  title: 'Ethereum competitors, EIP-1559 updates and much more - The Daily Gwei Refuel #52 - Ethereum Updates'
+  speakers:
+  - Anthony Sassano
+  event: The Daily Gwei
+  date: '2021-02-08'
+  video: ng1fcGKxlaI
+  at: 828
+  until: 892
+more:
+- kind: deeper
+  why: What goes wrong when the limit is too low, and when it is too high.
+  talk: eip-7935-set-default-gas-limit-60m
+  title: 'EIP-7935: Set default gas limit to 60M'
+  speakers:
+  - Sophia Gold
+  - Parithosh Jayanthi
+  - Kamil Chodoła
+  - Pooja Ranjan
+  event: PEEPanEIP
+  date: '2025-10-06'
+  video: o0K10L6u0l0
+  at: 320
+related:
+- validator
+- solo-staking
+- mempool
+- nonce
+- smart-contract
+links:
+- label: 'EIP-7935: 60 million gas'
+  page: /eips/eip-7935
+- label: 'EIP-7825: a limit per transaction'
+  page: /eips/eip-7825
+- label: 'Topic guide: L1 scaling'
+  page: /topics/protocol/l1-scaling
+sources:
+- title: Gas and fees
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/gas/
+- title: Blocks
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/blocks/
+- title: 'EIP-7935: Set default gas limit to 60M'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-7935

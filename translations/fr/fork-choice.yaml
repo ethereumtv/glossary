@@ -1,0 +1,34 @@
+term: Choix de fourche
+of: '0359fbdcab15'
+native: null
+word:
+  en: From ethereum.org's French glossary, which calls the rule "algorithme de choix de fourche". A "fourche"
+    is a point where the chain splits in two.
+  own: Le glossaire d’ethereum.org parle d’« algorithme de choix de fourche ». Une fourche est un endroit
+    où la chaîne se sépare en deux.
+also:
+- fork choice
+- règle de choix de fourche
+- choix de fork
+definition: Le choix de fourche est la règle que suivent les nœuds pour retenir une seule chaîne quand
+  il en existe plusieurs de valides.
+sections:
+- heading: Pourquoi il peut y en avoir deux
+  text:
+  - Les messages mettent du temps à circuler. Un bloc qui arrive en retard, ou deux proposeurs en désaccord
+    sur le dernier bloc, peuvent laisser le réseau avec deux versions valides de la chaîne. [1]
+- heading: Comment ça marche
+  text:
+  - La règle d’Ethereum s’appelle LMD-GHOST. Elle part du dernier point de contrôle justifié et avance.
+    À chaque embranchement, elle prend la branche qui a le plus de poids derrière elle. Ce poids vient
+    surtout des votes, comptés en ETH stakés, auxquels s’ajoute un bref bonus pour un bloc arrivé à temps.
+    Seul le vote le plus récent de chaque validateur compte. [1][2]
+- heading: Ce que cela change pour vous
+  text:
+  - Un bloc très récent peut encore être remplacé si les votes se rassemblent derrière un autre. C’est
+    ce qu’on appelle une réorganisation (reorg). Une fois qu’un bloc est définitif, le choix de fourche
+    ne peut plus s’en écarter. [1][3]
+more:
+  weak-subjectivity-sync-lin: La règle en schémas, bloc par bloc et vote par vote.
+links:
+  /topics/protocol/consensus: 'Thème : Consensus'

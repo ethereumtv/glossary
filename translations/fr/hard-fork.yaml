@@ -1,0 +1,44 @@
+term: Hard fork
+of: 'b27602f66869'
+native: null
+word:
+  en: ethereum.org's French glossary keeps the English words too. For a planned change, "mise à niveau
+    du réseau" (network upgrade) is clearer.
+  own: Le glossaire français d’ethereum.org garde aussi les mots anglais. Pour un changement prévu, « mise
+    à niveau du réseau » est plus clair.
+also:
+- mise à niveau du réseau
+- bifurcation
+definition: Un hard fork est un changement des règles d’Ethereum que chaque nœud doit adopter pour rester
+  sur la même chaîne.
+sections:
+- heading: Comment ça marche
+  text:
+  - Les développeurs se mettent d’accord sur les changements et sur le moment où ils s’appliqueront. Tous
+    ceux qui font tourner un nœud installent un nouveau logiciel avant cette échéance. Les nœuds qui ne
+    se mettent pas à jour rejettent les nouveaux blocs et restent en arrière, avec les anciennes règles.
+    [1][2]
+- heading: Les mises à niveau prévues
+  text:
+  - La plupart des hard forks sont prévus et ne divisent pas la chaîne. Ce sont les mises à niveau régulières
+    d’Ethereum, comme Dencun, Pectra et Fusaka. En tant qu’utilisateur, vous n’avez rien à faire et aucun
+    jeton à réclamer. [1][3]
+- heading: En cas de désaccord
+  text:
+  - Si un groupe garde volontairement les anciennes règles, il existe deux chaînes. C’est arrivé en 2016,
+    après un vote de détenteurs d’ETH favorable à la restitution des ETH dérobés lors du piratage de The
+    DAO. La chaîne qui a refusé est devenue Ethereum Classic. [1]
+- heading: Hard fork ou soft fork
+  text:
+  - 'Dans un soft fork, les nouvelles règles sont plus strictes que les anciennes : les nœuds qui ne se
+    sont pas mis à jour acceptent donc toujours les nouveaux blocs. [2]'
+quotes:
+  cyfrin-updraft-blockchain-basics-full-course: Un hard fork est un changement du protocole qui n’est
+    pas rétrocompatible.
+more:
+  vitalik-buterin-ethereum-2-0-lex-fridman: Vitalik Buterin explique pourquoi les hard forks peuvent être
+    plus équitables que les soft forks.
+links:
+  /eips: Toutes les EIP et mises à niveau
+  /upgrades/fusaka: 'Mise à niveau : Fusaka'
+  /upgrades/pectra: 'Mise à niveau : Pectra'

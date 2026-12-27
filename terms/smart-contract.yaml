@@ -1,0 +1,55 @@
+term: Smart contract
+category: infrastructure
+checked: '2026-12-27'
+definition: A smart contract is a program stored on Ethereum that runs exactly as written when someone calls it.
+sections:
+- heading: How it works
+  text:
+  - A developer writes the program and puts it on the chain, where it gets an address. Anyone can then send it a
+    transaction. Every node runs the same code and gets the same result, so no single computer can bend the rules.
+    Some contracts do give an owner special powers. [1][2]
+- heading: What it can do
+  text:
+  - It can hold money, keep records, and follow rules such as "release the funds when both sides have agreed". Tokens,
+    exchanges and lending apps on Ethereum are smart contracts. [1]
+- heading: What it cannot do
+  text:
+  - It cannot start by itself or look up anything outside the chain. It needs someone to call it, and an oracle
+    for outside facts. [2][3]
+- heading: The other side
+  text:
+  - Code that runs exactly as written also runs its mistakes. A deployed contract's code generally cannot be edited.
+    Some are built so that their owners can swap in new code, which means you also trust those owners. [4]
+clip:
+  talk: finematics-code-is-law-smart-contracts-explained-ethereum-defi
+  title: CODE IS LAW? Smart Contracts Explained (Ethereum, DeFi)
+  speakers:
+  - Jakub (Finematics)
+  event: Finematics Educational Videos
+  date: '2020-06-13'
+  video: pWGLtjG-F5c
+  at: 26
+  until: 135
+  quote: A smart contract is a piece of code that can be executed automatically and in a deterministic way.
+related:
+- oracle
+- reentrancy
+- multisig
+- gas-limit
+- liquidity-pool
+links:
+- label: 'Topic guide: Account abstraction'
+  page: /topics/protocol/account-abstraction
+sources:
+- title: Smart contracts
+  publisher: ethereum.org
+  url: https://ethereum.org/smart-contracts/
+- title: Introduction to smart contracts
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/smart-contracts/
+- title: Ethereum accounts
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/accounts/
+- title: Upgrading smart contracts
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/smart-contracts/upgrading/

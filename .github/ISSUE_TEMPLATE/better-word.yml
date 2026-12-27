@@ -1,0 +1,33 @@
+name: Suggest a better word
+description: A term or a sentence sounds wrong in your language
+title: 'Word: '
+labels: [translation]
+body:
+  - type: input
+    id: term
+    attributes:
+      label: Term
+      description: In English, or the address of the page
+    validations: { required: true }
+  - type: dropdown
+    id: language
+    attributes:
+      label: Language
+      options: [French, Spanish, Brazilian Portuguese, Hindi, Arabic, English]
+    validations: { required: true }
+  - type: textarea
+    id: word
+    attributes:
+      label: What would you say instead?
+    validations: { required: true }
+  - type: textarea
+    id: use
+    attributes:
+      label: Where do people use it?
+      description: A link helps. You can leave this empty.
+  - type: checkboxes
+    id: native
+    attributes:
+      label: You
+      options:
+        - label: This is my native language

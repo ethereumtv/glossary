@@ -1,0 +1,35 @@
+term: Préstamo relámpago
+of: '1c2f8fbe7398'
+native: null
+also:
+  - flash loan
+  - préstamo flash
+definition: >-
+  Un préstamo relámpago es un préstamo sin colateral que debe devolverse dentro de la misma transacción. Si no
+  se devuelve, se anula la transacción entera, como si el préstamo nunca hubiera existido.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Si una transacción en Ethereum falla a medio camino, se deshace todo lo que hizo, aunque quien la
+        envió paga igualmente la comisión de gas. [4] Un préstamo relámpago aprovecha esa regla. Una sola
+        transacción pide el dinero, hace algo con él y lo devuelve con una comisión, si la hay. Si al final
+        falta el dinero, todo se deshace. El prestamista no necesita saber quién eres. [1][2]
+  - heading: Para qué se usa
+    text:
+      - >-
+        Un uso típico es comprar un token donde está barato y venderlo donde está caro, en un solo paso. Para
+        hacerlo hace falta un smart contract, así que la mayoría de la gente nunca usa uno directamente.
+        [1][2]
+  - heading: El riesgo
+    text:
+      - >-
+        Un préstamo relámpago permite que cualquiera con el smart contract adecuado disponga por un momento de
+        una suma muy grande. Ha habido atacantes que lo han aprovechado para mover el precio en un mercado y
+        engañar a una app que se fiaba de él. La debilidad está en la app, no en el préstamo. [3]
+quotes:
+  borrow-millions-no-collateral-flash-loans-explained-jakub: Un préstamo relámpago tiene que pedirse y devolverse dentro de la misma transacción de la blockchain.
+more:
+  automated-flash-loan-attack-synthesis-derka: Una definición en una frase, antes de una investigación sobre cómo se descubren esos ataques.
+links:
+  /topics/defi/lending: 'Guía temática: Préstamos'

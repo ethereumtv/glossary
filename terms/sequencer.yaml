@@ -1,0 +1,60 @@
+term: Sequencer
+category: scaling
+checked: '2026-12-27'
+definition: A sequencer is the operator that puts a rollup's transactions in order.
+sections:
+- heading: How it works
+  text:
+  - On most rollups, your transaction goes to a sequencer, which decides the order, runs the transactions, gives
+    you a quick answer, and later posts the batch to Ethereum. [1]
+- heading: The risk
+  text:
+  - Many rollups have a single sequencer, run by the team that built them. It can go offline, delay you, or profit
+    from choosing the order. It cannot sign a payment for you, because it does not have your key. But your money
+    is only safe from the operator if the rollup's proofs work as they should and the operator cannot change its
+    code alone. [1]
+- heading: The way around it
+  text:
+  - Well-designed rollups let you send a transaction through Ethereum if the sequencer ignores you, and it then
+    has to be included within a set time. [1]
+- heading: Other designs
+  text:
+  - A shared sequencer serves several rollups. A based rollup has none and leaves the order to Ethereum. [2]
+clip:
+  talk: security-sequencer-level
+  title: Security at the sequencer level
+  speakers:
+  - Martin Derka
+  event: EthPrague 2024
+  date: '2024-05-31'
+  video: xpwhTC2G1WI
+  at: 106
+  quote: A sequencer is a service of the blockchain that is responsible for organizing transactions into the sequence.
+more:
+- kind: deeper
+  why: The sequencer from a user's point of view, and what sharing one would change.
+  talk: shared-sequencers-modular-stack-josh-bowen-ben-0xresearch
+  title: Shared Sequencers in the Modular Stack | Josh Bowen, Ben Fisch
+  speakers:
+  - Josh Bowen
+  - Ben Fisch
+  event: 0xResearch
+  date: '2023-04-19'
+  video: vJSoiRDrsKM
+  at: 1185
+related:
+- rollup
+- based-rollup
+- preconfirmation
+- optimistic-rollup
+- censorship-resistance
+links:
+- label: 'Topic guide: Bridging and interoperability'
+  page: /topics/layer-2/interop
+sources:
+- title: Optimistic rollups
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/scaling/optimistic-rollups/
+- title: 'Based rollups: superpowers from L1 sequencing'
+  publisher: Ethereum Research forum
+  url: https://ethresear.ch/t/based-rollups-superpowers-from-l1-sequencing/15016

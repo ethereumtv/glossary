@@ -1,0 +1,64 @@
+term: Optimistic rollup
+category: scaling
+checked: '2026-12-27'
+definition: An optimistic rollup is a rollup whose results are assumed to be correct, unless someone proves otherwise
+  within a set time.
+sections:
+- heading: How it works
+  text:
+  - The rollup runs transactions away from Ethereum, then posts the data and the result back to it. It does not
+    send a proof. There is a period, usually about a week, to check the work and challenge it with a fraud proof.
+    In many designs anyone can do this, though some rollups limit it to approved parties. [1]
+- heading: What it means for you
+  text:
+  - Transactions on the rollup itself take seconds. On many rollups, moving money back to Ethereum through the official
+    bridge takes about a week, because the result has to survive the challenge period first. [1] Some have shortened
+    this by adding other kinds of proof. In June 2026, for example, Base announced a cut from seven days to five. [3] Some services pay
+    you sooner for a fee, and wait in your place.
+- heading: Compared with a ZK rollup
+  text:
+  - A ZK rollup proves each result, so there is no challenge period. An optimistic rollup does not have to compute
+    those proofs, but relies on at least one honest person who checks. [1][2]
+clip:
+  talk: rollups-ultimate-ethereum-scaling-strategy-arbitrum-jakub
+  title: 'Rollups: The Ultimate Ethereum Scaling Strategy? Arbitrum and Optimism Explained'
+  speakers:
+  - Jakub (Finematics)
+  event: Finematics Educational Videos
+  date: '2021-08-02'
+  video: 7pWxCklcNsU
+  at: 262
+  until: 341
+  quote: Optimistic rollups post data to layer 1 and assume it's correct, hence the name "optimistic".
+more:
+- kind: deeper
+  why: How the challenge period works, in a beginner's guide to layer 2.
+  talk: speedrun-rollups-beginners-guide-l2s-zk-wtf-people-lin
+  title: 'Speedrun Rollups: A Beginner''s Guide to L2s, ZK, and WTF People Are Talking About'
+  speakers:
+  - Emily Lin
+  event: Devcon 7
+  date: '2024-11-12'
+  video: HDV-WoMb3U4
+  at: 347
+related:
+- rollup
+- fraud-proof
+- sequencer
+- bridge
+- based-rollup
+links:
+- label: 'Topic guide: ZK rollups'
+  page: /topics/layer-2/zk-rollups
+- label: 'EIP-4844: blobs'
+  page: /eips/eip-4844
+sources:
+- title: Optimistic rollups
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/scaling/optimistic-rollups/
+- title: Zero-knowledge rollups
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/scaling/zk-rollups/
+- title: Base targets June 25 launch for the Beryl upgrade
+  publisher: The Block
+  url: https://www.theblock.co/post/405410/base-targets-june-25-mainnet-launch-for-beryl-upgrade-and-new-b20-token-standard

@@ -1,0 +1,20 @@
+term: "Perda impermanente"
+of: '73446b72a857'
+native: null
+also: ["impermanent loss", "perda por divergência"]
+definition: "A perda impermanente é a diferença entre pôr dois tokens em um pool de negociação e simplesmente guardá-los, quando os preços deles se afastam."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Um pool permite trocar um token pelo outro. Quando um deles sobe de preço, quem negocia o retira do pool e deixa o mais barato. Você acaba com mais do token que ficou para trás e menos do que subiu. [1][2]"
+- heading: "Um exemplo"
+  text:
+  - "Você deposita tokens no valor de 100 dólares, metade em ETH e metade em uma stablecoin atrelada ao dólar. Depois, o ETH dobra de preço. Se tivesse guardado os tokens, você teria 150 dólares. Em um pool padrão, você tem cerca de 141, antes das taxas. A diferença é de cerca de 5,7%. [3]"
+- heading: "Por que “impermanente”"
+  text:
+  - "Se os preços voltam ao ponto de partida, a diferença desaparece. Se você sacar antes disso, a perda é real. As taxas de negociação podem compensá-la, mas nada garante que isso aconteça. [3]"
+more:
+  liquidity-provision-automated-market-making-ciamac-a16z: "Como pesquisadores a medem e o que a definição usual deixa de fora."
+links:
+  /topics/defi/exchanges: "Guia do tema: Exchanges e AMMs"
+  /topics/defi/yield: "Guia do tema: Rendimento e vaults"

@@ -1,0 +1,29 @@
+term: "Hard fork"
+of: 'b27602f66869'
+native: null
+word:
+  en: "We keep the English, as this site's topic pages do. ethereum.org's glossary lists “bifurcação rígida” and also uses “hard fork” in its explanation."
+  own: "Mantemos o inglês, como as páginas de temas deste site. O glossário do ethereum.org traz “bifurcação rígida” e também usa “hard fork” na explicação."
+also: ["bifurcação rígida", "atualização da rede"]
+definition: "Um hard fork é uma mudança nas regras do Ethereum que todos os nós precisam adotar para continuar na mesma cadeia."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Os desenvolvedores chegam a um acordo sobre as mudanças e sobre uma data. Todos os que operam um nó instalam o novo software antes desse momento. Os nós que não se atualizam rejeitam os novos blocos e ficam para trás, nas regras antigas. [1][2]"
+- heading: "Atualizações planejadas"
+  text:
+  - "A maioria dos hard forks é planejada e não divide a cadeia. São as atualizações regulares do Ethereum, como Dencun, Pectra e Fusaka. Como usuário, você não precisa fazer nada nem tem moedas a resgatar. [1][3]"
+- heading: "Quando há desacordo"
+  text:
+  - "Se um grupo mantém as regras antigas de propósito, passam a existir duas cadeias. Isso aconteceu em 2016, depois que uma votação entre detentores de ETH apoiou a devolução do ETH levado no ataque à DAO. A cadeia que se recusou a fazer isso virou o Ethereum Classic. [1]"
+- heading: "Hard ou soft"
+  text:
+  - "Em um soft fork, as novas regras são mais rígidas que as antigas, então os nós que não se atualizaram ainda aceitam os novos blocos. [2]"
+quotes:
+  cyfrin-updraft-blockchain-basics-full-course: "Um hard fork é uma mudança no protocolo que não é compatível com as versões anteriores."
+more:
+  vitalik-buterin-ethereum-2-0-lex-fridman: "Vitalik Buterin explica por que hard forks podem ser mais justos que soft forks."
+links:
+  /eips: "Todas as EIPs e atualizações"
+  /upgrades/fusaka: "Atualização: Fusaka"
+  /upgrades/pectra: "Atualização: Pectra"

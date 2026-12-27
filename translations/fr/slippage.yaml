@@ -1,0 +1,31 @@
+term: Glissement (slippage)
+of: 'f376a9c795ea'
+native: null
+word:
+  en: '"Glissement" is the word in ethereum.org''s French glossary. We keep the English in brackets because
+    some French tutorials write "slippage".'
+  own: « Glissement » est le mot du glossaire français d’ethereum.org. Nous gardons l’anglais entre parenthèses,
+    car des tutoriels en français écrivent « slippage ».
+also:
+- slippage
+- glissement de prix
+definition: Le glissement (slippage) est la différence entre le prix que vous attendez pour un échange
+  et celui que vous obtenez.
+sections:
+- heading: Pourquoi il se produit
+  text:
+  - 'Du temps passe entre le moment où vous appuyez sur le bouton et celui où votre échange est exécuté.
+    D’autres échanges peuvent faire bouger le prix dans l’intervalle. Le vôtre le fait bouger aussi :
+    plus il est gros par rapport au pool, moins le prix est bon. Ce second effet s’appelle l’impact sur
+    le prix, et certains le comptent à part du glissement. [1][2]'
+- heading: Le réglage dans votre portefeuille
+  text:
+  - Les plateformes d’échange vous laissent choisir le glissement maximal que vous acceptez, par exemple
+    0,5 %. Si le prix devait être moins bon que cela, l’échange échoue et vous gardez vos jetons, mais
+    vous payez souvent quand même les frais de réseau. [4]
+- heading: Choisir une limite
+  text:
+  - Si elle est trop basse, votre échange risque d’échouer à répétition. Si elle est trop haute, des robots
+    peuvent vous prendre la différence avec une attaque sandwich. [3][4]
+links:
+  /topics/defi/exchanges: 'Guide : Exchanges et AMM'

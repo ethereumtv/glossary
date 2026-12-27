@@ -1,0 +1,50 @@
+term: Liquidation
+category: defi
+checked: '2026-12-27'
+definition: A liquidation is the forced sale of a borrower's collateral when it no longer safely covers the loan.
+sections:
+- heading: How it works
+  text:
+  - On most lending apps you deposit collateral worth more than you borrow. The app sets a limit on how large the
+    debt may be compared with the collateral. If the collateral falls in price, or the debt grows, you can cross
+    that limit. [1][2]
+  - On most apps, anyone may then repay some or all of your debt and take collateral in exchange, with a bonus.
+    The borrower pays for that bonus. [2]
+- heading: Why it exists
+  text:
+  - Lenders do not know who the borrowers are and cannot chase them. [1] Quick liquidations help make sure that
+    loans are paid back. Bots compete to do them within seconds. [2] If prices fall too fast, they can come too
+    late, and lenders lose money.
+- heading: How to avoid it
+  text:
+  - Borrow well below the limit, watch the price of your collateral, and add more or repay part of the loan before
+    you reach the limit.
+clip:
+  talk: lending-borrowing-defi-explained-jakub
+  title: Lending and Borrowing in DeFi Explained
+  speakers:
+  - Jakub (Finematics)
+  event: Finematics Educational Videos
+  date: '2020-11-16'
+  video: aTp9er6S73M
+  at: 255
+  until: 373
+  quote: The user who wants to borrow funds has to supply tokens in the form of collateral that is worth more than
+    the actual loan that they want to take.
+related:
+- oracle
+- flash-loan
+- liquidity-pool
+- smart-contract
+links:
+- label: 'Topic guide: Lending'
+  page: /topics/defi/lending
+- label: 'Topic guide: MEV'
+  page: /topics/protocol/mev
+sources:
+- title: Decentralized finance (DeFi)
+  publisher: ethereum.org
+  url: https://ethereum.org/defi/
+- title: Maximal extractable value (MEV)
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/mev/

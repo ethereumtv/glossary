@@ -1,0 +1,25 @@
+term: "Smart contract (contrato inteligente)"
+of: '6e0446cf4191'
+native: null
+word:
+  en: "This site keeps “smart contract” in Portuguese. ethereum.org says “contrato inteligente”, which means the same."
+  own: "Este site mantém “smart contract” em português. O ethereum.org diz “contrato inteligente”, que é a mesma coisa."
+also: ["contrato inteligente", "smart contract"]
+definition: "Um smart contract é um programa guardado no Ethereum que roda exatamente como foi escrito quando alguém o chama."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Quem desenvolve o programa escreve o código e o coloca na blockchain, onde ele recebe um endereço. A partir daí, qualquer pessoa pode enviar uma transação a ele. Todos os nós executam o mesmo código e chegam ao mesmo resultado, então nenhum computador sozinho consegue burlar as regras. Alguns contratos dão, sim, poderes especiais a um dono. [1][2]"
+- heading: "O que ele pode fazer"
+  text:
+  - "Ele pode guardar dinheiro, manter registros e seguir regras como “libere os fundos quando os dois lados estiverem de acordo”. Os tokens, as exchanges e os apps de empréstimo do Ethereum são smart contracts. [1]"
+- heading: "O que ele não pode fazer"
+  text:
+  - "Ele não pode começar sozinho nem consultar nada fora da blockchain. Precisa de alguém que o chame e de um oráculo que traga os fatos de fora. [2][3]"
+- heading: "O outro lado"
+  text:
+  - "Um código que roda exatamente como foi escrito também executa os próprios erros. Em geral, o código de um contrato já implantado não pode ser editado. Alguns são feitos para que os donos possam trocar o código por outro, e então você também precisa confiar nesses donos. [4]"
+quotes:
+  finematics-code-is-law-smart-contracts-explained-ethereum-defi: "Um smart contract é um pedaço de código que pode ser executado automaticamente e de forma determinística."
+links:
+  /topics/protocol/account-abstraction: "Guia do tema: Abstração de contas"

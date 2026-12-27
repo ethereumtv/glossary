@@ -1,0 +1,37 @@
+term: Limite de gas
+of: '845918ef512d'
+native: null
+word:
+  en: ethereum.org writes "limite de gaz". This site keeps "gas", the unit's name, so that it is not read
+    as the everyday word.
+  own: ethereum.org écrit « limite de gaz ». Ce site garde « gas », le nom de l’unité, pour qu’on ne le
+    confonde pas avec le mot courant.
+also:
+- limite de gaz
+- gas limit
+definition: La limite de gas est la quantité maximale de calcul qu’une transaction peut utiliser, ou qu’un
+  bloc entier peut contenir.
+sections:
+- heading: Pour une transaction
+  text:
+  - Le gas mesure le travail. Vous fixez une limite quand vous envoyez une transaction, et votre portefeuille
+    s’en charge normalement à votre place. Si le gas s’épuise pendant l’exécution, la transaction échoue
+    et ses changements sont annulés, mais vous payez quand même. Ce que vous n’utilisez pas vous est remboursé.
+    [1]
+- heading: Pour un bloc
+  text:
+  - La limite de gas par bloc plafonne le travail contenu dans chaque bloc, pour que des ordinateurs ordinaires
+    puissent suivre. Une limite plus haute laisse la place à plus de transactions, mais demande davantage
+    à chaque nœud. [2]
+- heading: Qui décide
+  text:
+  - 'Les validateurs. Chaque bloc ne peut relever ou abaisser la limite que d’un tout petit cran : un
+    grand changement n’a donc lieu que si beaucoup d’entre eux poussent dans le même sens. Depuis fin
+    2025, les logiciels clients d’Ethereum utilisent 60 millions par défaut. [2][3]'
+more:
+  eip-7935-set-default-gas-limit-60m: Ce qui pose problème quand la limite est trop basse, et quand elle
+    est trop haute.
+links:
+  /eips/eip-7935: 'EIP-7935 : 60 millions de gas'
+  /eips/eip-7825: 'EIP-7825 : une limite par transaction'
+  /topics/protocol/l1-scaling: 'Guide : Scalabilité du L1'

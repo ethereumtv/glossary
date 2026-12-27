@@ -1,0 +1,33 @@
+term: Réentrance
+of: 'ff0ba462aff7'
+native: null
+word:
+  en: The word in ethereum.org's French glossary.
+  own: C’est le mot du glossaire français d’ethereum.org.
+also:
+- attaque par réentrance
+- réentrée
+- reentrancy
+definition: La réentrance est un bug qui permet à un attaquant de rappeler un smart contract avant que
+  celui-ci ait fini de mettre à jour ses registres.
+sections:
+- heading: Comment ça marche
+  text:
+  - Imaginez un contrat qui vous verse votre solde et ne le remet à zéro qu’ensuite. Si l’argent est envoyé
+    à un autre contrat, celui-ci peut exécuter du code à la réception. Il redemande le solde, et le premier
+    contrat croit toujours que l’argent est dû. Cela se répète jusqu’à ce que le contrat soit vide. [1]
+- heading: Le cas célèbre
+  text:
+  - En 2016, un attaquant s’est servi de ce bug pour prendre 3,6 millions d’ETH à un projet appelé The
+    DAO. Ethereum a changé ses règles par un hard fork pour rendre l’argent. [1][2]
+- heading: Comment on s’en protège
+  text:
+  - En mettant d’abord les registres à jour et en n’envoyant l’argent qu’à la fin. Un verrou qui refuse
+    un second appel tant que le premier est en cours aide aussi. [1][3]
+- heading: Une forme plus discrète
+  text:
+  - Dans la réentrance en lecture seule, l’attaquant ne vide pas le contrat. Une autre application y lit
+    une valeur au mauvais moment et agit sur la base d’un chiffre faux.
+quotes:
+  read-only-reentrancy-novel-vulnerability-class-sachinoglou: L’exécution d’un smart contract est interrompue,
+    et l’état n’a pas été entièrement mis à jour.

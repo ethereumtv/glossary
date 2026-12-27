@@ -1,0 +1,39 @@
+term: Resistencia a la censura
+of: 'f2c4e0e260c8'
+native: null
+also:
+  - censorship resistance
+definition: >-
+  La resistencia a la censura significa que es muy difícil mantener fuera de la cadena durante mucho tiempo
+  una transacción válida que paga la comisión vigente, la envíe quien la envíe.
+sections:
+  - heading: Cómo la consigue Ethereum
+    text:
+      - >-
+        Cada 12 segundos se elige un nuevo validador para proponer un bloque. Si uno deja fuera tu
+        transacción, el siguiente puede incluirla. Para excluirla de forma permanente haría falta controlar
+        más de la mitad de todo el ETH en staking. Un grupo así podría negarse a construir sobre cualquier
+        bloque que la incluyera. [1][2]
+  - heading: Dónde flaquea
+    text:
+      - >-
+        La mayoría de los validadores compra sus bloques a un número reducido de constructores especializados.
+        Si todos ellos pasan por alto una transacción, puede esperar mucho más de lo debido. [3]
+  - heading: Qué se propone
+    text:
+      - >-
+        Las listas de inclusión, descritas en EIP-7805, permitirían que varios validadores por slot hicieran
+        una lista de las transacciones que han visto. Si las transacciones de un bloque ignoraran las listas
+        sin un buen motivo, la red no construiría sobre él. [3]
+current: >-
+  En diciembre de 2026, los desarrolladores dejaron las listas de inclusión fuera de la actualización
+  planificada Hegotá. No están programadas en ninguna actualización. [4]
+quotes:
+  134-ethereum-uncensored-justin-drake-bankless: >-
+    La resistencia a la censura es la idea de que las transacciones que son válidas y pagan sus comisiones
+    deberían incluirse en la cadena.
+more:
+  introduction-cryptoeconomics-vitalik-buterin: Por qué es difícil demostrar la censura, contado por la persona que inició Ethereum.
+links:
+  /eips/eip-7805: 'EIP-7805: listas de inclusión'
+  /topics/protocol/mev: 'Guía temática: MEV'

@@ -1,0 +1,49 @@
+term: Slippage
+category: defi
+checked: '2026-12-27'
+definition: Slippage is the difference between the price you expect for a trade and the price you get.
+sections:
+- heading: Why it happens
+  text:
+  - 'Time passes between the moment you press the button and the moment your trade goes through. Other trades can
+    move the price in between. Your own trade moves it too: the larger it is compared with the pool, the worse the
+    price becomes. That second effect is called price impact, and some people count it apart from slippage. [1][2]'
+- heading: The setting in your wallet
+  text:
+  - Exchanges let you choose the most slippage you accept, for example 0.5%. If the price would be worse than that,
+    the trade fails and you keep your tokens, though you often still pay the network fee. [4]
+- heading: Choosing a limit
+  text:
+  - Too low, and your trade may keep failing. Too high, and bots can take the difference from you with a sandwich
+    attack. [3][4]
+clip:
+  talk: impact-slippage-dexes-gonella
+  title: The impact of slippage in DEXes
+  speakers:
+  - Theo Gonella
+  event: DeFi Day at Devconnect Amsterdam 2022
+  date: '2022-04-25'
+  video: 6Gdfyvs29pI
+  at: 120
+  until: 192
+related:
+- sandwich-attack
+- liquidity-pool
+- impermanent-loss
+- mempool
+links:
+- label: 'Topic guide: Exchanges'
+  page: /topics/defi/exchanges
+sources:
+- title: How Uniswap works
+  publisher: Uniswap documentation
+  url: https://github.com/Uniswap/docs/blob/main/content/get-started/concepts/how-uniswap-works.mdx
+- title: Glossary
+  publisher: Uniswap documentation
+  url: https://github.com/Uniswap/docs/blob/main/content/get-started/concepts/glossary.mdx
+- title: Maximal extractable value (MEV)
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/mev/
+- title: Glossary
+  publisher: ethereum.org
+  url: https://ethereum.org/glossary/

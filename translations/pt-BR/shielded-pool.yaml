@@ -1,0 +1,22 @@
+term: "Pool blindado"
+of: '3f0e9dafb5d4'
+native: null
+also: ["shielded pool", "pool de privacidade", "mixer"]
+definition: "Um pool blindado é um caixa comum de fundos que esconde de qual depósito veio um saque."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Muitas pessoas põem dinheiro no mesmo contrato. Para retirar o seu, você apresenta uma prova de conhecimento zero. Ela mostra que um dos depósitos é seu, sem dizer qual. Um código de uso único, chamado anulador (nullifier), impede que alguém saque o mesmo depósito duas vezes. [1][2]"
+- heading: "O que o torna privado"
+  text:
+  - "A multidão. Se o pool tem dez depósitos parecidos e nada mais entrega você, um observador tem uma chance em dez de acertar. Com dez mil, um palpite às cegas não vale quase nada. [1]"
+- heading: "O que pode entregar você"
+  text:
+  - "Sacar um valor incomum, sacar logo depois de depositar ou mandar o dinheiro de volta para uma carteira com o seu histórico pode revelar a ligação."
+- heading: "Como deixar de fora o dinheiro roubado"
+  text:
+  - "Alguns modelos também pedem que você prove que seu dinheiro vem de um conjunto aprovado de depósitos. Eles costumam ser chamados de pools de privacidade (privacy pools). [2]"
+current: "Em dezembro de 2026, a Ethereum Foundation disse que a BN254, uma curva por trás das provas de muitos desses pools, deve ser tratada como insegura. Ela aconselhou quem tem dinheiro no Tornado Cash a sacá-lo com calma. Se você usa outro pool, veja o que a equipe dele diz. [3]"
+links:
+  /topics/privacy/private-transactions: "Guia do tema: Transações privadas"
+  /topics/privacy/zk-proofs: "Guia do tema: Provas ZK"

@@ -1,0 +1,61 @@
+term: Shielded pool
+category: privacy
+checked: '2026-12-27'
+also:
+- privacy pool
+- mixer
+definition: A shielded pool is a shared pot of funds that hides which deposit a withdrawal came from.
+sections:
+- heading: How it works
+  text:
+  - Many people put money in the same contract. To take yours out, you give a zero-knowledge proof. It shows that
+    you own one of the deposits without saying which. A one-time code, called a nullifier, stops anyone from withdrawing
+    the same deposit twice. [1][2]
+- heading: What makes it private
+  text:
+  - The crowd does. If the pool holds ten similar deposits and nothing else gives you away, an observer has a one
+    in ten chance of guessing right. With ten thousand, a blind guess is almost worthless. [1]
+- heading: What can give you away
+  text:
+  - Withdrawing an unusual amount, withdrawing right after you deposit, or sending the money back to a wallet with
+    your history can reveal the link.
+- heading: Keeping out stolen money
+  text:
+  - Some designs also ask you to prove that your money comes from an approved set of deposits. These are often called
+    privacy pools. [2]
+current:
+  text: In December 2026, the Ethereum Foundation said that BN254, a curve behind the proofs of many such pools,
+    should be treated as insecure. It advised people with money in Tornado Cash to withdraw it calmly. If you use
+    another pool, check what its team says. [3]
+  review_by: '2027-01-26'
+clip:
+  talk: zk-whiteboard-sessions-module-sixteen-multi-asset-shielded
+  title: 'ZK Whiteboard Sessions – Module Sixteen: Multi-Asset Shielded Pools'
+  speakers:
+  - Joe Bebel
+  - Bobbin Threadbare
+  event: Zero Knowledge
+  date: '2022-11-22'
+  video: r25azD2MFnI
+  at: 45
+  until: 87
+related:
+- stealth-address
+- snark
+- trusted-setup
+- merkle-tree
+links:
+- label: 'Topic guide: Private transactions'
+  page: /topics/privacy/private-transactions
+- label: 'Topic guide: ZK proofs'
+  page: /topics/privacy/zk-proofs
+sources:
+- title: Privacy apps on Ethereum
+  publisher: ethereum.org
+  url: https://ethereum.org/latest/privacy-apps-on-ethereum/
+- title: Privacy on Ethereum
+  publisher: ethereum.org
+  url: https://ethereum.org/privacy/ethereum/
+- title: BN254 security warning
+  publisher: Ethereum Foundation blog
+  url: https://blog.ethereum.org/2026/12/06/bn254-security-warning

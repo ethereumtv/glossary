@@ -1,0 +1,69 @@
+term: Finalidad
+of: '5fa97ef39072'
+native: null
+word:
+  en: >-
+    The word ethereum.org uses. In everyday Spanish "finalidad" also means purpose, so a first mention may
+    need a few words of context.
+  own: >-
+    Es la palabra de ethereum.org. En el lenguaje corriente, «finalidad» también significa propósito, así que
+    conviene dar algo de contexto la primera vez.
+also:
+  - finality
+definition: >-
+  La finalidad es el momento a partir del cual un bloque, con todas sus transacciones, ya no se puede cambiar.
+  En condiciones normales, solo podrían deshacerlo validadores que sumen al menos un tercio de todo el ETH en
+  staking y que incumplan las reglas.
+note: En Ethereum, un bloque pasa a ser definitivo unos 16 minutos después de añadirse.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Ethereum añade bloques cada 12 segundos. Uno muy reciente todavía puede reemplazarse si la red se
+        decanta por otra versión de los hechos. [1]
+      - >-
+        Para zanjar la cuestión, los validadores votan *puntos de control*, los bloques que marcan el inicio
+        de cada época. Un punto de control respaldado por dos tercios de todo el ETH en staking queda
+        *justificado*. Cuando el siguiente también se justifica, el primero queda *finalizado*, y con él todos
+        los bloques anteriores. [1][2][3]
+    figure: finality-epochs
+  - heading: Por qué no se puede deshacer
+    text:
+      - >-
+        En condiciones normales, dos bloques contradictorios solo pueden llegar a ser definitivos los dos si
+        al menos un tercio del ETH en staking vota por los dos. Votar dos veces incumple las reglas, y
+        Ethereum está diseñado para destruir ese ETH. La excepción es una división de la red que dure semanas:
+        en ese caso, cada lado podría alcanzar la finalidad sin el otro. [1][6]
+  - heading: Cuando la finalidad se detiene
+    text:
+      - >-
+        Si se desconectan validadores con más de un tercio del ETH en staking, los votos ya no llegan a dos
+        tercios. Siguen llegando bloques, pero ninguno pasa a ser definitivo. Ocurrió dos veces en mayo de
+        2023, durante unos 25 minutos y alrededor de una hora. [1][4]
+      - >-
+        Tras más de cuatro épocas sin finalidad, los validadores inactivos empiezan a perder ETH mucho más
+        rápido, hasta que los activos vuelven a sumar dos tercios. [2]
+  - heading: ¿Confirmada o definitiva?
+    text:
+      - >-
+        Una billetera puede decir que una transacción está confirmada en cuanto entra en un bloque. Para la
+        mayoría de las apps, con eso casi basta. Que sea definitiva es una garantía mayor, y vale la pena
+        esperarla cuando hay mucho dinero en juego.
+current: >-
+  Una propuesta en borrador, EIP-8453, rediseñaría la forma en que Ethereum se pone de acuerdo sobre los
+  bloques, en parte para alcanzar antes la finalidad. Seguía en revisión el 27 de diciembre de 2026. [5]
+quotes:
+  ethereum-30-minutes-buterin-2022: >-
+    Si más de dos tercios de los validadores están en línea y son honestos, entonces, después de dos épocas
+    […], un bloque se finaliza y ese bloque ya no se puede revertir.
+quote_note: Habla de número de validadores para simplificar. La regla cuenta el ETH que tienen en staking.
+more:
+  beacon-chain-finality-issue-bullish-eth-chat-more-daily-gwei: >-
+    De qué te protege la finalidad, en palabras sencillas, al día siguiente de que Ethereum la perdiera
+    durante 25 minutos.
+  ethereum-protocol-101-first-principles-future-vitale: Los dos votos y los puntos de control, paso a paso.
+  from-16-minutes-to-seconds-a-roadmap-to-fast-finality-on-ethereum: Por qué hoy tarda 16 minutos y cómo esperan los investigadores reducirlo a segundos.
+links:
+  /topics/protocol/consensus: 'Tema: Consenso'
+  /topics/protocol/staking: 'Guía temática: Staking y validadores'
+  /upgrades/the-merge: 'Actualización: The Merge'

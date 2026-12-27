@@ -1,0 +1,66 @@
+term: Block builder
+category: consensus
+checked: '2026-12-27'
+also:
+- builder
+definition: A block builder is a specialist that puts transactions together into a block and bids to have the validator
+  whose turn it is propose that block.
+sections:
+- heading: Why builders exist
+  text:
+  - The order of transactions in a block can be worth money, which is known as MEV. Finding the most valuable order
+    takes fast software and good connections. A builder does that work, so a validator does not have to. [1][2]
+- heading: How it works
+  text:
+  - Builders collect transactions from the public mempool and from private channels, and assemble the most profitable
+    block they can. Each then offers the proposer a payment for using its block. The proposer picks one, usually
+    the highest bid. [1][2]
+- heading: The risk
+  text:
+  - A few large builders can end up making most blocks, which gives them influence over what gets in. Inclusion
+    lists are one proposed answer. Validators would name waiting transactions, and a block would have to include
+    the valid ones that fit. Ethereum does not have this today. [3]
+clip:
+  talk: proposer-builder-separation-payment-order-flows-a16z
+  title: Proposer-Builder Separation, payment for order flows, and centralization with Agostino Capponi
+  speakers:
+  - Agostino Capponi
+  event: a16z crypto
+  date: '2024-10-25'
+  video: bXxmvo0qpis
+  at: 505
+  until: 568
+more:
+- kind: deeper
+  why: How builders bid against each other for the same block.
+  talk: one-block-one-batch-examining-potential-frequent-george
+  title: 'One Block, One Batch: Examining the Potential of Frequent Batch Auctions in Ethereum by Anna George'
+  speakers:
+  - Anna George
+  event: Devcon 6
+  date: '2022-10-11'
+  video: qSdE4LrPjG0
+  at: 199
+related:
+- proposer-builder-separation
+- mempool
+- censorship-resistance
+- sandwich-attack
+- validator
+links:
+- label: 'Topic guide: MEV'
+  page: /topics/protocol/mev
+- label: 'EIP-7732: builders inside the protocol'
+  page: /eips/eip-7732
+- label: 'EIP-7805: inclusion lists'
+  page: /eips/eip-7805
+sources:
+- title: Maximal extractable value (MEV)
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/mev/
+- title: Proposer-builder separation
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/pbs/
+- title: 'EIP-7805: Fork-choice enforced Inclusion Lists (FOCIL)'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-7805

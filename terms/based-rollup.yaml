@@ -1,0 +1,67 @@
+term: Based rollup
+category: scaling
+checked: '2026-12-27'
+also:
+- L1-sequenced rollup
+definition: A based rollup lets the validators who propose Ethereum's blocks, with their builders, decide the order
+  of its transactions. It has no sequencer of its own.
+sections:
+- heading: How it works
+  text:
+  - Most rollups rely on a sequencer, an operator that puts transactions in order. A based rollup leaves that job
+    to Ethereum. Whoever proposes the next Ethereum block can include the rollup's next block in it, without asking
+    permission. [1]
+- heading: What it gains
+  text:
+  - In the basic design, ordering keeps working as long as Ethereum does, and inherits its decentralization and
+    much of its resistance to censorship. There is no single sequencer that can go offline or shut you out. A rollup
+    that adds approved operators gives up part of this. Other parts of the rollup, such as its proofs, can still
+    fail. [1]
+- heading: What it gives up
+  text:
+  - The rollup gives up income from ordering transactions, because that value goes to Ethereum. [1]
+  - Confirmations also follow Ethereum's 12-second blocks, unless the rollup adds preconfirmations, which are promises
+    made before a block exists. Taiko, a based rollup, added them in 2025 with a short list of approved operators,
+    so some trust came back. [2][3]
+clip:
+  talk: ethereums-goldilocks-zone-blob-discussion-more-daily-gwei
+  title: 'Ethereum''s goldilocks zone, Blob discussion and more - The Daily Gwei Refuel #804 - Ethereum Updates'
+  speakers:
+  - Anthony Sassano
+  event: The Daily Gwei
+  date: '2024-10-19'
+  video: 52JOq8l3C5k
+  at: 1649
+  until: 1690
+  quote: 'The simplest terms: a based rollup is a rollup that uses the Ethereum L1 validator network for its sequencing.'
+more:
+- kind: deeper
+  why: How one team built it, and what "no sequencer" means in practice.
+  talk: taiko-based-boosted-rollups-explainer-rollup
+  title: Taiko Based Boosted Rollups Explainer
+  speakers: []
+  event: The Rollup
+  date: '2023-12-22'
+  video: ViWEGQXeTew
+  at: 1319
+related:
+- rollup
+- sequencer
+- preconfirmation
+- censorship-resistance
+- slot
+links:
+- label: 'Topic guide: Bridging and interoperability'
+  page: /topics/layer-2/interop
+- label: 'EIP-7917: a fixed proposer schedule'
+  page: /eips/eip-7917
+sources:
+- title: 'Based rollups: superpowers from L1 sequencing'
+  publisher: Ethereum Research forum
+  url: https://ethresear.ch/t/based-rollups-superpowers-from-l1-sequencing/15016
+- title: Based preconfirmations
+  publisher: Ethereum Research forum
+  url: https://ethresear.ch/t/based-preconfirmations/17353
+- title: Taiko activates preconfirmations, August 2025
+  publisher: The Block
+  url: https://www.theblock.co/post/366499/based-rollup-taiko-activates-preconfirmations-to-speed-up-its-layer-2-transactions

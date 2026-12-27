@@ -1,0 +1,22 @@
+term: "Multisig"
+of: '808b12328c10'
+native: null
+word:
+  en: "ethereum.org also uses “multisig” in Portuguese. It is short for “multi-signature”, several signatures."
+  own: "O ethereum.org também usa “multisig” em português. É a abreviação de “multi-signature”: várias assinaturas."
+also: ["carteira multisig", "carteira multiassinatura"]
+definition: "Uma multisig é uma carteira que exige várias chaves para aprovar uma transação."
+sections:
+- heading: "Como funciona"
+  text:
+  - "Você escolhe os donos e quantos deles precisam concordar, por exemplo, três de cinco. Um dono propõe uma transação, e os outros a aprovam. Quando há aprovações suficientes, ela pode ser executada. No Ethereum, uma multisig é um smart contract que faz cumprir essa regra. [1][2]"
+- heading: "Por que usar uma"
+  text:
+  - "Com uma configuração como três de cinco, uma única chave perdida ou roubada não basta para perder o dinheiro. Empresas, equipes e DAOs usam multisigs para que ninguém possa mover os fundos sozinho. [1]"
+- heading: "O que ela não resolve"
+  text:
+  - "Todos os donos podem receber a mesma informação falsa. Se um número suficiente deles aprovar uma transação sem conferir o que ela faz, a multisig vai executá-la. Guardar todas as chaves no mesmo lugar também anula a vantagem."
+quotes:
+  ethereum-next-decade-buterin: "Multisig basicamente quer dizer que você tem sete chaves, ou tem um certo número de chaves, e precisa de, por exemplo, quatro delas para fazer qualquer coisa."
+links:
+  /topics/wallets: "Tema: Carteiras"

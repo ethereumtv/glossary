@@ -1,0 +1,67 @@
+term: Proof of stake
+category: consensus
+checked: '2026-12-27'
+also:
+- PoS
+definition: Proof of stake is the system in which validators lock up ETH to secure Ethereum, and can lose it if
+  they cheat.
+sections:
+- heading: How it works
+  text:
+  - To run your own validator, you deposit at least 32 ETH. People with less can join a staking pool. Every 12 seconds
+    one validator is chosen at random to propose a block, and others vote on it. Honest work earns ETH. Certain
+    kinds of cheating destroy part of the deposit. [1]
+- heading: Why it is secure
+  text:
+  - An attacker would need control of a huge amount of staked ETH. In normal conditions, reversing a final block
+    takes conflicting votes from at least a third of it, and the rules are built to destroy that stake. [1]
+- heading: Before that
+  text:
+  - Until 15 September 2022, Ethereum used proof of work, where computers competed by using electricity. The switch,
+    called The Merge, cut the network's energy use by about 99.95%. [1][2]
+current:
+  text: From 7 January 2027, the automatic penalty for conflicting votes, called slashing, is due to be switched off for a time, under
+    EIP-8560. [3]
+  review_by: '2027-01-26'
+clip:
+  talk: intro-eth2-staking-beginners-superphiz
+  title: '''Intro to Eth2 & Staking for Beginners'' - Superphiz'
+  speakers:
+  - Superphiz
+  event: ETHOnline 2020
+  date: '2020-10-01'
+  video: tpkpW031RCI
+  at: 233
+  until: 287
+more:
+- kind: start
+  why: How to become a validator, and what stake pools are for.
+  talk: ethereum-30-minutes-buterin-2022
+  title: Ethereum in 30 minutes
+  speakers:
+  - Vitalik Buterin
+  event: Devcon 6
+  date: '2022-10-11'
+  video: UihMqcj-cqc
+  at: 1332
+related:
+- validator
+- slashing
+- finality
+- solo-staking
+- attestation
+links:
+- label: 'Topic guide: Staking & Validators'
+  page: /topics/protocol/staking
+- label: 'Upgrade: The Merge'
+  page: /upgrades/the-merge
+sources:
+- title: Proof-of-stake (PoS)
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/pos/
+- title: The Merge
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/merge/
+- title: 'EIP-8560: Temporarily Disable Attester Slashings'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-8560

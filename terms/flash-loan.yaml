@@ -1,0 +1,65 @@
+term: Flash loan
+category: defi
+checked: '2026-12-27'
+definition: A flash loan is a loan without collateral that must be repaid within the same transaction. If it is
+  not, the whole transaction is cancelled, as if the loan had never happened.
+sections:
+- heading: How it works
+  text:
+  - If a transaction on Ethereum fails partway, everything it did is undone, although the sender still pays the
+    gas fee. [4] A flash loan uses that rule. One transaction borrows the money, does something with it and pays
+    it back with a fee, if there is one. If the money is missing at the end, everything is undone. The lender does
+    not need to know who you are. [1][2]
+- heading: What it is used for
+  text:
+  - A typical use is buying a token where it is cheap and selling it where it is dear, in one step. It takes a smart
+    contract to do it, so most people never use one directly. [1][2]
+- heading: The risk
+  text:
+  - A flash loan lets anyone with the right smart contract hold a very large sum for a moment. Attackers have used
+    that to push the price in one market and trick an app that trusted it. The weakness is in the app, not in the
+    loan. [3]
+clip:
+  talk: borrow-millions-no-collateral-flash-loans-explained-jakub
+  title: Borrow Millions With No Collateral? Flash Loans Explained
+  speakers:
+  - Jakub (Finematics)
+  event: Finematics Educational Videos
+  date: '2020-10-12'
+  video: mCJUhnXQ76s
+  at: 18
+  until: 78
+  quote: A flash loan has to be borrowed and repaid within the same blockchain transaction.
+more:
+- kind: start
+  why: A one-sentence definition, before research on how such attacks are found.
+  talk: automated-flash-loan-attack-synthesis-derka
+  title: Automated Flash Loan Attack Synthesis
+  speakers:
+  - Martin Derka
+  event: DeFi Security Summit 2023
+  date: '2023-07-14'
+  video: e6VR7Rv-jiY
+  at: 47
+related:
+- oracle
+- liquidity-pool
+- liquidation
+- smart-contract
+- reentrancy
+links:
+- label: 'Topic guide: Lending'
+  page: /topics/defi/lending
+sources:
+- title: Decentralized finance (DeFi)
+  publisher: ethereum.org
+  url: https://ethereum.org/defi/
+- title: 'ERC-3156: Flash Loans'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-3156
+- title: Smart contract security
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/smart-contracts/security/
+- title: Gas and fees
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/gas/

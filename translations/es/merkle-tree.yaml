@@ -1,0 +1,36 @@
+term: Árbol de Merkle
+of: '04773ba005a2'
+native: null
+also:
+  - Merkle tree
+  - árbol de hashes
+definition: >-
+  Un árbol de Merkle resume un gran conjunto de datos en un único valor corto, llamado raíz, de modo que se
+  puede demostrar que un elemento pertenece al conjunto.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Cada elemento se convierte en una huella corta, llamada hash. Los hashes se unen de dos en dos y se
+        les vuelve a calcular el hash, nivel tras nivel, hasta que queda uno solo. Esa es la raíz. Si cambia
+        cualquier elemento, cambia también la raíz. [1]
+  - heading: Demostrar un solo elemento
+    text:
+      - >-
+        Para demostrar que un elemento está en el conjunto, solo hacen falta el elemento y un hash por nivel.
+        Con un millón de elementos, son unos 20 hashes. Cualquiera que conozca la raíz puede comprobarlo. [1]
+  - heading: Dónde lo usa Ethereum
+    text:
+      - >-
+        Cada bloque queda ligado a todas las cuentas y saldos mediante la raíz de una estructura parecida, el
+        árbol Patricia de Merkle. [2] Las apps también usan árboles de Merkle. Por ejemplo, un contrato puede
+        guardar solo la raíz de una larga lista de direcciones, mientras la lista en sí se conserva en otro
+        lugar. [1]
+quotes:
+  ethereum-30-minutes-buterin-2022: >-
+    Un árbol de Merkle es como una estructura de datos que te permite crear un solo objeto pequeño que queda
+    ligado a una gran cantidad de objetos.
+more:
+  securely-building-verifying-merkle-trees-solidity-garcia: Cómo construir uno y comprobarlo dentro de un smart contract.
+links:
+  /topics/privacy/zk-proofs: 'Guía temática: Pruebas ZK'

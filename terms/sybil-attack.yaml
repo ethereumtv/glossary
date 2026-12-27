@@ -1,0 +1,51 @@
+term: Sybil attack
+category: security
+checked: '2026-12-27'
+definition: A Sybil attack is when one person pretends to be many, to gain influence in a system that counts people.
+sections:
+- heading: How it works
+  text:
+  - Creating accounts on a blockchain costs almost nothing, so one person can have thousands. Any system that gives
+    each account a vote, a reward or a share is then easy to cheat. [1]
+- heading: Where you see it
+  text:
+  - Votes and donation rounds are common targets. One person poses as many supporters. [1]
+- heading: How it is prevented
+  text:
+  - One way is to give power for something costly, and not for each account. Ethereum weighs staked ETH, so splitting
+    3,200 ETH across a hundred validators brings no extra power. [2]
+  - Another way is to ask for some proof that you are a single real person, such as an identity check or links to
+    accounts with a long history. [1] These methods can cost people some privacy, or shut some of them out.
+clip:
+  talk: 1-human-1-vote-money-legos-more-democratic-daos-by-owocki
+  title: 1 Human 1 Vote Money Legos 🔜 More Democratic DAOs 🧱🤝✨ by Kevin Owocki | Devcon Bogotá
+  speakers:
+  - Kevin Owocki
+  event: Devcon 6
+  date: '2022-10-11'
+  video: TRoO5fD7TI4
+  at: 93
+  until: 100
+more:
+- kind: start
+  why: The problem in one sentence, from a conversation on how to decentralize.
+  talk: ethereum-bitcoin-how-decentralize-buitink-hoskinson
+  title: Ethereum, Bitcoin and how to decentralize everything
+  speakers:
+  - Charles Hoskinson
+  - Paul Buitink
+  event: De Week van Bitcoin
+  date: '2015-03-12'
+  video: -UT3OZySRcA
+  at: 1230
+related:
+- quadratic-funding
+- proof-of-stake
+- validator
+sources:
+- title: Decentralized identity
+  publisher: ethereum.org
+  url: https://ethereum.org/decentralized-identity/
+- title: Consensus mechanisms
+  publisher: ethereum.org
+  url: https://ethereum.org/developers/docs/consensus-mechanisms/

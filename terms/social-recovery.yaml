@@ -1,0 +1,63 @@
+term: Social recovery
+category: wallets
+checked: '2026-12-27'
+definition: Social recovery is a way to get back into a wallet with the help of people or devices you chose in advance.
+sections:
+- heading: How it works
+  text:
+  - You use the wallet with one key, as usual. You also name guardians, such as friends, a second phone or a company.
+    If you lose the key, enough of them can together set a new one, for example three of five. [1]
+- heading: What guardians can do
+  text:
+  - If the rule needs more than one guardian, none of them can act alone. But enough of them acting together can
+    replace your key with their own and take it. That is why the choice matters. [1]
+- heading: What you need
+  text:
+  - On Ethereum, social recovery usually runs on a smart contract, which enforces the rule. An ordinary account
+    can add such code, but its old key keeps full control. [2][3]
+- heading: Choosing guardians
+  text:
+  - Pick people from different parts of your life who do not know each other, so that they cannot easily plot together.
+    You can change guardians later, usually after a delay. [1]
+clip:
+  talk: vitalik-buterin-social-recovery-layer-2-wallets-bankless
+  title: 'Vitalik Buterin: Social Recovery and Layer 2 Wallets'
+  speakers:
+  - Vitalik Buterin
+  event: Bankless
+  date: '2021-02-03'
+  video: 3v4gWgTX5hU
+  at: 368
+  until: 408
+more:
+- kind: deeper
+  why: A newer talk on recovery for smart accounts, with a proposed standard.
+  talk: social-recovery-ibragimov
+  title: Social Recovery
+  speakers:
+  - Rasul Ibragimov
+  event: Cyber Academy x cp0x Buenos Aires 2025
+  date: 2025-11
+  video: 6kadvYOaGdk
+  at: 10
+related:
+- seed-phrase
+- multisig
+- passkey
+- smart-contract
+- paymaster
+links:
+- label: 'Topic guide: Account abstraction'
+  page: /topics/protocol/account-abstraction
+- label: 'Topic: Wallets'
+  page: /topics/wallets
+sources:
+- title: Why we need wide adoption of social recovery wallets
+  publisher: Vitalik Buterin
+  url: https://vitalik.eth.limo/general/2021/01/11/recovery.html
+- title: Account abstraction
+  publisher: ethereum.org
+  url: https://ethereum.org/roadmap/account-abstraction/
+- title: 'EIP-7702: Set code for EOAs'
+  publisher: Ethereum Improvement Proposals
+  url: https://eips.ethereum.org/EIPS/eip-7702

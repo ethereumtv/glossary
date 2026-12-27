@@ -1,0 +1,39 @@
+term: Pérdida impermanente
+of: '73446b72a857'
+native: null
+word:
+  en: >-
+    The name ETHGlossary and our own guides use. "Impermanente" is a formal word for something that does not
+    last.
+  own: >-
+    Es el nombre que usan ETHGlossary y nuestras guías. «Impermanente» es una palabra culta para lo que no
+    dura.
+also:
+  - impermanent loss
+  - pérdida por divergencia
+definition: >-
+  La pérdida impermanente es la diferencia entre poner dos tokens en un pool de intercambio y limitarse a
+  conservarlos, cuando sus precios se separan.
+sections:
+  - heading: Cómo funciona
+    text:
+      - >-
+        Un pool permite intercambiar un token por el otro. Cuando uno sube de precio, quienes operan lo sacan
+        del pool y dejan el más barato. Acabas con más del token que se quedó atrás y con menos del que subió.
+        [1][2]
+  - heading: Un ejemplo
+    text:
+      - >-
+        Aportas tokens por valor de 100 dólares, la mitad en ETH y la mitad en una stablecoin vinculada al
+        dólar. Después, el ETH duplica su precio. Si los hubieras conservado, tendrías 150 dólares. En un pool
+        estándar tienes unos 141, sin contar las comisiones. La diferencia es de alrededor del 5,7 %. [3]
+  - heading: Por qué «impermanente»
+    text:
+      - >-
+        Si los precios vuelven al punto de partida, la diferencia desaparece. Si retiras tus tokens antes, la
+        pérdida es real. Las comisiones de los intercambios pueden compensarla, pero nada lo garantiza. [3]
+more:
+  liquidity-provision-automated-market-making-ciamac-a16z: Cómo la miden los investigadores y qué deja fuera la definición habitual.
+links:
+  /topics/defi/exchanges: 'Guía temática: Exchanges y AMM'
+  /topics/defi/yield: 'Guía temática: Rendimiento y vaults'

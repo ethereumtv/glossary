@@ -1,0 +1,37 @@
+term: "Finalidade"
+of: '5fa97ef39072'
+native: null
+word:
+  en: "The word ethereum.org uses. In everyday Portuguese, “finalidade” also means purpose, so a first mention may need a few words of context."
+  own: "É a palavra do ethereum.org. No dia a dia, “finalidade” também quer dizer “propósito”: uma primeira menção pode pedir algumas palavras de contexto."
+also: ["finality"]
+definition: "Finalidade é o momento a partir do qual um bloco, com todas as suas transações, não pode mais ser alterado. Em condições normais, para desfazê-lo, validadores com pelo menos um terço de todo o ETH em staking teriam de violar as regras."
+note: "No Ethereum, um bloco se torna final cerca de 16 minutos depois de ser adicionado."
+sections:
+- heading: "Como funciona"
+  text:
+  - "O Ethereum adiciona blocos a cada 12 segundos. Um bloco muito recente ainda pode ser substituído se a rede ficar com outra versão dos fatos. [1]"
+  - "Para encerrar a questão, os validadores votam em *pontos de verificação* (checkpoints), os blocos que marcam o início de cada época. Um ponto de verificação apoiado por dois terços de todo o ETH em staking fica *justificado*. Quando o seguinte também é justificado, o primeiro se torna *finalizado*, assim como todos os blocos anteriores a ele. [1][2][3]"
+  figure: finality-epochs
+- heading: "Por que não dá para desfazer"
+  text:
+  - "Em condições normais, dois blocos em conflito só podem ambos se tornar finais se pelo menos um terço do ETH em staking votar nos dois. Votar duas vezes viola as regras, e o Ethereum foi projetado para destruir esse ETH. A exceção é uma divisão da rede que dure semanas: nesse caso, cada lado poderia chegar à finalidade sem o outro. [1][6]"
+- heading: "Quando a finalidade para"
+  text:
+  - "Se validadores com mais de um terço do ETH em staking ficarem offline, os votos deixam de chegar a dois terços. Os blocos continuam vindo, mas nenhum se torna final. Isso aconteceu duas vezes em maio de 2023, por cerca de 25 minutos e por cerca de uma hora. [1][4]"
+  - "Depois de mais de quatro épocas sem finalidade, os validadores inativos começam a perder ETH muito mais rápido, até que os ativos voltem a somar dois terços. [2]"
+- heading: "Confirmada ou final?"
+  text:
+  - "Uma carteira pode dizer que uma transação está confirmada assim que ela entra em um bloco. Para a maioria dos apps, isso praticamente basta. Final é uma garantia mais forte, que vale a espera quando há muito dinheiro em jogo."
+current: "Uma proposta em rascunho, a EIP-8453, reformularia o modo como o Ethereum chega a um acordo sobre os blocos, em parte para alcançar a finalidade mais cedo. Ela ainda estava em análise em 27 de dezembro de 2026. [5]"
+quotes:
+  ethereum-30-minutes-buterin-2022: "Se mais de dois terços dos validadores estiverem online e forem honestos, então depois de duas épocas […] um bloco é finalizado, e esse bloco não pode ser revertido."
+quote_note: "Ele conta os validadores para simplificar. A regra conta o ETH que eles têm em staking."
+more:
+  beacon-chain-finality-issue-bullish-eth-chat-more-daily-gwei: "Do que a finalidade protege você, em palavras simples, um dia depois de o Ethereum ficar 25 minutos sem ela."
+  ethereum-protocol-101-first-principles-future-vitale: "Os dois votos e os pontos de verificação, passo a passo."
+  from-16-minutes-to-seconds-a-roadmap-to-fast-finality-on-ethereum: "Por que hoje leva 16 minutos e como pesquisadores esperam chegar a segundos."
+links:
+  /topics/protocol/consensus: "Tema: Consenso"
+  /topics/protocol/staking: "Guia do tema: Staking e validadores"
+  /upgrades/the-merge: "Atualização: The Merge"

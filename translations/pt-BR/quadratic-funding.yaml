@@ -1,0 +1,15 @@
+term: "Financiamento quadrático"
+of: '923e5a5b81ec'
+native: null
+also: ["quadratic funding", "QF"]
+definition: "O financiamento quadrático é uma forma de dividir um fundo de contrapartida que dá mais peso ao número de doadores do que ao tamanho das doações."
+sections:
+- heading: "Como funciona"
+  text:
+  - "As pessoas doam para os projetos de que gostam. Depois, um fundo à parte, bancado por patrocinadores, acrescenta mais dinheiro. Para calcular a divisão, tire a raiz quadrada de cada doação a um projeto, some as raízes e eleve o total ao quadrado. Em seguida, subtraia as próprias doações. Quanto maior o que sobra, maior a parte do projeto no fundo. [1]"
+- heading: "Um exemplo"
+  text:
+  - "Um projeto recebe 100 dólares de uma pessoa. Outro recebe 1 dólar de cada uma de 100 pessoas. Os dois arrecadaram 100 dólares. A fórmula dá ao primeiro uma pontuação de 100 e ao segundo, de 10.000. Subtraídos os 100 dólares que cada um arrecadou, sobram 0 e 9.900. Todo o dinheiro da contrapartida vai para o segundo."
+- heading: "O ponto fraco"
+  text:
+  - "Vale a pena fingir ser muita gente. Uma rodada de doações precisa de um jeito de distinguir doadores reais de contas falsas, e por isso o financiamento quadrático costuma ser discutido junto com os ataques Sybil. Sistemas de votação baseados na mesma ideia têm a mesma fraqueza. [2]"
